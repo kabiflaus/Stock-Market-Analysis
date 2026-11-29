@@ -1,5 +1,21 @@
 [
   {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Samsung Turned Down Musk’s Offer to Finance New Memory Fabs. That’s Good News for Micron - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNanNjbk5ranlOdXVXY09KdEVFTlhGMVphOVNudnU2a1AxNzNUWEpsYzZkNkdYaFhuQlhXU2pMSG15eDFoRUtqM0Zadk13ZTNQVVFyMU91emh3NWRfekZ6REdCcjlmZEtYMzZvUDZBajEwcHBJb1k5LTFfZldTdUtBeVlwVWhmRHNTQUFyU1pMb19UM3NfMVFobVdPaw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-29T18:58:18+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Goldman Sees Memory Taking Nearly 40% of Hyperscaler Capex in 2028. That’s Good News for Micron - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ1JoMDMxeHo0YjFwNURiV0F4akhjZUM4QUoxN2p4SEVyUGl3dXFxXzZNRlFFS0xyanIydlBYZWJONjVsVUZoTHJ6emlUQjhCNEVqYzR1S3ZuUm5IR1Q2WmR6Y0dHN2Z2VzdkeTdLdlBkalZBV1pMZWJxQzRSWlpta09UTW1CclN6dlBLQ0Zld3NHek1mYmhnT3Y5VnJRWkU?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-29T17:47:39+00:00"
+  },
+  {
     "label": "Energy",
     "topic": "Energy",
     "title": "Oil & Gas E&P Stock Performance - Yahoo Finance",
@@ -256,6 +272,14 @@
     "published": "2026-11-26T18:04:24+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Hawkish Fed poised to raise rates despite stock market turmoil - Financial Times",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNREd0RUx1TTJiVHRreUdrdTRYNk5HdVNmMFp4SURfa3c2S1NmalFseWJ5VnZqWkxJZ1gzR1FtZkNjZnJWRzRrU05hNUJCYVhOdGk2RzJRU1NiTVRnYXd4bThxWlhZSmpsMzlGMXZGc0lPaFo3R0FydU5fYkc0Y1c1U0pzSUY?oc=5",
+    "source": "Financial Times",
+    "published": "2026-11-26T14:58:45+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Jim Cramer Says Micron Stock Is “Comically Cheap” at About 3 Times Earnings - Yahoo Finance",
@@ -478,77 +502,5 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRUVSU3IzSFkyd0hJNFY5SzdOWVZJTVNwUVhmOFJZTW12WXQ5TllIc1J3Tm9Rb3MxbGdsdWFTZU9hdzBJVVU5bV82VEhVRG1YbWpXYUVMaEVOaGZ0Ty00Z1RqLXNfcWlzT2FhYVFiT095X1FyajJmbW92dVB4b0VrRzZYZ0s4S0toZGxmZXBfbHBhRHg3RlY2aGY4S3M?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-25T21:11:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Newly proposed tariffs raise chances of the Fed keeping interest rates higher for longer - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVBPbUFTb1h0MEdxOXBWX1N0V0V3MXFNSktwOTJKc25xOWdpczFIbHFSZ0JYalM1QUNGdUtnUVZRSkFOdURVLTROQndxYlZnZUJaaUdpdURidXRtYUF3VnJtS21yQ2ZQd1BzeE9DSjh3X0w4aWZOVFJ1ZVp0VFNyUkVuOHlkWFd5NUlCYmZUc3VXQkd6Rnp3U01kT1Z1cTlSZnhMZ1VFZkFTcm01MDI1TDNuc08zMk1JeDB4NTJiaEU5OEpBQWR2NllWUmxDenB2emFpR2Q5R3k5dno3ODBxVGs0UndyeU0?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-25T20:39:42+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Treasury yields haven't seen quite the bounce that stocks have, as investors remain cautious - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOUWlZTzJBVk51N0UxRDJOTVFDbHg1R1RDUVF6Umw5My1qUVVvS2JyVEI3bm5CQlBTNm4xeVVsdEhTdy13RzZjNUZzdWJOQTVMOUVwaW1MWUJDcDJKRUR0dnhiUnZPTXdQUThtdm5QWmdqdmhxT3hCTFlTcEQxcXJCSE55YjZTUE5pbUU0c3lnMWJPbTlxRC1IQjNDcEtrVTRFRVJ1UDVYeTB1S1FJUHI4dXZSWHY0VVloUmV1US1uSG5sUUx0cklhQWtEV0M2T3JTSmpHeDF1eEdIX053YVE4WVNEZDlQeFhxM241N19CUFIzUWZRajFST1hwOFIyQ0kxVTZHd25tLVhNMUsyZ2Yyc19pV0hhOWQtZnVqaXVpSXZ0ZzNOVWFHM09GTXBzT2hrUzRKZmFrTlRkVWFsVy1xS3c3Y0dtcGcyZ09CRjYxVGk3Zw?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-11-25T19:31:00+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Stocks mount a huge comeback from morning lows. Plus, a closer look at Micron and Starbucks - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbHRVVFJIR3ZsSWZ0cE5QZHF0dWNoU284SzRNM1dheXVfQXJSVWdMZ2JucGlkRk5VR2V4dVFWV1Q0dGliZVdUZ0xTSDJlc3pRbndHaGhXdUhJMXAxaTNfYVpuTng0ckJUaVVYa2o4TEprU080eHVPbXpCMEV6TmUzNFhFaWVZc2FrcHNjUFJHVWZPS1pBcUk3RVBPTVlVbmZ1cXZweVk2Ull3d3BnSXFvQ2psSXVFMUVuWXhmZER3TFV1R1JHRURtYXA2YzExUVFtQjU4M19TTQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-25T19:28:06+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Zölle",
-    "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcjZ1MUw5RG5fdk0tUjNTRFNIRzl5amR0VklFSzdTOUlUS2hxNWk5aV9xcm5VWmQtZGRkdXVKMWZ3Um5qZHluSFp4MGNIdHNETlZPck1RcmJmUC1oZHFtWFdYT29PbkdjUU1IbjQyWE9GRFJZdXFwTVFRMEtDcl81bXpDS3RHSHNka3VSbGlHNmNFV09uMTE1aExBRVkxUldZUmpwX3hYdGduS1BJcW1QRlY4ZjdyYkZyWTI0dVBB?oc=5",
-    "source": "Reuters",
-    "published": "2026-11-25T18:55:31+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Inflation gets worse. Now the Fed has no choice but to raise U.S. interest rates. - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXEwWmxfQlloLXRNcENFN0UwSmFNV0Z1VW9aMzNSeGU3ajdlUVlVNUdKMGNDZTk1a3RjNVJ3ZkNyWXQ3YUN1dEZCMmV5allEUDNVd2FoSnBINFRiYTdXTFh4ajFtNm5HUjVBVmJIT3YwYnlzS3lnMUFycDdwSlpRRlRqV01ZMlpmRGZZb0xVOEF2Y2FrdVlMeGVuNWxJZjlaQWZMV2YzTlVmTkpZQmJCRFRfSlU5azVt?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-11-25T17:31:00+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "This missile maker's stock has fallen on expected U.S. military spending cuts, but its backlog reduces the risk - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81bWpnTjJyUW9MRkhmc1hDTmMwZXB3c3lsM1VRVjExcTBVMjN6WHctdzlVX0lxay1PS3M1dmJFMmtuQm9wbXYzaWZPREFqVXIyTWN3dW1RamViRlJQTmljOTM2M0gtRC12Vjk4bno2WllUVUVkdXFXQWJNZw?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-25T17:00:38+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "This defense stock is well-positioned even as Washington scrutinizes military spending - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTjQ5UEM2eWdpaVM4NWV2aHd0LVdpWGlDa2FWNzhQaW5ka05wRDJnSmpCa3pwZm5jalh4UFo4Vm1fTnowaEVoS0ZWaWhhMXNqdzRnZ1ZzdFhNYkZBeU03Qy0xdFVZb0JhbF9BZmc3OE5fRlF0ZFQ3SDNxSkFuLTNaQ3QxRTBOTlZBWlYtbE55bmxVSzNLNFZiNjBuc0VxZUZ4TGtQWTFDb0lMQ2R3STU5TVFFMUthd01sbUNxY092Yzk0WkEtRWVfQw?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-25T16:52:07+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Chip stocks tumble as Nvidia-led AI rally unravels, tariff fears weigh - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQkhTRVd1V3RjeWlWc3l0UHBlcHg4NFh6VnJkeDNFVmc1M240cndsakVYUHNIa0xaOG5oZzNqYi10bmFxT210aXp1S1BRSnFVX1FKLThiS01VRjNBMEpxdy1rdTM4d0RmcEp2d2ZUdkVVS1h5NE5JbGVwSkRfUUlzYWViTlJ6amVSZWEyaTNXcU4ycHRqdjlTbQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-25T16:49:00+00:00"
-  },
-  {
-    "label": "TXN",
-    "topic": "TXN",
-    "title": "Should You Buy The Dip In Texas Instruments Stock? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSFFyNlpRVXljN0Nna0pKd3NjNF9rSFU0WnNTeE5LN1JlNXl5QVE3ejVlOFNfc1FGeDFuVFJjNlBtdHNZNHNwNnZsdi1TQkZxdlF4MjUyNnRFU08ydmJGTGZ5T29CZjF1aHh4ckwtNnJ5eURWdTMxSlNCWUNxeEVYWjB3WThta29UWm5ZakhTTlRBQ1hJT0s4Q3oyWDc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-25T16:32:56+00:00"
   }
 ]
