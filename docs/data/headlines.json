@@ -1,5 +1,29 @@
 [
   {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Oil & Gas E&P Stock Performance - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDZi15OGs1LUJUaGNHQmdQOVlYazVMZ1lSbXduQTl5dFEyWVpYYk93dEROUEVGTXN5TkFMMlBEbGxkd1h0RFdJSUxPT3lDNG9yUkRmamhueUpzVzJJTEpQeWRKZw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-29T11:30:19+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWIzRHVjck9nSnNQQVF0am1kT0JOUnN2YVYwb2NWdVJIUUJQYnM0a0xJU1BkRnVCR3dQM1F0NE14emF2Zkl6NGhVY296Y3B3dWdEVmJEaTZqc05YRi1vVVl4NzdZY2M4NnBKcjRreEprQzZmdG5jUV9SY0VXR2RsZVVYaldHV2dab2wyUzJzcEwwbnF1TzcyTldB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-29T00:57:00+00:00"
+  },
+  {
+    "label": "Health",
+    "topic": "Health",
+    "title": "InnoCare Pharma (SEHK:9969) Stock Could Be Overvalued As Cancer Drug Wins Approval - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ3lsUk94OGFiMW5qRDdZN1Y4dnpHa1djbGNGdEpGQzdPMzF5S2dUY1lKWHRIRGRqZzZQXzR3UFBiZ2RsNmphZVNNTUs0blo0TGpHSHo1RHJxaGNZblZ0MnJ4ZlJtUTBlc2ZMVzFjVU41X3d5bF8yM0dqeF9NcnQ0V1JqVjJjeS1LbENPRTRhOUJxVkRieXlFQmM3VE8?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-28T23:10:42+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "Öl & Iran",
     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC",
@@ -54,6 +78,22 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUWdnU3BFN3NHMDBuSDFuNWUtNkVvY2dxRml2SlRGcHlrUWxuSUhIY1BEemRZSDVVd1dabGZXbnhELWZpOE54YkZVT2JqU1o0X0NNaEVEVkdjUDJSbTY4MFhSUE8tSTdXaC04Q3BPSHRjUEZtb0Roel9Hc25ybjdQUm5hbHBjUjcxOGhnbDh3?oc=5",
     "source": "n-tv.de",
     "published": "2026-11-27T16:11:27+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Down 50%, is Micron stock a bargain buy or a value trap? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPanJDSmkzOVIzS1MzMHhUSW80UllIQzh1YmlDMHNfX0NHTVo4Xzd3czlDUWNXaGRxM3JrRGo4OWdnbzhBTVQ1V3FlbWd0ajRfX29PZVN5dFM4QWlsTHA5ZHFhVUpHN1hWX3ZZR1dyb2tBTTJSYTd2bTFlZGg5MlFBUVBnbGxzb3V6RW5IWURkSC15NjlzLWQwMg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-27T15:37:00+00:00"
+  },
+  {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "German lower house of parliament passes 2027 budget - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0NTNGRsZDZoYXRuazB5cXJMc3VNQkZPZ3pMeURQeExUZmExRm55U2NJbXZ1aHlLTzNhdHUzcVREX3hvUnFtcU5rOFd2UkV1TVRnTWRyckdmS0ZyS29US2I4Nl92eGJTU3Roa1VWRWNBbEZvbzZXMTF6WjdBeVNBcmJiOHRfV2t5T0Yzc28wLXZQc1Za?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T15:30:09+00:00"
   },
   {
     "label": "MU",
@@ -265,14 +305,6 @@
   },
   {
     "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Newly proposed tariffs raise chances of the Fed keeping interest rates higher for longer - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVBPbUFTb1h0MEdxOXBWX1N0V0V3MXFNSktwOTJKc25xOWdpczFIbHFSZ0JYalM1QUNGdUtnUVZRSkFOdURVLTROQndxYlZnZUJaaUdpdURidXRtYUF3VnJtS21yQ2ZQd1BzeE9DSjh3X0w4aWZOVFJ1ZVp0VFNyUkVuOHlkWFd5NUlCYmZUc3VXQkd6Rnp3U01kT1Z1cTlSZnhMZ1VFZkFTcm01MDI1TDNuc08zMk1JeDB4NTJiaEU5OEpBQWR2NllWUmxDenB2emFpR2Q5R3k5dno3ODBxVGs0UndyeU0?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-26T11:16:49+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
     "topic": "Zölle",
     "title": "How Trump's proposed tariffs for India compare with rival nations - Reuters",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5",
@@ -446,6 +478,14 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRUVSU3IzSFkyd0hJNFY5SzdOWVZJTVNwUVhmOFJZTW12WXQ5TllIc1J3Tm9Rb3MxbGdsdWFTZU9hdzBJVVU5bV82VEhVRG1YbWpXYUVMaEVOaGZ0Ty00Z1RqLXNfcWlzT2FhYVFiT095X1FyajJmbW92dVB4b0VrRzZYZ0s4S0toZGxmZXBfbHBhRHg3RlY2aGY4S3M?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-25T21:11:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Newly proposed tariffs raise chances of the Fed keeping interest rates higher for longer - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNUVBPbUFTb1h0MEdxOXBWX1N0V0V3MXFNSktwOTJKc25xOWdpczFIbHFSZ0JYalM1QUNGdUtnUVZRSkFOdURVLTROQndxYlZnZUJaaUdpdURidXRtYUF3VnJtS21yQ2ZQd1BzeE9DSjh3X0w4aWZOVFJ1ZVp0VFNyUkVuOHlkWFd5NUlCYmZUc3VXQkd6Rnp3U01kT1Z1cTlSZnhMZ1VFZkFTcm01MDI1TDNuc08zMk1JeDB4NTJiaEU5OEpBQWR2NllWUmxDenB2emFpR2Q5R3k5dno3ODBxVGs0UndyeU0?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-25T20:39:42+00:00"
   },
   {
     "label": "Anleihen",
