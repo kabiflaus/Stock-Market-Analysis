@@ -1,5 +1,29 @@
 [
   {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "SK Hynix Jumps 9%, Micron Surges 8% as Memory Rally Extends Ahead of Jensen Huang’s Congress Hearings; SanDisk Climbs 5% - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT0xPSVpwbXo1eGw1WlIzcWwxNkR3UDF4d05QQmJOMm9VeHdsNGtYSjJnWHRKY081NjBvejk4SnJvcUhRNVNJTC00aDIxUDRlNExCWS1PYU03aklLcUs5RkhCeEJOZE1HeU9qVy00RmJ4cExhUU96ZFlqUi1adEdGNTB3YWdLRUJfVm15Mkt6MU5Fdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T18:48:45+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc0?oc=5",
+    "source": "CNBC",
+    "published": "2026-11-30T18:30:02+00:00"
+  },
+  {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T18:28:06+00:00"
+  },
+  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "Stock Market Today: Nasdaq, S&P 500 Jump as Market Adds to Last Week’s Big Gains Amid AI Rally; Anthropic Shares Surge - Investopedia",
@@ -19,25 +43,17 @@
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc0?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-30T15:53:24+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates - CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
     "source": "CNBC",
     "published": "2026-11-30T15:53:24+00:00"
   },
   {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-30T15:19:42+00:00"
+    "label": "KOSPI",
+    "topic": "KOSPI",
+    "title": "KOSPI Composite Index (^KS11) charts, data and news - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0WDZfZW9SRXkxVUpxWWdxMjhCYkp3aEZrTktOTjZDb21McUVoZzJ4VFNXcmNZZzgwR1RuY0tMUEpuUno1azlwVnpRcWpoOXhUcmpiWWdB?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-11-30T14:46:40+00:00"
   },
   {
     "label": "S&P 500",
@@ -70,6 +86,14 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2EwYWZfVExmOUlVbklHUTd4ZVRBekNYVEJsSEMyYlJCdUN6VFExMzJtd0Z2OXZFTW9QZWhwMnBaTGktd1F6eFFWZDhYZTRmT1E5VGhxY05XM1NhZS1naXFmU1VRXzNBSmktYWlFOWdMLUZmRzFKMUIyWHdEZEtVV2NOMTFvRVVjcHBKdHRJR0xDaUV3?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-30T12:34:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ211OGVJTi1NUk9zZUs3VFY1bDU1N3ExNnNFUVNyU1d3MkpDUW8xUTdIemlOeXRWSmdUT2hpMmNkdzVrMFhVZWFreVcwdnIwNkxMN2VFQ1FGRlpDbktReWduZ2RENXBKNHdqQ0pnOFoyNHN1V2RsZUdzb2tDWTVnNFd6SXJUUGJfTWNhRHdTSVBNVG1kVHl0M2xGSzdtNG80c1FEYUY4QllHTjNNeEJtLW9WWQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-11-30T12:09:24+00:00"
   },
   {
     "label": "Energy",
@@ -306,6 +330,14 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
+    "title": "ECB may have to raise rates further as inflation stays above 3% - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjZWeTZiZjhicmk5NDhSTG1DUlFOTTJ6eExNcUNab3JiTTlHemhjZ05sc05Fb3g3dWVGbmlQRGJZZzBPV3hOS3R1cVlLOExWU0QyQlBFSVpFV1hmSXRPcTJMX09pNldlRXpXNFJSRkhtb2ptWERxR0Q5VUQyX3hORnZ0X1BUSElKTG0tSVVFOFEwbG9WZjZJQ012V1Q1ZU9vdi0tTEQwTXE0Q1hBTkE?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-27T13:15:43+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "EZB",
     "title": "ECB may have to raise rates further as inflation stays above 3% - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdFVCSThtYUtNS1lVNlNPcEpUOG00eEpIQnNsWjBCVFlLTjFaOTByeWs4VUMyUkF1dWVwNmp0THI4QjV2ams3RXBHck1IallDQVhkQUVLZWoydFNCSEE2VGV5cTRDTmpoeW9zcmFRQkV4eVNwSkJlbVU5eXJPSk5qamlOQ0dQQlFZM3VzTWRDSkplSmgwcFJr?oc=5",
     "source": "Yahoo Finance",
@@ -414,29 +446,5 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamM0M051dndpNkFXREREWHBBdTF2a1RHSGotakFUQlpxNFhhRXRzOTBtdVZfXzBLMDgxdGdqNXZycnhKNzA1R1p0RzEyS212Y1poRTFUeHN5TmlTUmdyMFdza2FzQTVtSjVVTWt0TmJlc2I0ZmZ2MU5halRYbTZHbVVQazRpZndCelRkbkc4NlA4QlVlalNWLQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-27T03:12:00+00:00"
-  },
-  {
-    "label": "LRCX",
-    "topic": "LRCX",
-    "title": "Is Lam Research Corporation (LRCX) Oversold as Strong AI Demand Supports Recovery? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVRvVVZFMTNZNkFXdHk5ZXM0SDVFSnd5czU2ZHprZzBYRTBMUVNJaFdLczhvdXcta3dZODFJRy1DaGxSNmtVdnRDZjlWV05oeWxIcWNvTlNnRkVRRGV0eGZ3MUxzVkhkbDFGbXk5eTJMMThVNWU1WTBSZ0xhUU5jc2hENDJ0blp3RUdLRXRQWGhxMXRGcnpqc29wdFN0R1hjNERkWDlB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-26T19:47:54+00:00"
-  },
-  {
-    "label": "ON",
-    "topic": "ON",
-    "title": "5 Most Oversold Semiconductor Stocks to Buy for 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmt0dVAwQ0FCWmRjd2FtY1pza0xlSkZTTDBlcXFvYTkyZU8wM0Vyc2pPTTA3a2lSaFpiai1EYVRhRzJBVklOWGxWMmNfTFdJVmNmZUVHbmJISXVESTlNN0ZmbnNDNFc0S0FOTEU2WGxQNXNSS2pJY1A1X0VoOE1faEhPTGl6ZmliNnJ3VmM1NWlLVDdRZUtSUjFZMlh0aWJhUVln?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-26T19:47:38+00:00"
-  },
-  {
-    "label": "AXON",
-    "topic": "AXON",
-    "title": "Axon Enterprise, Inc. (AXON) stock price, news, quote and history - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBIRDlEVVllQ19EZHhZcl9QR0hFT0ItN05XRGp3RkZ0YUhmdGFjLTdQSTRpLWwzOFVZNFp3c3Joc0YyQlRWYlZ3aHhVeWZBTm9vT3c?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-11-26T18:04:24+00:00"
   }
 ]
