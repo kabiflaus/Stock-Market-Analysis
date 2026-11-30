@@ -1,5 +1,21 @@
 [
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Stock Market Today: Nasdaq, S&P 500 Jump as Market Adds to Last Week’s Big Gains Amid AI Rally; Anthropic Shares Surge - Investopedia",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1d3RWtWcU1PcDB1ZGVrUTc0Z2MxQmFQRHVfYnhacmZyWWxjWFJTXzBJODIxeTY0bS1vSlNRaXl0N3lVbDVLcnFzNDVwSGRVenlCeEE2a1pMRmdvNElzemd6QkhsU2VZYzhWcG85eHl4XzJMMnRUYXFMRzVyLXl6Q29FekN2YXVuLThGdVpsZnd3anpEc2d4SjZn?oc=5",
+    "source": "Investopedia",
+    "published": "2026-11-30T16:53:44+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU09zOVdETUhYRng2cER2YUtCeVNoZWI3SFdfS1pLYTZvM2NWUnNVY1NWUUQwOXhQMWJhSURiYTdwZmFiMHE0ZHg3SjJ1UWxzMXJHa3hCQkxPTkFvd1I0MGZaelhBSWRaZlJQZzl1NlNCclcxLU1wZ2ZlajhHUUN2UHJMUUEwR2RxUzF5RVVtejkxY2dKSG9HaHA0QjI4UnF5ZnlQaHpkM2ZxX1dhSkpVSy1Xa2gyR1ljbkZaNUIxQmtyMzk1c25Z?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T16:05:38+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates - CNBC",
@@ -8,8 +24,16 @@
     "published": "2026-11-30T15:53:24+00:00"
   },
   {
-    "label": "000660.KS",
-    "topic": "000660.KS",
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
+    "source": "CNBC",
+    "published": "2026-11-30T15:53:24+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
     "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Huang hearings - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
     "source": "Yahoo Finance",
@@ -24,12 +48,28 @@
     "published": "2026-11-30T14:23:08+00:00"
   },
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmE3bG1Fd1pZV0YzYU5DYTB5SHA4alVWXzJaWEVNZXp4SFhNZVBsSlQ5N3BUM3lPd2tHeHpzcHNYeU8zSVJ5SjlsZDlvdUFXQ056eWU0MkpycDlFaEt5NlhUSlRXbTFQN1dueGQ3SGEtdEt5N0ctSVRIbkM2QzRxQktmU0g4cjRHQ2g1aXMyMjUyYTlvT3UxU0FCOVNUeEZxWnU3STVLTHloLXhlYTI2UWpkaTd3WlJnUVNoS1d3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T14:15:51+00:00"
+  },
+  {
     "label": "GOOGL",
     "topic": "GOOGL",
     "title": "Does Alphabet's $561B Cloud Backlog Give the Stock Revenue Visibility? - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2g0Q0FNZEVQcTMtYVhMWTUtM3IxRWdqdkxCcEZOY2NQVExBcGd2dUhndS1JR0RySWpJMFNIbWhpT2tVTlBmZkZ6OHpQWTVoS3JHeUF4LVhYV19Gcy01Tmdpb21OZDQtaXBrVWZWRDRuSlF0TEdia2FKMmxiX2lTZTdxM21OZkJiZUxNY0RQRjRxSEpoeXdQOWw5UUtSRm8?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-30T13:51:00+00:00"
+  },
+  {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "Here's How SK hynix's Long-Term Agreements Support Earnings Growth - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQ2EwYWZfVExmOUlVbklHUTd4ZVRBekNYVEJsSEMyYlJCdUN6VFExMzJtd0Z2OXZFTW9QZWhwMnBaTGktd1F6eFFWZDhYZTRmT1E5VGhxY05XM1NhZS1naXFmU1VRXzNBSmktYWlFOWdMLUZmRzFKMUIyWHdEZEtVV2NOMTFvRVVjcHBKdHRJR0xDaUV3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T12:34:00+00:00"
   },
   {
     "label": "Energy",
@@ -48,12 +88,36 @@
     "published": "2026-11-30T10:16:25+00:00"
   },
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Dow, S&P 500, Nasdaq Futures Build On Thanksgiving Rally As Nvidia Hearing, Jobs Report Loom: TSLA, SPCX, MRK, JNJ, ABBV, MA Stocks In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORWNiWGtFSUwxSFRsQ0JpYVI4dW5nN1NpSXdMTERsNVczX242Mm5ERTBEMlk4eDFpOGxvem00OWhoaUxRRno0VDdId1hLY1dGdmVubkl6aDNQZWNpTFVlQ2d2NC1tVDcxVFlhTHFzbklub1VqaFhQRVBpQi05cFVIOGNQNTh5ZmRURWF5dVI5T2RpVG8?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T01:51:00+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "BOJ",
     "title": "BOJ chief signals strong chance of December rate hike - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
     "source": "Reuters",
     "published": "2026-11-30T01:26:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Stocks set to end rough November on a high note - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
+    "source": "Reuters",
+    "published": "2026-11-30T00:59:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall? - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+    "source": "CNBC",
+    "published": "2026-11-29T23:03:44+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
