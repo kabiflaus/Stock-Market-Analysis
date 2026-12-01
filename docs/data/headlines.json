@@ -8,6 +8,14 @@
     "published": "2026-12-01T02:38:30+00:00"
   },
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-01T02:13:36+00:00"
+  },
+  {
     "label": "000660.KS",
     "topic": "000660.KS",
     "title": "What Is SK Hynix (KOSE:A000660) Signaling With Its Bigger Buyback And First US Fab? - Yahoo Finance",
@@ -88,6 +96,14 @@
     "published": "2026-11-30T17:16:46+00:00"
   },
   {
+    "label": "DAX",
+    "topic": "DAX",
+    "title": "DAX Turbo L 24034.3848 open end (VON) | Kurs, Chart, Analysen | DE000VY03A44 - n-tv.de",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFFyYWNIU0VEYVJ2NjNsSDlXYXdzR0drZ0dIQXVLZEZ5Rno2RVdjTGFISU1nRmRnVDBkZUxKTGQtZkdlTFB0ZkxDa084WUF3ZkpwX2NxRzl3M0FUZU9lSE5tLVdyUzFaeWo4d25ad3BSRllVY2szVG9ZbEN2b3l0TXhpTHoybXhzYXJsc1Zn?oc=5",
+    "source": "n-tv.de",
+    "published": "2026-11-30T17:06:57+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia - Yahoo Finance",
@@ -102,14 +118,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzdkR0oyS1U1TkJOYWFyQnloVGxRZGZBX214RkJPSmRJMlJrSDhKeGRmTEZpWHFITlNRVDY1M2g1ZkgxSE55a09RSXZUZTRvZlFtaGxFYTg0MDhvRnZ4MzR1TmVBQkxDNmFPVjczN084NllTQWdoX0ZZS0ROclViMHo3UjkzVXVfYzRqb1pDNEdBZjN5TG9vS3Nn?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-30T15:58:06+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-30T15:53:24+00:00"
   },
   {
     "label": "KOSPI",
@@ -174,6 +182,14 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXhhQWVlVXREcC1ESVFVdXVMNHc0czh6T3RJYWZNWnJtWXowTkNpRzExUWwyZlNTOWZLMDNhVUV1bmxIR21RZWVTNXdOS0lYNGZaRldsVm1TRlg1RGE3MXBsN3h0UWcwdjgxc2lYS2VIWl9IbU5vREtZcEx0T0lFaFg0YnZ1UDB3NlltMURBZVBOc1M0UFE?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-30T11:07:28+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq Futures Rise As Tech Stocks Extend Gains — NVDA, SKHY, MRVL, SNDK In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcVdsaGhkcFJQRURYX3QxcUxRNnNsNHgyZGtQMmN5NVMzQklWOFZiZ2E1WUEydHJSZEZDNl9VY2RWYngtLXFXaS1RRHdJc1F1bmk4WjFPNmlTVmJ4ZjVZQjZ4WUxUcUFpRzE2ZHg3X081RllydS1CRWtiVE9jVmVGOTlwckxSajc4VUtlTXBlajN5bkhZbXY3djZCWk8?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T10:25:41+00:00"
   },
   {
     "label": "Anleihen",
@@ -526,13 +542,5 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXA5S05BYnRIcElJTjY0b1hNaUFVWTFydmZRamxzN0JDUXlqcjNad2pDTDhmNGJtWW1ESFEzbWM4dTRlLW8tRTZCdHZUejJaMzNxUjRlSEJCc3JLa0l3SWppUk01MkRJaHB3V1JSUmFxVC00MU9FZVUteEtUckVvTEtfUmplM1lfUTVhd3hNNXQ0cEljSm9HOVdBTEc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-11-27T09:09:48+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Micron (MU) Has Secured $32 Billion in Customer Commitments. Here’s Why That Matters - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOamM0M051dndpNkFXREREWHBBdTF2a1RHSGotakFUQlpxNFhhRXRzOTBtdVZfXzBLMDgxdGdqNXZycnhKNzA1R1p0RzEyS212Y1poRTFUeHN5TmlTUmdyMFdza2FzQTVtSjVVTWt0TmJlc2I0ZmZ2MU5halRYbTZHbVVQazRpZndCelRkbkc4NlA4QlVlalNWLQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-11-27T03:12:00+00:00"
   }
 ]
