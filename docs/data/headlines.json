@@ -1,5 +1,45 @@
 [
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures slip as AI rebound loses momentum - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-02T10:54:40+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "S&P 500, Nasdaq climb as AI trade surges to begin December trading - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5tTDJQZ3hGdElIM3plQlpIQTlsQ3REZElyQmxMaWVYOWhDMENpNlN4TXI4NnhpMmVvZDMweUE0YUFnZ05XNjNLN3k0akQ0QTRmeTFfZWVBMGhuM1lMREtBM3JaRXVOemQzcGhwbHhraENHYzFTalBR0gF8QVVfeXFMTzdtemp4aUlIT3U3ejAxempRd3paWHRvVGIzYUhnSmVWSnp3VEhiM3EtOGxpZldzNWRoRlg2MHlSMjFGWmJLeXJfaWluTGkwZ29fTl9iN2pybHQ1RHdFbVViZlh0bHFiZDNLQmdHN1MxYUdyYm5WLUNPaFh2Uw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-02T08:24:25+00:00"
+  },
+  {
+    "label": "MRVL",
+    "topic": "MRVL",
+    "title": "MRVL Stock Slumps 8% Overnight Despite Strong Earnings: Morningstar Says The AI Bull Case For Marvell Is Far From Over - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2RHOWZSX25SbDdIVVVzSjYwbUxtX2FMVDJXQzZVcGtsMnM1R2JxVnZKaWtFZGs5NnNqYUxCRXczRk1XbHVmYW5LVy1uZDRQVnRqX3VaRC10VldZenVlTjRfcEVLWUFtZUp2U3JRWW9ncFRnZzIzX19sbEdiMFpPdGNSOGlxSHJKRDFKYzVjckMtejEzbjVVanFB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-02T07:45:00+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEN4d1JkYmZxVlBxVVJPSUczd1lsNVd3eThwMGxyVE5NTVd5Zl9wMUQ1Q3ZBR0h0N2wtX0txUm4wMWlhS3Z5NkpUY3ZqVk5pTWU3bnpQMV84M0RlNGFkMk5QWUl4ZkdKOEFKVHcyR2ZFUGR1OXlN0gF8QVVfeXFMT05yVEpJVzh1Vm10OVRiVURxYWJqWTdtdmJ2azQ4Q1RZQm9EakM3X3dxTWZlNUdDNDZvWmlqTVdxTktna3RXNEUzdGdDbk1RZzhHaXRYUDg3Z18tZTV1SFJJQ3FZZW1ZQ1hfSWV4eGJucUlQYy1TbUY0Rm0xSQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-02T05:20:17+00:00"
+  },
+  {
+    "label": "ON",
+    "topic": "ON",
+    "title": "ON Semiconductor (ON) Stock Looks Rich Based On Cash Flow - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR2Y2cEpmaTN4VG1jS2xPeWZhaDAxLXZOSGk4U3dGNVJUZkN6ajlTQkFfQ3lxbmpDS041NlJuQzVUZExfVkk4dWsxME45dlVKYTJXOThza1JsWGJ0cE51bF91UjczV1BsUnFqcGhCYTRHdFpLS1VjaHQ1bVFSbGVWTzR1bXIxZzhDUklSSnJFWHpnTDRDb3Z2S1JPUGh3MWZDNlVN?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-02T04:30:00+00:00"
+  },
+  {
     "label": "ON",
     "topic": "ON",
     "title": "Why Did ON Semiconductor (ON) Shares Climb Today? - Yahoo Finance",
@@ -14,14 +54,6 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYlMxdkJZZzF6UjRCT01FS245YVpQMjc3TkRFUU1KOGVOaWMwWUFmdTR3N1R0UklzaVlSSWFsV3FNYmZNa1hKUm43NV9yMDN0QzJOQXhmWkplZ3RVcm0zM2xydW4xWURyWEIzUVlsWEpqQkI0cWhLcDVnOHZWOWZtc1dDTnlFbTZOZlE0QmNRaWI0OTR1TUNxeDZkTnJyUQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-02T03:13:00+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jUEN4d1JkYmZxVlBxVVJPSUczd1lsNVd3eThwMGxyVE5NTVd5Zl9wMUQ1Q3ZBR0h0N2wtX0txUm4wMWlhS3Z5NkpUY3ZqVk5pTWU3bnpQMV84M0RlNGFkMk5QWUl4ZkdKOEFKVHcyR2ZFUGR1OXlN0gF8QVVfeXFMT05yVEpJVzh1Vm10OVRiVURxYWJqWTdtdmJ2azQ4Q1RZQm9EakM3X3dxTWZlNUdDNDZvWmlqTVdxTktna3RXNEUzdGdDbk1RZzhHaXRYUDg3Z18tZTV1SFJJQ3FZZW1ZQ1hfSWV4eGJucUlQYy1TbUY0Rm0xSQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-01T23:07:01+00:00"
   },
   {
     "label": "MRVL",
@@ -124,6 +156,14 @@
     "topic": "S&P 500",
     "title": "S&P 500 futures hit session highs as tech sentiment improves - MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOclctYTZMNlhjbVhmWlU3LVNfUHFVZWk5dUpzVUZsUWhHd2Vkc1ZmR3hvLVlpTDV2RloyV29DOUVwMC1JZURKT3ZiQmtmYW5qMk1BZ2NQUURGOXhZUkxrNlJrX2pyVnpjT0tlT2p1Y0RSTXZMUkpVeWU5YS1qb1phMVY1WWhlam5wRk55eUxYM2szdWNmZWcyY05BMUhtN28tMkEyZzFxX0FfRVZpNmR5YWs2aEUtSkxZZEdIbWtBLTlRSXVHcWVuQzlGUjkzbTZCekFNVS1aemxZd3gySHhNcnp0a2ZTSG1ubDdIWFo0elllT0Q4Rzl6SHJnM2VLNHRxOGQ3XzBLTUlsS3pJVkMyZmIzbkZWM2llNjBGNFJwWkdMYWZlTW9oMXZKaUoycXR1XzFORFFwb2w4S192RGJQalUyYmhaajhX?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-01T11:04:00+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "S&P 500 futures hit session highs as tech sentiment improves - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNb1NMa3NmMllVRFk2N2JMRy1vaVp4ejNoZWZIWXhuaXMyUEJzZXhnamJwV2FUWHlSTjdmcEJJc1lvOWFyTlhoaXJiNk5UN3hseEp5TzV3T21SaUtvRmpWcldDaXhQSmtsRzZKS012MTB6TWJMUVNQNk5HU1lUd2Z4eTlsSXhYaU5GT0RpSllnb0VPbXhxSGpKRnhwUmxMcnl2X0xHcmVLdUNrX3pYUlVVWW1DMXgxX3FPWjVQZzRjWTFMYmN0cTBaeHBjN2ZDS1BoZk5QVWJGX2wwWFduTktwVy1adlg2VlRrZmtqNnNvaFJZM0x0MWdtb29GUExjZmluaV9sR2hBYWV1ZXBtb0tWbjRXaW1SRVEwM0VSTW5JcVg4Y3RGUWxHUEprblhKX0Rmck1CbEVKVW5NRWM?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-01T11:04:00+00:00"
   },
@@ -232,6 +272,14 @@
     "published": "2026-11-30T18:30:02+00:00"
   },
   {
+    "label": "MRCY",
+    "topic": "MRCY",
+    "title": "Mercury Systems, Inc. (MRCY) stock price, news, quote and history - Yahoo Finance Australia",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CVWtiVVBPQ2wxN0J2UWVHc3dtSGtNeW1wTFJiMU5XV2dqbWRPN1Jab1FyWjMyM09Wblh3dGNVOTFGTnNYd012TndFTzBiTld0Unc?oc=5",
+    "source": "Yahoo Finance Australia",
+    "published": "2026-11-30T17:18:32+00:00"
+  },
+  {
     "label": "GOOGL",
     "topic": "GOOGL",
     "title": "Google stock jumps amid plan to make Search a 'personal knowledge agent' - Yahoo Finance",
@@ -246,6 +294,14 @@
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZFFyYWNIU0VEYVJ2NjNsSDlXYXdzR0drZ0dIQXVLZEZ5Rno2RVdjTGFISU1nRmRnVDBkZUxKTGQtZkdlTFB0ZkxDa084WUF3ZkpwX2NxRzl3M0FUZU9lSE5tLVdyUzFaeWo4d25ad3BSRllVY2szVG9ZbEN2b3l0TXhpTHoybXhzYXJsc1Zn?oc=5",
     "source": "n-tv.de",
     "published": "2026-11-30T17:06:57+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "AMD Stock Is Positioned for a Major Rally in 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTTBKeFQ0WWhVcGxKR3dGa3JqcTUwWVFFV295aHl3aTBxV2ZVNS1EQ2pNWjNkS3U5d2MyX3BmdVBHblR3eGVCUDBBcEl0a1VJcEtaZFpBSVZ0SU1DT3hRSEREY1hCUFBjSFRLbXlNODRmV09vX1FvdmFSMWQ5SzRvZE80M2RkVVRvUTcxeW9MUFRfdW1IZkZaUUlhNjZ1QQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-11-30T17:04:47+00:00"
   },
   {
     "label": "MPWR",
