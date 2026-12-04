@@ -1,5 +1,21 @@
 [
   {
+    "label": "NVDA",
+    "topic": "NVDA",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkMzbzhuWDFfRFBnZWNhQ2pjUF9SM2tHOFZHVEpjeVB0RVlQV1FhdGxuLUFLanpFUGZYMHNDMHVoQzNwa2hMdk9oYzJBRzlfMTYxanN1Y0hHQk1jOGw2LUpNa1RIVmFoRVZIMkY5NnMzekFtcms3MmEtYTBlMFVQdkt3X1RoSU02LU1ESmJVMW5EX2RESVJtMGV4Y2hMVlR4eURsRlJQMlZfNTVFazNQTWdna3Ywd1RlV1Vmd0tpcVFodnppNHc4VjV0NTk5TUtzeFE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T21:04:21+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbDFyS0Q1SmFUYnVwVkZOa1ExUXVTamtqcFVXejlmTTdfRkNwdWRvOGp6YVI1eTNiemVVcnpuVzNaMUYzV2U2Y1NwSjdnOGJsV1llcXJqNHBkMjV4T0xfZlJ4NUhyZ1l3ZENYb09YckdDS0xxUlhSVzBxTDBPdl9CcUVYVFNYWkcydDlCb3RwNTU2QzA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-04T20:53:02+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares - CNBC",
@@ -58,18 +74,18 @@
   {
     "label": "NVDA",
     "topic": "NVDA",
-    "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzMxcThkQVhOenBoV0Z4Qi04NUQwVHBKUnZYbEJmMnA3OG9pRVJ5WDZiTEMtazd4UGstWGlJN2JJTDZhc1QzS2U2N1Jsb2tYTVltdG9FVnpySDJWbzMyOXU0eUdDdGM4VzJNT0taUUl1WWVqa0tsSlJLSXBDS2hMd2d1dF_SAYoBQVVfeXFMUDlhUnVrX1pxbWNpS2RKQl9zMGd0czlDbndKX1BsSWd1Q056TUJoZUNDMnNBM0F6R0hReER2UllUWEpYN3g1S0JrRDlsUUpzN2R4RFQybHc3Y092M01PWWppeGsyUkJLN1FDRjhVdUl3ckM0cGN5VkM5QjVLQjFvR0YyaVRiUVBfMXlB?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-04T17:29:00+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
     "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-04T17:28:56+00:00"
+  },
+  {
+    "label": "NVDA",
+    "topic": "NVDA",
+    "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzMxcThkQVhOenBoV0Z4Qi04NUQwVHBKUnZYbEJmMnA3OG9pRVJ5WDZiTEMtazd4UGstWGlJN2JJTDZhc1QzS2U2N1Jsb2tYTVltdG9FVnpySDJWbzMyOXU0eUdDdGM4VzJNT0taUUl1WWVqa0tsSlJLSXBDS2hMd2d1dF_SAYoBQVVfeXFMUDlhUnVrX1pxbWNpS2RKQl9zMGd0czlDbndKX1BsSWd1Q056TUJoZUNDMnNBM0F6R0hReER2UllUWEpYN3g1S0JrRDlsUUpzN2R4RFQybHc3Y092M01PWWppeGsyUkJLN1FDRjhVdUl3ckM0cGN5VkM5QjVLQjFvR0YyaVRiUVBfMXlB?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-04T16:50:10+00:00"
   },
   {
     "label": "000660.KS",
@@ -142,6 +158,14 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
     "source": "CNBC",
     "published": "2026-12-04T09:51:03+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq Futures Drop 2.4% as OpenAI Revenue Report Renews AI Concerns and Bitcoin Falls Towards $50,000: Dow Jones, S&P, Wall Street - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aWFRsaUptZWxuaDJweEo2cGJrVTZuWC03UVduTFdaS3dkN0JxcnM2MHNKTk82RmtlTjhxbm05Ri1jMnRDTkUyeExvMEp2cUVTZHAyVnVOOVh6Q3RJemFKRDhLZWgwWDM4TERDSXZHWl91Tk1ZeUZqM1h0VTM?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-04T09:42:25+00:00"
   },
   {
     "label": "000660.KS",
@@ -782,13 +806,5 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPR1d3RWtWcU1PcDB1ZGVrUTc0Z2MxQmFQRHVfYnhacmZyWWxjWFJTXzBJODIxeTY0bS1vSlNRaXl0N3lVbDVLcnFzNDVwSGRVenlCeEE2a1pMRmdvNElzemd6QkhsU2VZYzhWcG85eHl4XzJMMnRUYXFMRzVyLXl6Q29FekN2YXVuLThGdVpsZnd3anpEc2d4SjZn?oc=5",
     "source": "Investopedia",
     "published": "2026-11-30T21:45:20+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SDBUUFlReDVySHNDbjRsYklwZzZFT3oxN1E1bVJBNlFhdTB0Y1Q5Y2lGUnBaTmtaTVF3OXM4OGctUzJ0REh0WFIwT0p0T1pjLWlER3c3enU0ODJvcEhtcWxpR0tqQ2dTVFJTU2xxaGJaVE54alc00gF8QVVfeXFMTmtrYXVNWThNVmNkUmlua0Z0MTRubTVCY1h0NjhmWnM4VEhtM2hVbDgySm45ZnhiZGRIX3hFUUxzS2lXLWUzQU5Oa0tEY0NhT3AwZGFKclloclZjVEEtdk5XeWNrNTJPMjEtSjNMT1NFTW1rd1RqR3lGMU04Tg?oc=5",
-    "source": "CNBC",
-    "published": "2026-11-30T21:16:00+00:00"
   }
 ]
