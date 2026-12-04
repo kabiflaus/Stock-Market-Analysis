@@ -1,11 +1,11 @@
 [
   {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates - CNBC",
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates - CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFbDlLX1dkMmdLMVhtUkpPNHlRQUdhNi1COF9CZU1EMXo5X2RJQ2Y2Z0Vtbm1GM0FBNFo2VmtGcm1lSXFvT3ZLT1V3TjVvdmtidUdoREktMWhRUnBqNVN0NVJFQUljUmZiNGdrUC1jWVN2bkpQcWY00gF8QVVfeXFMT3RMbzFIMEJJUFR1eko2eDNIeGpXanpsSTNHbll1YVBGUnpMTkU5aUxkY1pBdV9GY2xDclVPTUwzaXJWZlFzRXUzR3RWQzdTTXJEWS1JdEhaX29iSFhmelhla2Q1alotcDlBYldROGlqWGdrdXFvaTJ0RU1TQw?oc=5",
     "source": "CNBC",
-    "published": "2026-12-04T04:19:41+00:00"
+    "published": "2026-12-04T05:19:44+00:00"
   },
   {
     "label": "S&P 500",
@@ -93,7 +93,15 @@
     "title": "Why the stock market frets over 5% - Axios",
     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
     "source": "Axios",
-    "published": "2026-12-03T12:32:33+00:00"
+    "published": "2026-12-03T12:32:54+00:00"
+  },
+  {
+    "label": "NXPI",
+    "topic": "NXPI",
+    "title": "NXP Semiconductors Vs Micron: Which Stock Is The Better Buy? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWkJzdkJlMDExNmhYbUg0WjAyQmpWeWZsN3FOaGNYV3VFOVpUeklZN0NrUGxjSzhkLUljaFBGclJia1k0bkRmWDdCSE5LTExXMDFYc05zZWZDUDRTQ2dIU1E1eF9LWkp6VjZvczc4RnVUUE9zSV9LZU9vRTRoMVZxSUFQcmRLR0NFMmE4cWVoTmw5WEZUVU1TUGNUSl9JUThY?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-03T11:45:12+00:00"
   },
   {
     "label": "S&P 500",
@@ -142,6 +150,14 @@
     "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPekpkb1lGekZXb3pNTUJpTGpaYmFUUmlNNkdVcm85b0VIbjNWdkFMTDhQZjZhemFEam1USlNXTm9uZzVRTGlBc1RtU3VtdThnZV9MZHZHZ0d0eVlTOUlMb0hDU05NNUpKY1E1OEYwQUZ3cUFrekxGSWx3eUVWMzRlSVZObzNSOFF3S1ZmOWR6SDBoN0hid1VhVGZGNWoxWkEzREZ6U01KNE5ZWksyZEw0a1BVZHpDbFZPX0MtNVlMbEc1eFlraDQ5ZC1PS2l4REpqOGtGaGtFSXdXaEFvRTQ3UFF2QThrNGxyeEZxakJVTjhOUzFMTTlKR2dFZDhGeVJ3WEtraUR4QQ?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-02T22:11:00+00:00"
+  },
+  {
+    "label": "NXPI",
+    "topic": "NXPI",
+    "title": "NXP Semiconductors N.V. stock underperforms Wednesday when compared to competitors - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd0Yzb08xQlVSNXZVRi0teENvZnpEbnZCOHhJRXZ3eUpGc0NJY0Zyd1J6VGQyUmVqRnJTU2ttQVJZVDJrM2lOUllLQnNkRFBtc3Q0NGUtMGJoTUVMWU1CU0oyemdUYV9uV0pEdUxWUFdFWFJVcjQ4WHVHT0RWblRfWDRKcm9rUFZhSmh3ZWVIRGRqWmF3TzJ3aW9FcV96WW1GdEt2UXE2V0ltQnJQWmgxcEtrVS00RmlTam5uUU5JUGVrSng3NVBOV0FQOWd3ekgwazF1SWRaQnFlY3Vuay1Mb0UzS3pSVVd1cWpsQjh4OFk?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-02T21:45:00+00:00"
   },
   {
     "label": "CSCO",
@@ -454,6 +470,14 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ0pEZ0dWeXRmdEFleGVqTFNYb0NKOXVCcHpjM2swVWNvY0ZSSlE2X1hWcVJJaWFVdFFOekVIWk5WRlU1RWZ3SHQxWDJpVnp2cTk3ZFlicjhvX2xPTHVyMm9kM0Z4bGN4bXJfWlZKcXR1RHVTWWlvNkFnaE1BZmhDUFlJd0l2VEF1?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-01T12:31:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Wall St brokerages expect Fed to raise rates in 2027 as inflation persists - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzhJdzhfNm5yMnlwNXd5UjA4TkpYSEtzX2d3YkxDdkgxaGRjdjkwLVRDejdkc3JEOTFQRHBSWHJHa1NVWkY1V1pRVVNGZUcxMWowUnJGT2tmenRxdG5GdzFmYm1JM2pSc2h5N0dnX0lIejBTdWNyOUY0cUFUczRnWFo0UG9Rbnd6VFBBaUZqU2tyRE4xTnlRX0dkY19GbDBlX2hoRTV5N2tkTktFNEV3Qk8zT1FHNzViWkE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-01T12:22:00+00:00"
   },
   {
     "label": "Anleihen",
