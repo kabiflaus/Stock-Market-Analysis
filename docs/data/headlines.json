@@ -1,5 +1,13 @@
 [
   {
+    "label": "TSLA",
+    "topic": "TSLA",
+    "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSXRuWUw4aG1XNHlSZTVlN3VSTTQ2elFPYk1Nc2FYRmJfcVJFWElFeGJORlEzVTM0NkJWUDZhc2ZfOEtyZzlqVXdPWnlhNXNxenVZM3FQOWxzV0I5YzF0Q0JMSndkUUFjaHZYSUJqcEVtb0xmUTZ2YWZzTU1DenhmcjVLTmXSAYoBQVVfeXFMTjFYLXdXUVRaTk5rR002d0lKQ1A5SUlKOFQ5a3dtMk1SN1k3U0ptTGJ3WjM5WjRBblFySnduOF8xS3EybFFqeVZiTlpGZEtxX09aRExNRFBjeFNJVnhkMTduZmM2ajBOWXItbzhlVGN5WFIxYV9wZDROSHVGYjRPakltaWVsSmgxN2t3?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-07T17:26:00+00:00"
+  },
+  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "Stock Market Today: Nasdaq, S&P 500 Tumble as Nvidia Leads Chip Stock Sell-Off; Tesla Plunges After SpaceX Merger Scrapped - Investopedia",
@@ -158,6 +166,14 @@
     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0t6MGZyTzNVUUlabTNEc0Q4NWxTd0ljaHQ3amxqd3ZPVjd3b1pDMmhwYnNDS3QzdTZfOEJXZWFZYTdnek5TNFo0dnJVN0RfbklmX29oMVRIY2FMSXJmelBDUFV1TVpqXzFlLU12dzdFcFpSYjQyNkRoQWxkRW9YZ21KMTg4Mkhha1hEbTVXdWxGRzJBZkN3NlMxbkJtNVdFRDRGZQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-06T15:51:49+00:00"
+  },
+  {
+    "label": "TSM",
+    "topic": "TSM",
+    "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-06T15:51:21+00:00"
   },
   {
     "label": "Energy",
@@ -776,19 +792,19 @@
     "published": "2026-12-03T21:30:00+00:00"
   },
   {
+    "label": "TSM",
+    "topic": "TSM",
+    "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street’s $590 Target by 2028? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkM3SFktelJqSlJzNFlJU240eVFvdU1pTUprRmczbUhQMmVHYVNwSW5td053X2lYNnhITE5QSUE0a0x1TmduVi1xeElWVG13TzhxaXdIN1MwdlRZa3IxRTdPVWZMbG9LREJUTUR5elRjZ0R5blo1ZUJ1TnNxVXJibS1zczNfVVJxUFNxQ2NUSFA1dXNFVjc1MU9uRFc0Sk0?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-03T19:12:44+00:00"
+  },
+  {
     "label": "AMD",
     "topic": "AMD",
     "title": "AMD (AMD) Stock Could Trade Below Fair Value As Its 292% Run Continues - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU1ZYVWNhR1VrUGJpNFpMSVJaWkFaR0RfTkctRHR3TnczclVnNXE2UzRpb01ZZ2JSQUFOUXFCUmMtSk4wdnhranV2d0VldFFJU08wU0J3R1BMaS1mN2dkS1N2TEl4S012UlFOUnJzWFBOYXp1WGNHc1oyR1VrUGVuRndQYzUxX3YtSTBmNTlIS1UxVDJL?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-03T19:08:25+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq waver as crypto plunges amid encryption fears, Nvidia CEO Jensen Huang faces Senate hearing - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQN3ZqMVNoRkdNT2xVeC1UQmRMMEgySEZUYnF5S3h0UkpLY0dGZF9GbFY5T3ZXV0tkSl9ILWJoVHpnLTZYR2xWNVVkOWRJb1pKYTgwOGREYV9scWVDc18tY0RLUUR3M2drbEwxR1BnMmV1bUhvakR5MHBVTW5yY0V0VjM4TnI2d0pxOFo2a1lFbXg0MHpxMVZJMy1vLXpTa0RaMmJzY2lPOTBmdHg2SE1KR1N6bE1zVU11ZUQybnpKd09aYU1Ga05r?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-03T17:25:08+00:00"
   }
 ]
