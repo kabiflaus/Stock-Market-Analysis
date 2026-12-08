@@ -48,14 +48,6 @@
     "published": "2026-12-07T21:38:53+00:00"
   },
   {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-07T21:21:06+00:00"
-  },
-  {
     "label": "TSLA",
     "topic": "TSLA",
     "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’ - MarketWatch",
@@ -80,6 +72,14 @@
     "published": "2026-12-07T21:11:00+00:00"
   },
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tSlBLb3dVeTRTaVBVUWFDWmRfMUc4TzdFdjI1WGhISl9IVHJqZWpjcWVIR0VZZXRzOVo4QjBIOHBvWTVmRDRUaWh3bTlueGZSMDlrdDJ2SmJFanEyUk9kYW91M1dOMHJ5eVhHM0JRaWNfYjVRaVNn0gF8QVVfeXFMTjNNZ1JvcHdCaHZzOHMyUllYbHRDWTdEd3BXVjdIdFMtS3JOaHA0RHJnOVpCeU1XVlNRUHltU3F1UmY5aWhzSGNaeHZuWjdUUVZEOEdzRl9jMkNhZVVuWmFSWjhqdkNXSXgtX0NJVFVCQjk2M2ZLbnJlRk1JTw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-07T20:51:32+00:00"
+  },
+  {
     "label": "TSLA",
     "topic": "TSLA",
     "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more - CNBC",
@@ -96,6 +96,14 @@
     "published": "2026-12-07T20:42:19+00:00"
   },
   {
+    "label": "TSLA",
+    "topic": "TSLA",
+    "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T20:25:30+00:00"
+  },
+  {
     "label": "NVDA",
     "topic": "NVDA",
     "title": "Stock market today: Nasdaq, S&P 500, and Dow slide as chip stocks fall, bitcoin stabilizes - Yahoo Finance",
@@ -110,14 +118,6 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-07T19:43:21+00:00"
-  },
-  {
-    "label": "TSLA",
-    "topic": "TSLA",
-    "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T19:38:48+00:00"
   },
   {
     "label": "NVDA",
@@ -886,13 +886,5 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOajRJN3l1eTkwR1BobXBydk9fcV93YUg3X1ZoSWlJOURFWW5ZbHBVRkw1eDBiMmtSOTBwTDlGVHZYY0tuSTRiNGdtODBVcFV2ZVM4UnoyRXUteVZPYmpOR2RiSTM2R3psMjZYX3NJclZCLW9HcFdpYS1GQWdZNjdQUmotZnBSa2l5RlFQUW1mRmZoUm8?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-04T04:51:00+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Why the stock market frets over 5% - Axios",
-    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9oTTFkVUNsUUJQZzR4Ums2cXJ3V0J4dnBlaGp1eGZvSlhYY2pINzhYbjlYTlk4a0FmLTU0cjdVQ0tXU2oxMkFPSXE3X0JfMnpvZkw5c28yNlBuc09wOWRVYTVONUdOcGMzTkFvcUxuTDhZUQ?oc=5",
-    "source": "Axios",
-    "published": "2026-12-04T02:46:25+00:00"
   }
 ]
