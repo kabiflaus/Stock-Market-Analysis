@@ -5,7 +5,7 @@
     "title": "Stock market today: Dow, S&P 500, Nasdaq wobble as chip stocks lose ground, bitcoin falls - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFNzZk9LZV90d1NMX0RTR2tUdEl6S0hYUl85WUVhci1mU2dhTDlCam1FOGgxTzFvU2VaUlpVbmVic0pvOXBLbjFfai0wRG5wMlhDX1BrOHdoWmp6V29IWlhKMjBTcG5kaHJCaFdRRzlTS0JJNFBFYXQ5YWhKLVhGYXl4TWc1LVkyM0kwQ0dkOTVZMkdGRTZJN1JJNjB4N0QwZTZOMjdHcw?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-08T16:24:26+00:00"
+    "published": "2026-12-08T19:10:29+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -13,7 +13,47 @@
     "title": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026, with dot plot in focus - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWmprM3FmUUFqdGJ4ZXZLUjlucl90N0NvNzR4SXV0UEhudU9ILVVUNTRYa3lQbVk1ZXpuS0hESGxvYW9GelhOeGhXcEdWS1R0bzhvUm9Bdkx3T0VUXzV6dWV0THdyOXdveUQ5UUozRmM4M3l5MEpyVXNCbGpLMUtxd3oyalp6MWxvMy0wUEkzcU8zbDFsR1hJalhfTkxSZlFnMHZRMDREcXVNY1B6d1hKd0ctYkl4bThKVDUtSVl1UU9zdF9vSzg2LVBCblllakRPNkZISE55alhxblhSa3pNRWUtRXJna2pzTUVhWnVrQXNjQXZGUU80?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-08T15:43:02+00:00"
+    "published": "2026-12-08T19:00:02+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-08T17:27:32+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "What to expect from this week's Fed meeting - Axios",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SQTdlZmE5c2pCWS13QzdsTjJ0OEtIUjk5c05tWEpZUVlYSlZMQkcxTW5nY09FblBDeGxiMDN0M1NjVklEVkpqOE5fc3Bma3hQZDhGSDAydjRmTTdmVHRVTUNMVDFWX3Fwb2xGNnJ3?oc=5",
+    "source": "Axios",
+    "published": "2026-12-08T16:59:22+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T15:42:44+00:00"
+  },
+  {
+    "label": "CSCO",
+    "topic": "CSCO",
+    "title": "What Could Still Lift Cisco Stock? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVdYSjVxN2d6aVFKWnhYdlFTdWM2MjR5ME1UZXVDd2VWeDJGcU15MWhzNkFybWpQM3dLdkU2Y0VTOGd4Wk9HVmhWYlNiX3BsTzFnVWdWbjRuVG5wWHF6Z3BqSkcxbVl0TmctR1psU25vMXFmTzczYzJWZ0JlWHRNR0NIbkVHSVFwOUJwa2lHRk5nSDNJdDdTNA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T14:27:52+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Zölle",
+    "title": "Trump administration moves to cut military ties with Canada as 50% auto tariffs loom - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQa2tOSWdHS3pWa0hBMzVuNEtIUFZreGNqUE40NFpMTHF6VG8yUW4yaUtyaC04RGYwVG5RUDRGbGppdDUtY3VsUzNjZEkxbF9pekJtbkdHeHNNTTdMUm9tbTNvTjFGOFp6c2laMU5SaEtLVnJ0dWN6YzAzQkhHNXM4RXhmaW1BcnpFWFhqWFdHd3N6TGVlbDNFdlVVMnNZRmREU1pOWG1jQ3o2NDZRZi1oN2JhcTBZSURZV3pfc0RGLWhqRFVUT3BEc1lrRzlDMDV1Tmtjb1hMbw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T14:06:58+00:00"
   },
   {
     "label": "AI",
@@ -22,14 +62,6 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZIOG1tWDV1SjduVFEtaS1jY2F1Z01jQkY2V0tOMmtvYzU0X0VSeHQybmlfRmJuYUhtZmxxNllNVUJPZEl4R2lKaXNCTF9pNjhUZng2ZmhacVU2Rkw2c0QxUVN4U2pfQVhqbmVzNlUtM0dkM0dBZFBmMU05UWtYdW53ZUlOeG9UTDZwcW9OWUhOLXBJeWtpU09VcWQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-08T14:02:01+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-08T13:59:25+00:00"
   },
   {
     "label": "CSCO",
@@ -248,14 +280,6 @@
     "published": "2026-12-07T15:40:01+00:00"
   },
   {
-    "label": "373220.KS",
-    "topic": "373220.KS",
-    "title": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-07T15:15:20+00:00"
-  },
-  {
     "label": "Makro & Weltpolitik",
     "topic": "US-Renditen",
     "title": "Global bond markets are exposing a growing investor fear - Yahoo Finance",
@@ -366,6 +390,14 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHNYTHc0OUpEYkVLQlUtMGh5UVlVTnNDeG9yNkdZSnR3aXN1M3hyZ2cyLXU2SEtiaGlwanZPN19idnU0ajk3N2stX3BMbzRqcUtoNFhaM081Yk1vby1YSnlJR09XTUMtLU5NRTlONW1xcDlCT242TDQ4N0NROEJUWFN6dGp1eW5UM2g1MnNKanZfYWlSVXRWTkhB?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-07T02:37:00+00:00"
+  },
+  {
+    "label": "373220.KS",
+    "topic": "373220.KS",
+    "title": "South Korean battery maker LGES resumes some production after cyberattack - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-07T01:15:00+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -750,53 +782,5 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV2dGYWt4d1J1RzFxOXliZzVOTzlLMFU4UTN0dFo0UEJGcUJwNjJQbUtkdGhZMGZ0SWdTZWo4S1Y0OUc4N1k3d0xiRTlPYnJzdnB5V2VvLS1YWTBVZjlBbzZmb0lQR1BuTTkwNVJCS1dnbG1MZjN3bXdqMHB6Z090QS1vdWxUR0tEWWhlR0wwelBFZ283bEE5UjNPVQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-04T19:45:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Renditen",
-    "title": "The Federal Reserve has a new problem brewing in the bond market - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN2xwa05XRkh3eUVrdXVmQU1wTmZKeTF6bi1VckdpZGU5OFU2QUVyaXBMTGNYRm5EUWhxWjZVQ19sUVY0N2RTX0FpSFYxQlQtMFlCbTNOUFhWeVhYeE5ZOW13TWRwOWwyS2ZHbHVvbFNSM2ZlaUR1ZENBeEtaWW55V2MtTmk1aWxlWHpwSQ?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-12-04T18:47:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Fed rate hike seen next week, with two on tap in 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLWpJNGhNc3ZpMVR5cVEtY0k4RzJkbzRXQzVrNVJyeWEtb0VfaWhWZ1lMZTJCNXBQamZPdW9FazllU0M3TllQTjFRby1LSWJOUHZoVEFuS3A4Z3ZCekNwSFVUVUwzOGxYSnF4azlfUXBQYW5JYmdrNnBDYU1aelFpdUtDVzM3UVlVVjhyWUUyQU5MQQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T18:38:43+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "Why Advanced Micro Devices Stock Is Down Today - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPejR0dTlQQUpBcGpZZDNJb1ozU1B3MUtZNkJoLUFNRWxkQVhNQlJBTU1ua0cwWGkxbFc4TWxjd3ZObFJDODRvRVNRVFFmRU4wWFRhd09sVnJkeksyemw0SzZIYzM5aTdLNGEzM1lVbkUxU2RkTzRrQno4eXpJclU5WUY2Uno0RlZHVzhjQllwU3hQc0Z5TTZnNmJRSks4UQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T18:35:02+00:00"
-  },
-  {
-    "label": "ARM",
-    "topic": "ARM",
-    "title": "Arm Holdings Stocks Tumble 9.85% as OpenAI Report Hits AI Chip Designers - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdVhldEtYYTJoaXZTemd5RThYMzRUaF9OdUxWNXRtQmc3OEdRc092NDBuM2NqNG9RWUgwS0FOckxQcV9oRHZPb0lHdTZCQTdueWxxWG1QTVdnWlVLc00wWU9kUWhtMU5weGNXRXlhQ3M2WnN3OTc2d0dUaURxSVRNVkRSSnR3akJQRzFTZlgtbmZmbGRlSnNZ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T18:34:52+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "Is AMD Stock a Buy Right Now? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHJjNGRyQU9nT2VqTFc4aUg1OUdZVkxZOG1ucDRnZ2NlSHVqTlYxNjFCaFg0WFBPTjZudERSS3BNd0JSaWxVcEFvczdpeExuSjF2UUNEbGM1YkpZZ3JFc0g3WEdRYWVaM0h3XzU2LXF5VmYtWm84clRXWklGYUhLNnRLSjBJTXI4WFE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T18:25:02+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
-    "title": "Nvidia is 2026's worst chip stock as Micron races ahead - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM0U1UDBKaUhjUGVFcnNUOWJOcmNhWlFvMXY5SXI4UzJBSmxiakpndm44UFhQQVRiaXRSNGFCMmdrQ2Z4YlY1QS1zOTVISzRybWUwUm9uSWFKWFRZaUZLSHNNak1VXzYwQzNvb1RnbzI5NURUeHdCZkY0S3llRzlWLUVJZTFEaHdSak1naEJ6T1Zxc3VJZGxGMEF0YkNaTmIxeFpYVXl3ZkFwVHpFVDk1bA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-04T17:28:56+00:00"
   }
 ]
