@@ -24,6 +24,14 @@
     "published": "2026-12-09T18:36:23+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Fed rate decision live: Central bank expected to raise interest rates despite Trump urging cuts - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNTVUZTVDYUpzLXlBVF94YTlDY1JlUUxOM3c4WDBYakE1cmZ1Vm03TzRZV2wybmFBdFA1c1YtNDgtWktwYUxZLUlXOWxFeUtWM3pZX3l4V0NLbTJjVGRJLXRJVDgtUVZvMVA0VVJRU3FjZ1ZoVWpFOU9kRGlzUjdNbUpEaGs4ZWU3cDhHRHpZRWJUblFEQXdNV3BxdkotMDduVGlRdkw3QWw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T18:28:09+00:00"
+  },
+  {
     "label": "Anleihen",
     "topic": "Anleihen",
     "title": "Stocks near flat, US yields ease ahead of Fed - Reuters",
@@ -42,10 +50,26 @@
   {
     "label": "MU",
     "topic": "MU",
+    "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX0pUQ2JvSktiM0dXRlR1T3I4R1hSeVYtdEdjY05Mckd2VzBJNUR5OGNCTjNzVXNpZ3dWa2JveDZEbnJjWnBRcFloanBJLVFRZFhVcVlSRHg1U1AtYjRRa2dreTNwNXdyS1VWQ1Riay1mbHl0LUQ2SDJVc2NzbnFEQzQ1akF2RVhUZzg5MnNRLWk4OFNXZ3Z0bzY4T0pRNE5E?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T16:43:04+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
     "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmNKN3dTVXlsbG9sQmJCb29XSE4zX1lQZkNJcXNIcm1pUWtBYjYwblZCNmtwRkJnN0Q1YmpXSjdic1dfdzIzeUF3aFFjOFRRYW92U3FvazdFSTM0enlEMkdJcVotQ0RNN29OUUF4R3Q5NUFueUFRcGxiTW9EckhtZHQycXM5Z1BwMUg3Tkhob0lMTDE5RzZ3?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T16:40:00+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron stock surges as lockup for stock repurchases expires - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREp4NTA3VjRWUmVNWXg5RmxtSTdUTDdrTndsRXltN2RvNkVNTzBHTDFEY21vdlBvNTE5aGFVb1c5U1p5c1VWM1JyTEtkTS1Oa1RwdHg3UWphLVB3WFZjVndtU0lseUF0OGJRa2dBNWJqa1JrVkJObF8zS2RCOUlGXzVzLTNHRG82MF96MHRvdlRGcFA5WW5xOE5seExVVldXT1EzM1p5SFk1TlN6ZkZVNWtlSlpyQTVOWHc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T16:06:51+00:00"
   },
   {
     "label": "AI",
@@ -62,6 +86,30 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQWcwa0p3RTBiTUhiekNEVXVsVkxJSGRMZXdaTDdqQUk5MnZqS1FvWENHSTBMV0pNMTZKZDBtVjR3Mlp3dno4M2IzaDd6YzRlaXNpN19CTnRLZkZ1bWFuczhNR3V4OHdDd1ctUVVtS0ZUMXEzOGkzUlBiT1dMdEFZRVctS0NfU2dDRUJLSjNxZVNvLURuZTQyVTZIenZqSDMyRTgzbDJB?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T14:38:28+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T13:13:35+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUx1blVUWmplNm1hQm03c1pkcXdDTDRPUUNNZzA3a0RKN0stMVZfamwzMjVNamd1VUhNSmRaa1FWRzhMSVhTbGJxRUxOSUFvTkx0RFBVVVRfdDV4c1BWOHJZZHhDUEFHd2RxUjdTZ2hyc1htaWpVampIS1RWYzJ3NUVrcGdRU1pKS050LUtMcGJveVFfRjU4QWY3SExGZ2JIWTMzZjYtanRXam9ONWpibg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T12:57:54+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Trump aide Natalie Harp ‘emailed Fed officials urging them to cut interest rates’ - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVE0zQkZOU3hVNWI0SktNdmF0MHNBd2dfNW1GN19sVU1ucFNici1QZXJSV1BoYllYLWRDQnZOdHFNZ1RjUnM3OUxnSzY4RXJJWGlVcXRYU2dIc21zdDZtUk9zaHcwYTlJS3NuX3VWSGdVanRPVGFnRmd6elpfSEpWWS1FUGd2cENNVkJxMEhXaHlTZWNPQm1ENVZ3OThsR0dMV2VrZnptZzBfODlfT0E?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-09T09:38:00+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -758,13 +806,5 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMFNrTGtFbmJCMVpxdXVyV2duaUtKQnJFUlNJQ0N2Z2NDaS1adVZOdGtzT19YTG96dms0emtlcTlxSkxMUWkxbV9Qa0lPc093Z2tvSHdNZnA3Ym0tTm9NZFZnOFczQjI2XzhFQmZHdWJ2M2c0OXRTdkZJNnA1ektlWGtuOUZOa3o3TDROa1ZkMEZjUXphd3JV?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-05T20:08:33+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
-    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHBYQkFJaXFDNmRBWWpYR2t1aXpMeUhKYlVwMVRUajh6eU54NzR3YWxqdnlhRE95ME1uNDVKN3ljUmNSYmItcnlfUHgtTmRPLUszX3dhV0dnckZDRUNONTY3RWRJOUZEeDRySlFCNzhvbUU5RUxfNTEzbWpNWDByVUVJakZUQmxwZ1ZOVFFJYzNWWXVSTWJZWF8zNVRMZUdWVTFaZzg3V0dzYngxVnBPYmlTVFA1aWN5ZlRKMjlMWQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-05T19:16:29+00:00"
   }
 ]
