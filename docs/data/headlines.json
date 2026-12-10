@@ -1,5 +1,13 @@
 [
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Fed raises interest rates again, defying calls from Trump for a rate cut - CNN",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTktDYXBwQUp5bjlFYlBESWlKMDBnY01kamdjbFptMkZ0NVZyaV9mQTV5dzBmcWJEQUQwX1NmaGwyTk9aOHpHVVRaZER1T2d0Q1NNUGJ0Y0ZRRzV4T2FJOUY2ZDV0VjU0T0tMb2dudnkyTEl0VHlaUzB4MGo0aGpFSlJ5YTgtWXpQcFRnb2NHVGo1QQ?oc=5",
+    "source": "CNN",
+    "published": "2026-12-09T22:30:00+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes - CNBC",
@@ -32,12 +40,20 @@
     "published": "2026-12-09T21:30:00+00:00"
   },
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-09T21:25:51+00:00"
+  },
+  {
     "label": "ADBE",
     "topic": "ADBE",
-    "title": "Adobe stock sinks as 2027 revenue forecast disappoints - Yahoo Finance",
+    "title": "Adobe beats on Q4 earnings, but 2027 forecast disappoints as AI disruption worries linger - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2F6VkVlUmZ6dEpSVjhKd0NBNzFKUkpsTGxTckNEWXRERUZlWjFTTFpPRFUwanI2VkoyT1Y2Z21zS2dFRUFQN2pxQnVNeW5ORFI4WUNsVUpjV3hycDItSEpBVWRESS1xa1RYWGJuWW5HVEtZRWRfeFpaZGNkT0lrMHJmYS1iTTc0NXJRbVVlbWJJTHlnQlBjaXUxNjVZam9iMW1tOV9aYUU0T3JodWRzZDBoaHRiWFBsSHNmcHdwN3E4Ti1IRHV6WUZkZ3ZIelYxQnJFeDVkcUdRR2g4RGpyTA?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-09T21:20:48+00:00"
+    "published": "2026-12-09T21:14:59+00:00"
   },
   {
     "label": "Anleihen",
@@ -46,6 +62,14 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYXV0enZIZDVXUW92REREdWRhVXJJSXh1OEtFZ1hlMG1OUUpFUVF1aEhZWHQ1bUQ2WUozWndrM0hLendReTZjLTFyQlpDdHRweGVXOTd4Rk1xVlYzajd0MFdndk9RbFpWZDZFNnVNMlhmQkZkbFJTN3FYOEQ2NE1oZkFEQlhrWnJadzhWZjcyX2l6cFhvOTNEWlpDWEZKSzVpWnc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T21:07:41+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
+    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE?oc=5",
+    "source": "BBC",
+    "published": "2026-12-09T21:02:37+00:00"
   },
   {
     "label": "AI",
@@ -58,10 +82,10 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "Fed",
-    "title": "Fed raises rates, defying pressure from Trump for a cut: Live updates | CNN Business - CNN",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTktDYXBwQUp5bjlFYlBESWlKMDBnY01kamdjbFptMkZ0NVZyaV9mQTV5dzBmcWJEQUQwX1NmaGwyTk9aOHpHVVRaZER1T2d0Q1NNUGJ0Y0ZRRzV4T2FJOUY2ZDV0VjU0T0tMb2dudnkyTEl0VHlaUzB4MGo0aGpFSlJ5YTgtWXpQcFRnb2NHVGo1QQ?oc=5",
-    "source": "CNN",
-    "published": "2026-12-09T20:46:07+00:00"
+    "title": "Fed meeting live updates: Fed raises rates by 25 basis points for the second time this year, projects 2 more hikes in 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T19:10:48+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -142,6 +166,14 @@
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNb1Jpd1Y5YmtZaUo2TUJ4bzFuYWd4bHQ1bE84eGc0X1VZWlFzZ2g3RjFQMGh3MUtXUlVyU0FHUURZV3V5ZVRFQlB3RFdrTlNSVkhJRXhwbDZWdnBjdzFzVmxudG52ZUJhaDdfVEl1bkdaSnpwUi1Yc3gxeFVTUHpXbTQwbEptWkhWTEFHai1HdTRhN2Nqbk1sSlFVd0FqWkxJYTAxYm50QzBQdjVCS0x2TF9BbDhGXzRTUjRXRkRSS2xkcTBRbG1mTXV2RXo1Q1UwdW1vSkRMVkVDSEM0dFE?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T15:02:05+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "EZB",
+    "title": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T14:48:27+00:00"
   },
   {
     "label": "MU",
@@ -512,6 +544,14 @@
     "published": "2026-12-07T20:20:39+00:00"
   },
   {
+    "label": "ARM",
+    "topic": "ARM",
+    "title": "Why Arm Stock Was Falling Today - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTmd0NVAtbVVGX1RzNDZBMWpCMW9vb2ZQdmZCa0NkWHo5eEpxNUdnYVVsTjJvQ3licHltMkFmVHFycndxUUZOZWRhNFZZeldRb3ZOT1R6Zzg2eFp6TUFGOGw4MVNJNDVpZjdIcmM2WmpDbEUyNkN6MVJJVU5jcld2TUN6M2VfZS1tTWNuMkk3M0RPTHhrdi13?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T19:44:15+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
@@ -862,37 +902,5 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMGN1NXB1UDNOY0xjLWJydjkwM2Z4N1ladEk4YU1acGVTc3V6UnFlN0pTSEZUbmIwd1kzX0FReVg1NkxXU3E5TTVTWE9qbXlWLTlWNWxrZmUwaWpWdWtIZVpvTHlJSnF1cWhWQ3ZycktLS21raTR2NVBFVU5WUi1Ndy01T08wYS1YVVJQWDMxSXhNTTFWMHpXdS1uSlI?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-06T09:19:25+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "US Federal Reserve expected to raise rates as inflation bites - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUnV0bXQ1RFRTYmx0UXgwS1NEYnN0STdJazFSTjVvMlZuVFBheVEtd1lTTHQwRldVeTUzUU1jUmFwZkNLN3F5UHQzQ1NYazcybllLX1ZrZTlGRmRKVEVSbllFazRlTWtHbElReDhuR01OZzhWVS1hR0QxbTRjLUNRNGp2MGt0Ym8?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-06T01:23:00+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "US defense chief presses for massive Pentagon spending boost - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-06T00:25:00+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "AMD and Nvidia Are 2 of the Leading AI Chip Companies. Here’s the One I’d Invest in Today - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeFVWZGl3OXZtZnc3UGM2c0FwbHFLRWRCWEhVeHhoOEZTNkEzSjd0aFhhT3VuaGhCX0ZXTlZDbTFxTmg4cEJwd29fMlhfZHR2a2FYREs4Mi0wZVJ1TnQteFNJMjZ1OEJ0aTh0T05uME5ETWZQRWlKN0dTR2ZWcVM0TkZESV9RTWFva2xJUmJMQjg?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-05T23:15:02+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "3 AI Chip Stocks to Watch Beyond Nvidia Stock้อน - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMHNsMjV4RG16Q1NIc1ItRjVNSGdqMUp3aFhFVk9QV2UwZWZFNjNBdUpLR2IyQjVuZXVPMUtBejd4TXhYZ2tidkNiWFJKMlpRSE9MaGNLanR2Rkh6aS15NDQ2dXRxVXpYaS1URUVWX2dTQzFVVXM2enZnUHpXeWU2cTZBM2Znc2pDbG9vWk9XOA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-05T23:11:37+00:00"
   }
 ]
