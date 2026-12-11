@@ -24,20 +24,20 @@
     "published": "2026-12-11T02:14:00+00:00"
   },
   {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-11T00:32:15+00:00"
+  },
+  {
     "label": "LRCX",
     "topic": "LRCX",
     "title": "Why Lam Research (LRCX) Dipped More Than Broader Market Today - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUs2NmlqU2pvUGhES1pOa1JWbXJwMy1MVVJWbVlCbDFzdEgwNzNoSUtReU9NQ18wZ2o5bE5ZaUFjUmFDZ0loSGpJUUFUSmk0alNaVTVScEJYdU1Ya0JUOHNQYk5qS2NHWjJjb0h0R2lUU3UwMmFHbFJJSENfZGFjOXNaV1pUU2ZTVV9QTGF5c3hBSnFBSG8xYg?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-10T21:50:05+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T21:46:52+00:00"
   },
   {
     "label": "AMAT",
@@ -240,6 +240,22 @@
     "published": "2026-12-09T23:55:02+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "source": "AP News",
+    "published": "2026-12-09T22:52:00+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T22:43:22+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Micron Stock Is Rallying Today — What Top Analysts See Ahead of December 17 Earnings - Yahoo Finance",
@@ -378,14 +394,6 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "Fed",
-    "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-    "source": "AP News",
-    "published": "2026-12-09T19:06:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
     "title": "Fed votes to raise interest rates for second time this year in bid to curb inflation - The Guardian",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbWxrZl9lV1dVcXlxNEdtRTNGYnlSSFlCT3Y5cU1LVmZCT2cxVVlEOGVrOS16M3lCaF9POEJUQW9XSVpfZlVsNFBvUE1ScElPZl9hbVowVU1pY2JlU0hhQjMtcGRnT0dfQ1hPSWd2UTJjbm0ycW8tSGQ1ZmI5N3ZGdmVlOA?oc=5",
     "source": "The Guardian",
@@ -414,14 +422,6 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
     "source": "Reuters",
     "published": "2026-12-09T18:08:00+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Stocks near flat, US yields ease ahead of Fed - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-09T17:26:44+00:00"
   },
   {
     "label": "MU",
