@@ -1,5 +1,29 @@
 [
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-11T04:22:00+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T02:49:00+00:00"
+  },
+  {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "Lam Research (LRCX) Stock Sees Modest Fair Value Cut As Analysts Trim Targets - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaW9WQWx5azF2U1BQaGM1OG5QQlJoWTNKSDYyWkc5bDEteWJUT2ZWRG9NaHRrdElXZjZWbmR6bzlTWXdCREFqZjFxU2xwVU1pUU91SXYtQVF3bmRpU2FDSTVqOVROSkhmQlhUTEE1c0JmbzFTa0JlOWVzMXFIbk9iMTFwSm4yRk1sVnFzY2JwZFpfTERLbjNsZw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-11T02:14:00+00:00"
+  },
+  {
     "label": "LRCX",
     "topic": "LRCX",
     "title": "Why Lam Research (LRCX) Dipped More Than Broader Market Today - Yahoo Finance",
@@ -40,12 +64,28 @@
     "published": "2026-12-10T21:30:00+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "US-Inflation",
+    "title": "CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXN3bmJicVBVYmQ3V2NNUVdfd0J1MThFY1Q2aTJ1UmMyazdGeVUxVFVyZkE5UF92WHozMXg1RkpyR0lNM1Z5a05xLTdIMHBBWWQ0WGR2VS04MUpJbWpxR2ZTQnMzWlZPSUQxUTFXNGh1X1B5RWRSQ2xraTZLZi04YUFKLWxSV2NFUnByTkFrUGVhLUE5WlplOTljamVhQnFk?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-10T21:18:00+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUk5WSlIzOWtNUjI4YjNjR0VYMVc1VU93aG9MWEhWRXhSTXA3NFowTGxOWkE5SXREcjNpdlJaWTMzTnBpbXdta0g4eEpoUW5wc0puVEdXa3duVmNtWnRxUU44VnExcmtNQ3hFNTFod0xyX0JIRW9UMG93VWc3Z1ZVQmVRajB1Y3dvQmZzY2htSnltUVRSU19kN2JzajNVbHplaXk5ZU1GMkg5d0dRRG4xNTZZLWU4a3NtTl9HMldrYXc1cm43UFBOamV2Sm52MHhDS24xanpNVjdOeGFreGVyeg?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-10T21:11:35+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-10T21:03:03+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -94,14 +134,6 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNX1RWajl3aHhjMjB5LUtlWGZkcG5lYkdPZUIyaktmYXVVY2tobTdPTlprbDJNTThCbGlIaDNUVjF5cE5XMU5WeENoeURmOVZCYWV2dDhleG5GTFhtQTFGM2JGWFNLSC1JMXMydjItVVVWN1ctV3hQU00zT3JWU3Zrc2d4SXFkcDk0V0dTd21HbGpEVnc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-10T18:11:31+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Inflation",
-    "title": "CPI report today: November’s inflation reading has failed to take the pressure off the Fed — live updates - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMXN3bmJicVBVYmQ3V2NNUVdfd0J1MThFY1Q2aTJ1UmMyazdGeVUxVFVyZkE5UF92WHozMXg1RkpyR0lNM1Z5a05xLTdIMHBBWWQ0WGR2VS04MUpJbWpxR2ZTQnMzWlZPSUQxUTFXNGh1X1B5RWRSQ2xraTZLZi04YUFKLWxSV2NFUnByTkFrUGVhLUE5WlplOTljamVhQnFk?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-10T16:01:00+00:00"
   },
   {
     "label": "Energy",
@@ -177,14 +209,6 @@
   },
   {
     "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T05:22:06+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
     "topic": "Fed",
     "title": "Spot gold set for biggest intraday drop in over one month as Fed outlook weighs - CNBC",
     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpVVlMc0R6NGFtY3FDekNXRm1sV1pHUlFvRmp5Nzh4VDZtWjNuS1RSR0U3ZUNZdGl3TGFJWnM2eU9vcU5Gdi1XYkFXcXRmM1g5V0lmd3o4eVlmVnpndlRlb3Z1S2FLT3JQc3ZYeWRPSUJHd2syRkpiSmhZLS1jd9IBgwFBVV95cUxQUlhUNWo3UXk3WnhUZHlnMlYtcHF3NzNLRlpjYUNua3R1aWdlRUFORE1zYjJLYUprS0xPY3NmMG9tNkozNWtZR2NJVDFvZjFTNFlaQlhCOWdral8xb2wydTdQZzBPeGJ5UDB1Z2ozNXdaeHhvaXFGQzlpSUJSaFpxQXNCaw?oc=5",
@@ -198,14 +222,6 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MM3lHaktGMWtzcWdKcE1EcVRFZy1uUnJGdVBPUE5DMl8welBWVTRDa1NJNXBzUVFmbGRfNnU1ME16ZU93UXd4czJOY05aczNXMGlHSVZyM3J6cF9tRDd5VGFQQXprUnIxUjRCZzZEMU13Y19pWUdR0gF8QVVfeXFMTXY4RVJ4XzgzOG42cFpLUTBqQlJPR1dJMThqSjRGX3dZU1JnRjdiUXBLRzlmeTNOWnBndGpHVzlJaHlTSUVmSlJEZTVfcVA4VXNENEhMVTRiNFcxWG0yNnRXdGxVVVcyYlMzZklCaE9LZ05wLVdUTHRIR01PcA?oc=5",
     "source": "CNBC",
     "published": "2026-12-10T03:30:36+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-10T01:38:49+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -254,6 +270,14 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVhhWmJ3Q2Fac0ZiSjRQWG9xb3EteC0xcXRDRUJnQlQyU1VacGloRDJaWmYwNnJwMktUUVZNTGNkVnB0YzRTZnEtbVI0YWNFck1yVnFpYURrb1NfN1VWclZGUUszeUg4VmJ3NjJqdm1OM2J0cDhIUHhWbzN1VDFoS1VYeUg2ZkRKTE9mLWwtZVRYRUFwb0E?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T22:09:17+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T22:06:00+00:00"
   },
   {
     "label": "MU",
@@ -384,6 +408,14 @@
     "published": "2026-12-09T18:28:09+00:00"
   },
   {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "US Congress backs more money for military, drops plan for closer Israel ties - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUjVXUklzMHR5Z3FuOHdSYVppamlHaHQ5MzcwTnNVV1F1d29iSkVBYUtpcmdOOU9NZmJhOGtOeGhBNU93cjhheWRjQ3NxMm5WcjRfZ1J4NGVfZGJKd1hqMno1UmdOaHlrVWI1Vk41TGhXcGNKTlkwYzFtTk1vMGwyVUZQMHhYZEswa2t2U01ScnZMQXJtcUpJMlFQNA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-09T18:08:00+00:00"
+  },
+  {
     "label": "Anleihen",
     "topic": "Anleihen",
     "title": "Stocks near flat, US yields ease ahead of Fed - Reuters",
@@ -414,6 +446,14 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNREp4NTA3VjRWUmVNWXg5RmxtSTdUTDdrTndsRXltN2RvNkVNTzBHTDFEY21vdlBvNTE5aGFVb1c5U1p5c1VWM1JyTEtkTS1Oa1RwdHg3UWphLVB3WFZjVndtU0lseUF0OGJRa2dBNWJqa1JrVkJObF8zS2RCOUlGXzVzLTNHRG82MF96MHRvdlRGcFA5WW5xOE5seExVVldXT1EzM1p5SFk1TlN6ZkZVNWtlSlpyQTVOWHc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T16:06:51+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "AMD Is Down 32% From Its Record: Where Is the AI Chip Stock Headed in 2027? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGpVckg5SlVEcUEwZU1rUDY5al9FNE5mamxaLUNwYy1WWm5fZF9tX2g5MnQ3X2hCWGZmRTF6Z1ZtRmVoZFVfQ3o5Z1VRSjRvNzVJT3FnVVB5bnZKRlg1eXBxVUh0cEtILW1SbVlEMkJmYlJUMm9pTXZoSHhUY1B4NDBhR1FTZDhMYTZZRG9SbUV0RDA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T15:20:02+00:00"
   },
   {
     "label": "AI",
@@ -576,6 +616,14 @@
     "published": "2026-12-08T21:47:00+00:00"
   },
   {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "SK hynix Stocks Rise 2.92% as Seoul Rebounds Despite Bernstein's Memory Peak Call - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORWV3blp6Vk1zVHF4TEVaRWFNeGs4LUhhMTI1aDJMUHdQS2tEbkowYzFvak4xWHh3Y2ExMzlWdFhCSTJxRVZBdVZMNV9NaWp1ZFFqeGhlTnF3cDFqQTY0TTFHQTR4djU3RDYyNFQ1UU5nNkt0TWdkd0QtMWRlS2V3U1N6TVhzWUdyRmgxYVhhMmg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-08T19:09:33+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Move Over NVIDIA! This AI Stock Could Soar in 2027 - Yahoo Finance",
@@ -614,6 +662,14 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZVNtN3JJVjNXd0F2MmctdDdMbThja1hVOC1JTTZzanpwQkQ1T0h1MmxSZDVuTW5iU0YyUWJGUENid1AtQXdYcmpuRG51eHlZVkNSWTR3WF8xbkFSRHVMcHB4N3NEazhSUk5weWE0c0RtanpnRmRFOE45YVB2OGZPWU1oZnRhd1RQUzVSNUx3RzlOTHVTZE5qU2dlc2FndzhiTjJVZ0h3?oc=5",
     "source": "n-tv.de",
     "published": "2026-12-08T16:48:09+00:00"
+  },
+  {
+    "label": "Health",
+    "topic": "Health",
+    "title": "Vertex Pharmaceuticals Inc (VRTX) Stock Price and Data - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Fa2RxY0pKZjU4eWktSld1UjIwakQ0Q2hYVGFmQnVsZ0R5MGlQTHJJcm16djRLVDlXd3ZQVWJGMGZyWDYwSVJ6QUdud3Ntc1NWMEw1Wm94SERGSERCbnRZSEJfTEZqRHZT?oc=5",
+    "source": "Business Insider",
+    "published": "2026-12-08T15:45:57+00:00"
   },
   {
     "label": "AI",
@@ -744,14 +800,6 @@
     "published": "2026-12-07T21:20:00+00:00"
   },
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hU1NKZ1A4OWdGOTJMMzhmZi1OT3lkX3hnWnczRUlDZXQzLVYzRS1heE45aDJPeVRHVm96V2RhM0NmQlBMZUdacnVzYWZ6ZzJIYURGUVZxZTdhX2RxWjkyR2ZEWmg3UlQtV1VXSlZnQnZ6bW5mTjFR0gF8QVVfeXFMT042YU9QN01fWUxiTEpXNVJMc3lIOHl3ZjBOOG00X3ZmZXNxX3gzZDdodlQyY0VGbF9YMUh1WERBQTQtbURMSHV0bGFad2FJLVBDeWR3Z2tDdzJIaWRreDZST1hFNjRCUkYxT3JkQWcyX3JWVncyYXhUdTVnTg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-07T21:14:00+00:00"
-  },
-  {
     "label": "NVDA",
     "topic": "NVDA",
     "title": "Nvidia's 'secret agreement,' shareholder lawsuit send stock lower - Yahoo Finance",
@@ -766,6 +814,14 @@
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQem1WMmxfYlZIbktTTEhyNkg2YmdGbnc2ZjByaTAzYnlCSThYM1pPM3JRZ2U1QnExNFVrc0tEaGcwRlNUU1NlZUlNQnNSdUNSdGgycnQ2LWxjWVl4UWVhSWMwbXBYYmFzVjh0ZkxLUDVuNmtMT1JYMkg5Uks5SnR1d0l2THJVMm9XZkd1ZW4yVFhXeFQ0b2ZjQUxfT2J4ekZCbDJYbGVCR29CMEJqMUNQa2NVMA?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-07T21:11:00+00:00"
+  },
+  {
+    "label": "INTC",
+    "topic": "INTC",
+    "title": "Intel Stock Is Up 48% This Year. Is It Too Late to Buy? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcmpFeEEyRHJveXFmem5VUUtVWmEtQ0tITTRuWlZ2ZkVKRUlPRlBmVUM0QzZVa0xsYkV2ak1ya1k4bDJoNi1YMWdkVnMtcENrcmpfNzhELV9wdExqN29NNUw2ZFMxT3h3a2NOc1RvWlplNU9JWW1YS0xqc2VJNXBxY1R2ZnZkN2dSSDNCZVFUR3k?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-07T20:53:02+00:00"
   },
   {
     "label": "S&P 500",
@@ -1030,37 +1086,5 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNXU1YVVyQzhjeVF4eUw2WUNod090UTFVVFFNcjB5WlFWRkU1ZGkzV056bEN0WHowTHRLa1JhNFJ3TEFXTi1qT2RQT1VzNlUxZGN0TUgxRmRNQ3RVTF8wb0VxTUZ3eHFTVnQzS09zMFNfZERUb2hTMTUzT1NfeEZGTXdkX0ZyM0hLcmIzWjRmckVoUDlDODR4OWwzSE5DXy1CUHFoanA2Rm1QY3N1V1NHVjJzYVM0bzFCcmdwYWNBOVM3bGtBczhvb0k2bUsxY0NtQnhIUzJpcjlWbWs?oc=5",
     "source": "The Guardian",
     "published": "2026-12-07T07:23:00+00:00"
-  },
-  {
-    "label": "373220.KS",
-    "topic": "373220.KS",
-    "title": "South Korean battery maker LG Energy Solution resumes production following cyberattack - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmtWYm9Sc2VoMGxmS2o2T2N2X1prQXp2dmZpQWpaLXV4eWlMR21xTF91TTRyOHhybFpWV3N4S0xCbk1HbHFWSWh4T0tFdGxab0UxQ3hnSjRrdGtEN0xtUWstTXQ1ZFYzMWtRSlVFRnU0d2JNQk81dVdJcXlYZVA5MXUyckRCTERzdmtrcjExcXF6aXh5?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-07T04:14:00+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Dow, S&P 500 Futures, Nasdaq Futures Slip As Fed Rate Decision, 23-Hour Trading Launch, Nvidia Fallout Set Week’s Agenda: MSTR, GLXY, IONQ, USO In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVi1OcThlNmwyNEU1Z0dobUFnUUs1TGNYV1hKa0wtTFEyRUkwSkVVSnZkS2Z3RnVNWUlpREk2ZXUyUEVVSlF6SkFoWV9DZVlYWnNEaGRNRXozWERsdWI2UlNLM1BUNG1KUTkxMHFwSGFMd3d2RFRyTVhyMFJlMmF4TGxnNHQwNklrTl9QLUtYbExlZG8?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-07T03:52:00+00:00"
-  },
-  {
-    "label": "373220.KS",
-    "topic": "373220.KS",
-    "title": "LG Energy Solution shares hit 2-week low after cyberattack halts global production - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMHNYTHc0OUpEYkVLQlUtMGh5UVlVTnNDeG9yNkdZSnR3aXN1M3hyZ2cyLXU2SEtiaGlwanZPN19idnU0ajk3N2stX3BMbzRqcUtoNFhaM081Yk1vby1YSnlJR09XTUMtLU5NRTlONW1xcDlCT242TDQ4N0NROEJUWFN6dGp1eW5UM2g1MnNKanZfYWlSVXRWTkhB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-07T02:37:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Renditen",
-    "title": "The year the bond market got hot - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN093aVVKVDlld2xnSkVsOFBYV05SNDRuenNGM3U2T2UzVEhwWEpWWmlHTFhveXhDeS12WC1lRmFZU0htVXhjQzExTVB6enNDMzgxd3ZvUFduU3k5R2VGbEdPZlZhcFpnY2ZuT21NNkIydHRwc2FfNzgxQThjbFQ1WVhFV3NGNDJwRjB6WA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-07T00:06:00+00:00"
   }
 ]
