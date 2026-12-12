@@ -8,6 +8,14 @@
     "published": "2026-12-11T22:01:44+00:00"
   },
   {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-11T21:44:14+00:00"
+  },
+  {
     "label": "APA",
     "topic": "APA",
     "title": "APA Corp. stock underperforms Friday when compared to competitors - MarketWatch",
@@ -38,14 +46,6 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmtPLVF4RUl6Ukg4RFg1TjdGNEpQMnB4a1A3SGNjcXNaRnpVV0VQN3FkaHRORW1sb1N6MjNKU0Z6dUdtQ2t2ZUVDMEt4NXZjbzlmVHV0ZDQtSTczYVhONFlfbklFdjRIZ3NIckJKd3hjVWVKank1ejk3QkdKaGNxQnRRZzA3Sl95bEtKTjNhQnFCZw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-11T21:16:43+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T21:01:35+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -120,8 +120,8 @@
     "published": "2026-12-11T13:55:29+00:00"
   },
   {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
+    "label": "Energy",
+    "topic": "Energy",
     "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
     "source": "BBC",
@@ -180,6 +180,14 @@
     "topic": "Öl & Iran",
     "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNd9IBdEFVX3lxTFBKeTBFc1F5ZTNtenB6dzRSNE1sTWR4dDlQcWtCMHJMQXcxbGFkOG1seUJIQ1lQMzNvcnNkeF81SWRSMnIzZkdXemVUSlMyT1VWY0FhdFJfZGxnT2p6RVZ2SFk5R3F4cEl4dXhOQnBzUm1FaUJf?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-11T04:22:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNdw?oc=5",
     "source": "CNBC",
     "published": "2026-12-11T04:22:00+00:00"
   },
@@ -368,6 +376,14 @@
     "published": "2026-12-10T12:45:34+00:00"
   },
   {
+    "label": "AVGO",
+    "topic": "AVGO",
+    "title": "Broadcom Could Benefit From Google ‘Asking For More, Not Less,’ Citi Says, Naming AVGO Stock Its Top 2027 Chip Pick - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOR0Z5MkJCdnB2UVdCTEF4S0xucExDVEgwWTdfOVJzdlFIVWlaSk8tNk43cWstaE0zN0UwY08tX0xTRXJRWHlqR0hlMXQtb0I3STJSMVB5VE54U0JsT2pQaVVVazlPeGRzemtFcjFKT1dpS3V2U3hfalhfX0k0bTdvQkNqbXNtVm1aY1kxYkRCRE9Sa2lmZVlkSzVLWmtkZEhyN1E?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-10T12:16:29+00:00"
+  },
+  {
     "label": "Anleihen",
     "topic": "Anleihen",
     "title": "10-year Treasury yield ticks lower as investors move into safe havens amid equity sell-off - CNBC",
@@ -552,6 +568,14 @@
     "published": "2026-12-09T21:07:41+00:00"
   },
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUx1blVUWmplNm1hQm03c1pkcXdDTDRPUUNNZzA3a0RKN0stMVZfamwzMjVNamd1VUhNSmRaa1FWRzhMSVhTbGJxRUxOSUFvTkx0RFBVVVRfdDV4c1BWOHJZZHhDUEFHd2RxUjdTZ2hyc1htaWpVampIS1RWYzJ3NUVrcGdRU1pKS050LUtMcGJveVFfRjU4QWY3SExGZ2JIWTMzZjYtanRXam9ONWpibg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-09T21:06:45+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "Fed",
     "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027 - BBC",
@@ -678,14 +702,6 @@
     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-09T13:13:35+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTUx1blVUWmplNm1hQm03c1pkcXdDTDRPUUNNZzA3a0RKN0stMVZfamwzMjVNamd1VUhNSmRaa1FWRzhMSVhTbGJxRUxOSUFvTkx0RFBVVVRfdDV4c1BWOHJZZHhDUEFHd2RxUjdTZ2hyc1htaWpVampIS1RWYzJ3NUVrcGdRU1pKS050LUtMcGJveVFfRjU4QWY3SExGZ2JIWTMzZjYtanRXam9ONWpibg?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-09T12:57:54+00:00"
   },
   {
     "label": "ADBE",
@@ -958,13 +974,5 @@
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQR3FMWmhUNF9MUXNIQTdxQ1Z1YUFZdWpIb2JmdW9KTkxFNzFmSWFrWTFGUDVLOWkwY3JEckM2cXVLeGluaWp1ZnVpRndVcXR1c2ozZmNBcXdIcTBNNUNveW03SkF1SFJuNWtYNWdwejliZkM2bnQ4cHJwU3E4MTlxVHBnVVpQbGtOY0RyQ2t1OXAzbFUxcmoySkdnWG5MNWVZRDdKYlVDX1Vrc1FmbFYwd3RwU0F3RHltNk5qRGNuUkV6TlZvYU0yRzZHXzQ2SmlDcFNr?oc=5",
     "source": "Reuters",
     "published": "2026-12-08T00:46:09+00:00"
-  },
-  {
-    "label": "CMCSA",
-    "topic": "CMCSA",
-    "title": "Stock Market Today, Dec. 7: Comcast Rises as Management Outlines 2027 Reset at UBS Conference - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVS1ZVnNsQTNfQ253UUhLdGJVdU9ObWdrVktZdE5KWEEwZkx6TXFMWGNQNjVRNGtFMnY0UXE3NERBM2RQNVZuWnFvdTY5dXdaM1RoU0NTcnctNUhnbm5DOFpWdlloeXhiY21MUHlTazlqSmdKM3Rsa2FfV2p4TDVFUUtjUzUyWHhnSTRxTjVWd1l0WEU?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-07T22:42:02+00:00"
   }
 ]
