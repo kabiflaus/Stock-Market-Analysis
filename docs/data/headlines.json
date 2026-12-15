@@ -1,19 +1,35 @@
 [
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T02:52:00+00:00"
+  },
+  {
+    "label": "BMY",
+    "topic": "BMY",
+    "title": "How Much Dividend Income Could $10,000 in Bristol Myers Squibb (BMY) Stock Generate by 2031? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLU04YXFOWTBrVGdOVW5uMlZhNFBVLTFXd1NuNElJOWdic1VSYW4wTlZ2a2xpV19wTjB4dFIwQlAydkZYdkt6bVFHYmRMZnJyRGx5Tlc3WHpLbFZmMWRjeU1PS09MQzJONDhyQzQ1N2FRWHlKNGRqUkdIbVFSaTdaQXpjS0FZaEFpZTlKV2VFTDRWVmd2VDdCQWpB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T02:20:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-15T00:41:15+00:00"
+  },
+  {
     "label": "MPWR",
     "topic": "MPWR",
     "title": "Monolithic Power Systems Inc. stock underperforms Monday when compared to competitors - MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRUJrcGhkOEdNXzB4U3d3RGZFWlJkNWxmdnY0bVJ5Y0NSOGRhNk4xbks1c29tZkc3LXdhakh4RWZZY28xM0ZXMXVmSFdOSE8xMUM4d1NwQ29ra2ZvQ29KMzRiNEQxSFZyLS1vcVRSSmRsZU5RSENmS1NWbWR6cTVjNS04NmRfWFNwRG1ZRjdCS05FYjRwQ0phTjhrZ0NqTS1IXzZLZFVIOVdOaHBza2VnTGxiRXNKT2VuN0l4MTMtU09SbC1UUXBnYWV5SlRKemVwZnlCRXEyclpGVThm?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-14T21:30:00+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Wall Street falls with chip stocks; AI concerns linger - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-14T21:01:31+00:00"
   },
   {
     "label": "AI",
@@ -94,6 +110,14 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUstT0E1ZWl0aEIyTUFXbWZKRjVReVU5aFhhakxSazFrcDlMVkhveWN6UEowZGpkTHRsNkYxZEZkcjNoOGpBVHhsS0NBY1B4UlFjdUlCQXFuRUtERWJjSlUyYUcxM0lFWTlzdGFPcllXUVlIU1YzZFgtT3M1UWdMaERmTzhacy1DSTdzcVNpN2F5YXFaLTBtNXpR?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-14T11:58:48+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "S&P 500 futures quickly pare gains, Nasdaq-100 sees red, as tech stocks relapse - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQT0s3eWYxbVFKTW0teXJHWW1QNUZ1Ukd3dW9MR3RuWkJOTndocDhCRFNlZkozVnZTMEIzeVIzMnV0M201M21lOEtwTE5RdEd3WGt3RnU5Rnd4M1BhQmhvdGx5cGlMUy03NGhJV2Nkakl1aGUteERCLXVFN1hLOHNlYk94TklqRzRWNzBPYXBhalZrdGpKQXdlV1BrVGtpcWpkT2ZQUWdPUWZRb2g1Nm5Sb1hPcVpXUDVrUXVWMXBTM1J5bGQ0cl9wYk1SMHBFT1dsczdMZmIxMEtzd05lYlp5ZUtpODcxZDNRU1hEX3BkZjJnYW9MWVo1RzlCdEhmUlRlMTdqV0JxSnJyQVIxVTQ2Um9aZ2h3THBfZ0FWSjJ5NFE2azhZSjhUNlM0Z2tMNWZETk5waWtTZWJ0MlVVeHlBNlVPb0pPUUpjWE1v?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-14T10:41:00+00:00"
   },
   {
     "label": "Anleihen",
@@ -318,6 +342,14 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0JyeGJXUE0xNjk4WG9MUV9rM1RlRVpMdl9kbUM4VGlFWURkWUVPUzRrX2JtLXNPLXRVWFJGUzNkSmtOaEo1Y0lYYzE1N3pvczh4bkxTQkRrRllkZlJpR1VkNl95d3N0Y1JHTFp2d0dvWGFyOEVuS2w0VzdQbDhVbEdpSmxEVVNtUXBkZHczOU5YamYzM1NZWnN4QjBzRkZBU3c?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-12T02:37:00+00:00"
+  },
+  {
+    "label": "105560.KS",
+    "topic": "105560.KS",
+    "title": "The Bet KB Financial Group Holders Made - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTBBNVpiMC0xczI2ZXVOcGZaZTlDWm0yeHRwNDhQTlR2YnQzY2lONlROV1dOSjJFdmVNLUdpOHVUTlczcU1VX2V5WUxPd1ZUWkRqeVBZTFRfWk9CMWdpdDhpSU80LUVTR3VZNnRUSTBRaEY3WUh1cnZNS1FuRENPd2ZCVW9rcEc5eGlYbUpQdVNYbTZONXpKVG84NA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-12T02:10:00+00:00"
   },
   {
     "label": "AI",
@@ -614,61 +646,5 @@
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sZXdMb0w0QURnZmZHNUZtNkVULU02UGxJRXhGRVc3T25KVHBCbEdReF9WbVNBMHVKZ2lVZlVWd3JKRWZmU2d6ZjZ0b3FtWEgyTEthSjZkdFdYYkI5NnRyYzlRZ2dkWkpBZURPMURNdw?oc=5",
     "source": "CNBC",
     "published": "2026-12-11T04:22:00+00:00"
-  },
-  {
-    "label": "051910.KS",
-    "topic": "051910.KS",
-    "title": "Caught Out By LG Chem's Fall? Here's What Investors Missed - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTlBPUndxdk5LYVpHbzR3ZlRTTElzQ3pad3BjQnFzVzZuUENjVWZDRTJYa1dWemFvcXR2V18tZGw3cXBMQ2RQYkRmRElsM3BZTFVpblZLUTNrQjJBTWNZNUZlUkl4cHRYVWNGN1RRaEZwb1dSajBEcDBZOTFCdXU3aWN5NTlhWGphOXlIU09SaVRtYnBrR3c?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T03:17:00+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Nasdaq, Dow, S&P 500 Futures Extend Selloff Despite Cooler Inflation, Nvidia-Led Tech Rout Deepens — Trump Slams Fed’s ‘INSANE’ Rate Policy - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWmhWeHBvV2JMYlFzUzBqX3N6MUc5T1p1eWdGZzc2NDZDdnEyZnJFMWo2NWlPTXp4c0hselN5NXBZNTBRS3d5ejRsbHp0dy03M1lGTXVBVGl0VGdGZTZuaGhfWkVLTUFvdDlUUFg0YWRPTU1ORFB2bU1nWFRzUF9IMkxxS1ctTF9hR2F4UnkzclMyZUE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T02:49:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T02:16:57+00:00"
-  },
-  {
-    "label": "LRCX",
-    "topic": "LRCX",
-    "title": "Lam Research (LRCX) Stock Sees Modest Fair Value Cut As Analysts Trim Targets - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaW9WQWx5azF2U1BQaGM1OG5QQlJoWTNKSDYyWkc5bDEteWJUT2ZWRG9NaHRrdElXZjZWbmR6bzlTWXdCREFqZjFxU2xwVU1pUU91SXYtQVF3bmRpU2FDSTVqOVROSkhmQlhUTEE1c0JmbzFTa0JlOWVzMXFIbk9iMTFwSm4yRk1sVnFzY2JwZFpfTERLbjNsZw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T02:14:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Inflation",
-    "title": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T01:33:11+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T00:32:15+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVRjQVFuSDN5U0Zvb1hpbUN5MjJYR2QwS181TzRpbV9XR21XZVNsbURVekE2WFhpYXR2UTAxdTAtOVI4R1JPQk1ma0VaSTdIcGN0dEU0Q1lqbklnUVFFaV9jZnc5WGFtbXY0ZHhrbjhRNU81VHkzVml5UzhfYXg0eGhCd05kM09aTW9WTFdnTktXZms?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T00:12:00+00:00"
   }
 ]
