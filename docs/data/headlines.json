@@ -1,5 +1,77 @@
 [
   {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-16T00:00:49+00:00"
+  },
+  {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Oracle jumps but US stocks close down as energy shares weigh - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd1RCNVRFd1FuaWJ6UnF0OF91aGhoOW9ZRUhXT3htSlg2aTZPX2JpT1VnRG5Xa3UtMjc5RlpXZXh1cl9FQ1JvUHdaQmliRW9Mdm84WjNRSXhOSmhEbW9JencxbERKTmhLQmI3cUdFRzJrY0J3SjloVVhsYnpGZ01KSXN0Z29ZRExnakZZQkVyazlJRUlNZHd2RzV6UlU?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T21:31:08+00:00"
+  },
+  {
+    "label": "EQT",
+    "topic": "EQT",
+    "title": "EQT Corp. stock underperforms Tuesday when compared to competitors - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTJNTXFDT2tEUjVOUVJKTnllZHNXWnhveWlEWGJtSUdVdmN1SnhSX0FzQzNTT1hjLXZrQjJ3UmFqZEJLd2VIZnJGSjdTXzg1UWJUaC1xdWt4ZWZ3ZzlBN2M3VEJsekNHeTZjYy14Qnc5SFppenJfdmNKTEEzZ2hsNUxjbWxXd05CQUhVUUt3d0dzTUZaRXd6YXVFVXBSa2duT0N6SV9NQ3VOc2lKb1J0ZHBHVnZSMDZjTjhkY3lROXJYSkE?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-15T21:30:00+00:00"
+  },
+  {
+    "label": "PFE",
+    "topic": "PFE",
+    "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3ZucDNtcEltQXdWZzc3b3g4OHc1TzZRblgxNmN2dHBqaUtNR3hVMS1taVUwV25ObEpWTk5xOHllSDRUYjdkVnFfSV81VE10Uzlob0txZzNnc2doNjF4eE5BZE5KYzNpdVdrM2htSWhUNnNKSTRrWDYyNUo1WUM5c3Q2QzVTS2Y5OTVqa2NrLW1TSWdzOEl4MEJlRWkzUHJWdUdmV0dCWWU5bkVmNnl3Slh0cWF1QWROS0M2VFBsVE45WXlNRFZJbktxMDhRZ2YxQkdJOS13?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T21:21:22+00:00"
+  },
+  {
+    "label": "PFE",
+    "topic": "PFE",
+    "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why. - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXRPM0gtQjVYLVhUa2ZtTlFYLTc4Mzk2T3Nzb2NsU3RadEZpTW4yQ2tnU1lQTmEzM1QtN29wZzVVN01ybnQ3M2pwX3p1eXNSOXFZd0U4cHpkTEF3SnN4elA0WjBXc3BUNmItQ2FqanpDYnNyTWF4ZmxRMzVKblZWZFRqc183M3ZkUVRnVTc2Z01BUnZFMEszUUFQVFFrdFBGeExTSHBlOEtkNzdJbG9fdm40N0NLT2N6NG5xdXQxempxYzRO?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-15T21:08:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1BRdWRtdjhLTVZGUlJIRWx6eUJoYzlDUWpNN2VJMEt2RjR4S1pLWFpKS2FBbzUwNnZmWjRLYldieThsc3l1MXV3ZnktMk16X2xlN3RranN5RkRtMmhwT2dBSTROSHNld2hyelFoNE1mbFZTQ0tkSXBKdmlIMzE1cFZlWko1TGZuRlEtREtiMXBkd9IBlwFBVV95cUxQYnNEZTZMSEEtbnlMRndWVzJnZTZIRVg1SlJaT2U1Yk0xWkRmelZuVnBhbHk3NTY3Ukd5cE9rOW0zekVlVElVNDkyWTBBOWdVWE5ST000VHM5RU93ZEd2dlBMY0ZLelJlOURodkY1cG5ERnd1SzkwSGNUQW1Zb2pUQTdTUm83NUNCYm9lXzBHUHlBMFRSV3o4?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-15T16:35:01+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlBHQXZDVkVsU0JvaVJoS0ZHX2ZjZTFIRkw0VDRRcnJGNEhOdmdtSWlDZjlBRDAxMzcya09iME5aZHpjMFoxOUtueFhHV0dJOUJhbzFfdThhNFVlazF0QVd6Smhpb0JUajc5bThtaTlnY01NNVlwcmF3SGs5NU5CYjdmZjdLTlktRzZFcXplbjM4S2duck16OFI1Sm1iUFVDU3Z0VHlzc29ZbTRq?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T14:44:18+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHBlR3pEcUpERnhOaElVZGVUaEZZZDNKbk94bk9HaWs4NGV3Q0t1d2pTRG1uRlhLbjBKRWVsYnZoMjJjM0VfdnZOcmNMSWJ3QWFYck1KbFhrSThvbUFMWUcxZU9iZktvcC1CdEpVRlUwRll6WU5RZmxhVXBYWXNaeHNWdEVWaEFWZkZlRlpUVmJDd3NPeXpnaXpta3JrZWVqSi1GRVhuRUNkclpMRzN3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T13:52:55+00:00"
+  },
+  {
+    "label": "PFE",
+    "topic": "PFE",
+    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI0gF6QVVfeXFMT2x1TUE0N3RMclJqWmEzckJpNGt0Vjc4YUx6bnM3NmJwb0h3VHYwVERKd2pyYTFPckdOYW5oQW1HVGdRYnlRM3pjTVZSYjFhclVqdjJWV2NVd0ppUEpsaGtmTEdLRU9mWUduREt5SnVXaFdPeVpBNU5nRGc?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-15T12:13:43+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "European shares retreat as AI doubts linger, dollar firms - Reuters",
@@ -26,7 +98,7 @@
   {
     "label": "Anleihen",
     "topic": "Anleihen",
-    "title": "Treasury yields steady as traders brace for wholesale inflation data - CNBC",
+    "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off - CNBC",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
     "source": "CNBC",
     "published": "2026-12-15T07:26:04+00:00"
@@ -160,6 +232,14 @@
     "published": "2026-12-14T14:55:09+00:00"
   },
   {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "Treasury yields edge lower after last week’s drops - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNbTFZN0hQVFk3ZEtKQ1VmQ0pfOWJJRTFFNE1MeU80eDZlMHRqSDlVekZETy01QjdDN05uclNrZ25XNC1yNjA1dnlTN0Zxc3BGNEhMNndpMC15YWZhSnc3bVo3dGVUcHlRb0VMOUVlVkpaZ2ltMHVNZE5YcjY0Z2swYjN4ZnJHcGNDcGpRVVE4N21ManVZdFFRcHVqWUVVMVQzcDd6anB3cGt6T21QZE5YeUZJNjBVQUxmcHItZ3g3UVZmejd2ZjAzN0hfVnl4cldROFVxWFNtTXBUN0xqZU0yVnc4VDVnQ2ZRcG9jUEFiN3ZCWDVkS21zci1oUmxMZmdsVGpieG5UZk9aX1c2OUZvNU5IWHcteDV6T3N5Xy1ja2prX2g1Tml3?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-14T14:22:00+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
     "title": "European Stocks Steady Ahead of ECB Rate Decision as Banks and Automakers Advance: DAX, CAC, FTSE100 - Yahoo Finance UK",
@@ -192,8 +272,16 @@
     "published": "2026-12-14T10:41:00+00:00"
   },
   {
-    "label": "Anleihen",
-    "topic": "Anleihen",
+    "label": "APA",
+    "topic": "APA",
+    "title": "APA Corporation Common Stock (APA) Stock Price and Data - Business Insider",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wb1ZSLWNwUVZzU052Z29GTGNWaVE3MWgzU1BtZFJYOFp6TWNWUGNrbER3bmdPUEtMV3BJQXRfZVJwVzRqMW4xWkE2dmZLdF9fNkxuYnJqLTQtaXlpOHkzbUM5emFOTG8?oc=5",
+    "source": "Business Insider",
+    "published": "2026-12-14T09:31:01+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "US-Renditen",
     "title": "Treasury yields slide as equities fall again to start the week - CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93QnpjY1pWUkRoRXN5cEozcjVWUmVmMm9QRHl6R0R0ckNydld0aDVLa01iVnYxbFM1SFRmeVNsbmZfXzBmeUFfOFRtbE9DNEQ0ZGFNTXFvU0NMZVhHQVNSRlVuMXNsM2RLbXdvajdhNNIBdEFVX3lxTE51WlNaNjJSZ3NzdzNGZ2hDQnVsaHBRMFJNNzdVN0w2X2xrQ2ZRUWFmQlg1SUdPOGxyVW5ndTYwVjV6ZzJkblRrSHFDZVU1Vk1nM1pwdzJpZVRRb2w1VWpzTURlc2tFSEJaY19USm5DaU9VTG80?oc=5",
     "source": "CNBC",
@@ -206,6 +294,14 @@
     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPai13V1QtczEyZk1IRjY0S0FWaGFqeXVOX3g2ZUZjdVNrcEVHOUpPR2NKdHJHbEJPZFFwRFpxanNrTDg0aV8wOUszTTJxdnhzUm1WbXJQQTMwZk52WE1oRnRkMkQwREJ6aXVvZS1WamZfT1RmM2U2Q2RQcUZVMENTR3JjR3JuejJGVHhLVk9Oc002OG0wR2R6dFVMNGVMQXNMdzd5WHFrUHc0cVk2ajVuYXhvTzBhdHZOTl90NE15MHN2V0pRZkJYUUUtZmk3UV9DQUNwTkRrMWpKRXBLTjZQbnViaTdCNnhkOFdFc2pnZzEwdE5iWmdSRVVmcHZ1SEI0RE9GeXM5TXF5bnFIRnktU3ZUSzJBQW1ya3J5TlhTMXF2N04zZWt6OHhjTFRwZw?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-14T08:31:00+00:00"
+  },
+  {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T07:52:05+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -278,14 +374,6 @@
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
     "source": "Reuters",
     "published": "2026-12-14T02:12:39+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "Trump says he may veto defense spending bill if it restricts military action in Iran - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-14T02:12:00+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -422,237 +510,5 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMTBBNVpiMC0xczI2ZXVOcGZaZTlDWm0yeHRwNDhQTlR2YnQzY2lONlROV1dOSjJFdmVNLUdpOHVUTlczcU1VX2V5WUxPd1ZUWkRqeVBZTFRfWk9CMWdpdDhpSU80LUVTR3VZNnRUSTBRaEY3WUh1cnZNS1FuRENPd2ZCVW9rcEc5eGlYbUpQdVNYbTZONXpKVG84NA?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-12T02:10:00+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-12T01:16:40+00:00"
-  },
-  {
-    "label": "051910.KS",
-    "topic": "051910.KS",
-    "title": "LG Chem, Ltd. (051910.KS) stock price, news, quote and history - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNlVQd1FlVjhkZmlpNHJ2RkJYMTBrbk5udC1wLWd5ZnE2SUdqWWVWZFlFM2tHWHNPNTV1bnZrb3JpTU5lUnQ3SGJ1b2NkZWM2b0pQc1lwN0c?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-12-12T01:15:01+00:00"
-  },
-  {
-    "label": "HAL",
-    "topic": "HAL",
-    "title": "Halliburton Company (HAL) Stock Price and Data - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44eU9Vd2cyLU5pTXhINjdLdHdRbnFlbUdKM0hrSElpT3otbUZ5Nlo5enNiaUtVSG9OaHZaYVE5ckNXOHdGcTd1N0JpRVE4eEdtOXBiT2I3X0FVTjQ0aWM4c1drbWRmZjA?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-12T01:14:44+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Broadcom Inc. Common Stock (AVGO) Stock Price and Data - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zM2ZnYUxyVkZNN3FjaUpZczlBUjRQaExtNmhrTW90RC1jajVrVGxIbFFvN1FXNzFLNTZndFMzYWN3SVk5bFRxaVF3T1lxR3Q0WnZBTGFvaUx4TldjY2w1ZDFya3lrb09o?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-11T22:04:14+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUUVlMllaSVFOcTJoLU83U2s5MFRmRkVQME9DY1J2djhucDZOSnhaUThXODh4N2pMV05PMnR6SHNQVzVMVTFDMXRMVVFBU1FjY0tKUUszRnpkcEtyQlNGX0o2cDZMUkNWZkZVa0Nvb2pPVDNJUFBIYVJRSTVoWmVxSmZGODl4RWdhcTlxTU5Kdl94RmtIaHFFZnhmaGlrYzFMLV9zSG4zZHlwZlVYQWQxTEV5ZE1CRlRXSXhzcEcwRFJPdTF4dmYxU2FJTDZnODhRXzZHbEtR?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-11T21:41:00+00:00"
-  },
-  {
-    "label": "APA",
-    "topic": "APA",
-    "title": "APA Corp. stock underperforms Friday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOUIyQWttSnB4eU9oa2ZhdEQ4V0d3c0dxNktLVGRIOG9KemxEcTItMXZINVYwZmZGOGpSMk5hcTdLbEh1eXduTUg2SG5XT0Z2V0tTYnVjejc0ZDg1WWg5aHBXeldIYmZMWW1rdmdGSVlhZ2o3SWk5M2FrQ240N3REd0o3Tkp2Qk5rbFFJN01RanRndnNJZXJGZk1hQjkzS1dyNUZXV2FzWmdiZHZhaVRRUkNSTUU2YTVxdUNGOXc5WDRjUQ?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-11T21:30:00+00:00"
-  },
-  {
-    "label": "HAL",
-    "topic": "HAL",
-    "title": "Halliburton Co. stock underperforms Friday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1NpTUo1RElqcExqMVpzaEE1NllTNnB1V3o0Wm5GR2RkX1l1UVBOUkJsM2o0ZEg1TS1CYmVWTHZFUlhVMTVBb2J5U0dqOEtzY28yUVRlUmI4R1FSejRwdGlFWGNnWGRXOWNfTFpWVHZmOEtvX3B0b1p3bkFqX0ZJeVFYZUUxVHRIUU1wNi0wYlZ5YkJxN2hLZDh5TktwNHNtZDJkYXJMbEotbVpKUTZucTltR0NaYm1vZDZoY3BweGZ5RWtWVGt5MHdn?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-11T21:30:00+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rcVV3aUZkT2lTMkxpU3p6Qzh3VFlKOURYeWpXOUR2aHFfNFdtWGZ3cWE4MlBVd2JOYkJrdGpMajJfNDhXbGZhSDJ6QUdSVU8tenBDWElSZFQzV1NocnZ0eXFtb0NUd2VwZDhJamd3cjdrcEpaYTBJ0gF8QVVfeXFMTnJYOWhaRlkwR0xuY0MxTWNKTGI5VnFQM1NiTjlJSWhtTHNwaVdMa2NQR0pNdDhOZFhxZC02b2wzOUFCOHlJR1VSNFppcllMZ1hsRHVld1AtNDdMMlQwelZlaGFhQ3NpVmxnRm1rZnlzM1lPTXVFVU53cEV2UQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T21:20:00+00:00"
-  },
-  {
-    "label": "000660.KS",
-    "topic": "000660.KS",
-    "title": "SK Hynix (NasdaqGS:SKHY) Says DRAM And HBM Are Booked Through 2029 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmtPLVF4RUl6Ukg4RFg1TjdGNEpQMnB4a1A3SGNjcXNaRnpVV0VQN3FkaHRORW1sb1N6MjNKU0Z6dUdtQ2t2ZUVDMEt4NXZjbzlmVHV0ZDQtSTczYVhONFlfbklFdjRIZ3NIckJKd3hjVWVKank1ejk3QkdKaGNxQnRRZzA3Sl95bEtKTjNhQnFCZw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T21:16:43+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Zölle",
-    "title": "Morgan Stanley says brace for AI to reignite the US-China trade war - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWkFlWDM5V01JQmtYX2NlMUpXaXdLQ19FNy1QZDhEejhkNm9GdUM2UmRJS1piRm1JVVRrTS02VmdlUDREUVBBZ291X0xTLXB1cElza2JhMGlfSEx5WWRCV3RMRDhSaTNva0ZlRU0tMmRIYjVRb2R4NHpvOURWaUJqR2dfODdmaU0?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-11T20:50:00+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Why Broadcom Stock Is Jumping Again - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3FxckVRM3J2cEhBSlh6UklXYjNXTDBQc2tpMUhnR0o4WGhKdV91T2ZpNW1iNzhhbDI2ellwS2pWNXJtT1k2UnhoZmxNalNfZzE3VXlWZERVUm1kOW9Nd3ktQk03dWtJYWNKWWR4TzNMY3h6M0NPdUxIazlidlVkUG9pU3JmdThzTEVjVnh6cUk3V1JPdlIyZlpQT0RIZw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T20:20:00+00:00"
-  },
-  {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems, Inc. (MPWR) stock price, news, quote and history - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80WWE2NnpMa2Z2R3JoU3lqVmlYc3NLN3NJdzZqcWRZX0RKR25ORmdRbnFKRklmUW4tYnJIejdYdVEyb1J1bU1HZE9EWHV4WGFPbHc?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-12-11T19:46:47+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Nvidia stock pops as chip sector attempts to rebound - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWWs5MEkyVVBOdU1DUVJxU3J5NGl1ZE9zMXJYcndRQVloeXZwRzB4cWJkQXhDMmFBZGZfTDhlNXdoUm5kWVJuY3MyY2hwVl9NZVY1bHNXSHl6cTh1RWdLZVAzREtjcXozcTRFQlVQY0c4UzQ1UmhyRTlqT3o4MnZ3aHpRcnYwYmF0REpGampOb0NOMGkzMklIVDAyS2hReVE3aTNRMl9xdFc0SXRvRVVHajRn?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T18:36:09+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTNkMnhWNENIXzBvNEFiV0lrTzZWcTdHQTdhQVVaQWt6bC1BMjhBTG03V2hBMVN2eHFXdEVCNEkzVG82X2l5NzM2eVptWmRrbW9QMDhWeUVSTWM2REN4ZkM5dlh1MV9BS0VzdDJhX0tkbnJmaG10QktOSFZrbHBaUHBZZmtaQS1rczRzR0xLc3BxVncyMlQ5QW04MTkzSkxody1WWWJTMzk?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-11T17:42:00+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "Japan announces record defense spending to build up its military - AP News",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcDE3NWgteGlzTGFSMjljUDNfRzZfRjgwTkRLdEU3QkMwLVd0aGI3UE1oam9qaWRRWG5IblE5elNDQWVyOENZX2tGeW1jMHFfV3ROQV80SEdCdDZWaUFSVG10UkRqenhzMTcyazV5TUoyNEtsdlRSa1FXY2FwemRkMi1vZmtOWDdDbjVNVlNTNzNBaDR4bWc?oc=5",
-    "source": "AP News",
-    "published": "2026-12-11T17:20:00+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Treasury yields decline as bond prices bounce back - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNcjA5dWFyaDBiM0o1U2hpVUNnRHdtTTdEWVRTWmVFR0U2dDRnamNsclRPUUdxM01XX1laTXBKOHhQaGpSSjhEQ0JzMWozZm5KVVNrUUpFZGFnMVRfSG1oSkc3VGhia2Q5YjJZR2xYWU5kbEl0SWR6RWxiazBKNW9rTDJTcm8yaUNMSmsySzFnTF8xZlBwUjJLOGZSN0JNMHctYTNJc0dnMTUyb3hxc215ajhnZXdhY3hHOFNseUxzSXZYSWhHU1phbjVHbGVXX2FrRm1RYTZxTm1CWjhvTWFPNlpZUjdkTUVWRlQ3RVdrbUVDYWhiTXBJQnlkTFJqMUxkMzE0SW9na01SRTlONHpfbFd0aS1qMUY3OGdHaW4tMVdBeHdBVlVXWTNyazRqVXFiWktZ?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-11T17:16:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Fed Raises Rates a Quarter Percent: How It Affects Your Debt and Savings - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEI2eWVqTGFsMzBubjI1ejFiNzNHbE5BS19QNXA0X1FyRG1oR1V2b0dYTVYtZnpMb3FiOWJ3OG53eElSenEzS21ueVBrYXI3ZlVkOWRwRHVNeU1oeWRUZGw3MEtCZnNFNkxyUGhYUXVKb0NxbDhfTk1Yc0NfYWR4ZzBfX0Vpc0RfNHl0RFhOYTVBYUdsQXJCM05EdDZEZw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T17:00:49+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "What the 10-year Treasury yield is telling us about interest rates in 2027 - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUnNwRVBoajJXc1EtN3hRdnFtUks4NHB1UWlfcGdKYi1hR3pMMHVTdDhxNXJ2aXdtRnRFeVNzRVBiM2NLUmdIS01sUXd6bkQyVFdWOGxScXhRc1dHWE1sOTdmT3ZQalZabUFWNm1abERiTG5SU1BWSVA2bGZWeFhYT0NUXzNXUUFEaFlibUNNb3RndzNCbHhyLVRjczlVWlJENDRuMFBYTDU3N08wemlOaw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T17:00:02+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Applied Materials vs. Broadcom: Which Tech Hardware Stock Is a Better Buy for 2027? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMGlJTllPSWZLUDJvQ2xDZG9hejNHakQ0WVhOV2FzcUtQWjkxeHlvQkR2bWRwZ1lmRGhRWTRkMVp3eU1iSGlSemtKaHQ0anBtc2ZOZTJYdDdtUDY2YUp0TUFabjkyWDEwRUhKMm9GLTBvYzh1VU9RS3ZfT19CSFJGQVNPMUhjbDRLUHQ2bmJvcERLMU5XVHRLOUVjdWs0b1B2?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T16:05:02+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUg3anlYN0ltM0Q0SzNuWFl5RnFKLUgwMmRzT1hIcFJlVkVLTVVWRVFyU0QtYzBJbGFkMG5NQ241T2gybVVHU2ZjdkhiUE1LYXJONzJHQi1qQmJCRnU4LVNIQnhZb2dWTzN3MmU0SzVIMWd1Vm55cjV5cGZmZTlTYUU3dHdaaDhmT041ZngwS3RxdUhTVHg0OEpta2xfWlB5X2sxdEhB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T15:36:06+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Nvidia vs. Broadcom: Which chip stock do you want in your portfolio? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmQ2X2swWVR6NnVZeFR3OVA4bXV4djYzN0NRNWJUZUM3cS1FWGhGQlMxbFJ2bDh5eHVtZDlzYXJSYjlRcG1NaDRtMkx0VzRaUFBOZWxmYjZwQXNDX19pamM1NUtURlRrOWFzWHJSbzA5djJDR0hhWDUxVE1VMDg5Xy1YTURQQ0xOYV9SMVdXUzd4TjFHdml0Ym8zZGNFZnFBOGVId3ZYbERVWF9fNEhXX3RR?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T15:02:00+00:00"
-  },
-  {
-    "label": "Energy",
-    "topic": "Energy",
-    "title": "Energy Stocks Slide, Airlines Rally as Oil Prices Dip - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNTRYNXUxaDhROHBnbUJsT0QwNEpCYkVjMXRGS1ppbk9yeTBkSVNINlR2dGZYS09mVV9vMm54VlQ4SzdKaWhET1plZ2NSMjludXJTSGdLNjBJN3Q1LUNIaklYODhtbVNKSURHaTgtbFR2SFNhOVBjSzMtZjBncXhPM2x5WUozNGxJczU3TGxBREYwSTNqamc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T14:51:54+00:00"
-  },
-  {
-    "label": "000660.KS",
-    "topic": "000660.KS",
-    "title": "SK hynix Inc. (SKHY): Smart Money Sees an Opportunity in This Undervalued AI Semiconductor Stock - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeURZTkpqN0llemFVaVFScmRiZC00MW1JTnBRSnNzVEVPRmNlenZBVk5zeHppcEhzV2pXMXFfVS1vbThpakZ0N0ZQY2w2bjB4WFR3bUg2bU13QklId01RZS1ocDY4TjI3TVlFTHVaSTRiRVFDM0sxTnYzZVpObXB3NjQ4WmFtX0xCdFFvLUNneXlpUQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T14:30:12+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR2FBWU9MaDRoeGlZSHFpQzRsOWpJLVBTMjdqVEMwTndCT3RxQmVrT2gydUtwWlRMeGw2cndIcHlKYUlkLVNxdk9yemdSSE9mYUo4RDFoYlJ0QWh1VXBBNEJzTEVFQTZKc2pLVEI5Q001T2NWQlByRUFOQkJPMm1iNTZGR1hQWlE?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-11T13:59:59+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "Japan sets $410 billion defence plan as US presses allies for more - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcUlQbWdHS28wOU9rcnZoenl2TmgzN3c1NUdDaENaY2tKclotaFh0dzVNUS14UjVXeEJFaGRlY1l2V0tBWnI0c3V3cU9XQ3hvRTJCenB5SzNHbld4dk1BTDFEWGdEU0Z3VzFEbjZUUW1FXzNGUEpOTDBqbF94bWE2a1F1Tnpxd0lCYmlRNm5aQ3MzSG1UVG5oUzMxYXZZT1A0LUJUQTA0a0x2bmY1NWRhcmNDSQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-11T13:57:11+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Zölle",
-    "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQV0RUZjFGMjZSdTRqSk9HQnRBeUxBSHhEY2VSUDJKclVLeVRPNzZ1akZhWUpOVjNfQVZ4VVIzQnFONTNRNTRkUmJvZlFqdGhOUE1MOG1jbTczZmtfcmZzSk1aYVM5VTRlTzRVbEppNDFIWmxJOVo5Yks4SmxZQjcxS3lNS1VXSXJuLThyaFhjdjFZY1U?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T13:55:29+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil price falls to lowest since August on US-Iran war peace hopes - BBC",
-    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3blBPY2JDejRtNEVjUUIzLW55NmNtLWw0TlRXTlB5OGVteWpsbVNHWHBPZjBYbndxQW96TzRpYmdYR0ZIUXZvZXFUWjdGNDZGcDNOMVVWMWppelU?oc=5",
-    "source": "BBC",
-    "published": "2026-12-11T13:53:36+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQlZRTU8yTTVLbjFxbU83VjNUSlhOVzJ6S3g1LUlTdjVmalNtTkxfZzdqel9qRkIxbzJfdFM1UHlmand3Z2tTU2VBYnVXcGJ2Nkh5bVlxY01xaUt6Q1lkUVFjdG05alVQM0dpRmVNMnYwSEF3ODNCQnJUTUVfMzN4bE4tUURkbkRURE1OYkFjX0R0akpMWkJ2bGZrQS00OVRKaXhGdlBPdXJ2ZXVFLWFCX25iY1FuVVYxQnNmM0lkcV8?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-11T13:47:36+00:00"
-  },
-  {
-    "label": "HAL",
-    "topic": "HAL",
-    "title": "Should You Invest in Halliburton (HAL) Based on Bullish Wall Street Views? - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMk45NWk2b3pudURGREdheVBOMUZLa25rdEF0ZVdLdWV4Q3MzS2RVaFM5OWkxVlFxd1YweGtpOU4zNmRUb3FyTHloYXB2enJBSXBPR3NvTU45dU9RX0JiRzFwb0ZaR2dkdDg0cG9ycnF5UnEzbTZ1U0JnSXEtX0x6akY0VXZHbGp0QkdEbFdR?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-11T13:30:04+00:00"
   }
 ]
