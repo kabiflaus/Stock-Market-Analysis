@@ -1,5 +1,53 @@
 [
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-16T21:14:00+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T21:05:16+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUFYUDFVNXdhclg3c2J3M0JCZThER2VGX2ZEZGVJcGRveEE1RXotRmE4ZUtqbnBCYnNtWHFxU1AtTXNXa0FOa3FmUVZCQWJPSVpnelB4TF9zaEtweHMyZFNNQm9jRk9ZbU42Mmg5bnBENXhjWG5xTFhnZ0xlaHY5ZGVFZTNacXFtQkNBRy04RzRBbEtIbDJWemlpeFlQOEZzT2NJ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T20:33:26+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQkxBdlhMTEFwdXQ2aElUNEQtQm9OUW9XcHMydWhWWk1xRURCM1JNN3BPU2F4LTM3WmFZdk55dWc4WkJ2eko0NXVoOUVVUFNmUmZCYzVwUlI2WXBRcm5KNXpfTW9QTUVVQXNuTnZ6X2s5Q056NTYyaUU3ZWlIajRIZUVPbWUxMnppU2FmSVNDTzhDd2RZVmk2dlg2U3VmMGtMTkw4aVdSQ24xQnByYTBfR1JXZ3lFNFR4NFlfeQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-16T19:42:05+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T18:06:52+00:00"
+  },
+  {
+    "label": "ARM",
+    "topic": "ARM",
+    "title": "Why Arm Holdings Stock Jumped Today - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3owR2pxdDJ4b3JGdUdNWkN0dWFGTnJSMUNDdzNPbTVXenphLXpzcnl5Z3FxLWxyUEU2X3RRb1VoZk9zTEI1QThJZzVTQlRHMjl2dFdNNF85UDVWLUNIek11QnBoR3RpQkF2OF9EYXE1WkJhOGJsQ2g3c09GXy15cHlHcGJfUVp4Y0tVZ1FWbW1PTGYwWG1HdVZn?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T16:40:02+00:00"
+  },
+  {
     "label": "Energy",
     "topic": "Energy",
     "title": "3 Oil And Gas Infrastructure Stocks Linked To LNG And Energy Security - Yahoo Finance",
@@ -16,20 +64,20 @@
     "published": "2026-12-16T14:39:20+00:00"
   },
   {
-    "label": "ON",
-    "topic": "ON",
-    "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-16T14:36:54+00:00"
-  },
-  {
     "label": "Makro & Weltpolitik",
     "topic": "Fed",
     "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
     "source": "Reuters",
     "published": "2026-12-16T14:36:17+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "A 65-Year-Old Who Bought 1,000 AMD Shares at $139 Just Watched Trump’s Dinner With Xi Send It Up 7%. Here’s How Much His Gain Has Grown - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdngtdDhSeEZrUkFWWUtmMWZia2pmQXRFOVcySlpoM0ZZRktzaWtxZU5OWUpKRE5SSVk1RlpnVTZKakZkQkV0X0tJSlEwSjJtQ3FOejQ1TEFzS29pQnE1ZG1nWVJObko1aHMwSTBZZUdyU2JrdzdZMHlrWld6Z3ozaW9tTFJRRFNmdmU3VA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T14:08:17+00:00"
   },
   {
     "label": "S&P 500",
@@ -48,20 +96,20 @@
     "published": "2026-12-16T13:12:47+00:00"
   },
   {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx3?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-16T12:46:10+00:00"
-  },
-  {
     "label": "ARM",
     "topic": "ARM",
     "title": "Arm Sinks 18% in a Month as AI Chips Slide and SoftBank Questions Mount. Time to Buy? - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWtITUliRjFVd1NyLXpuZ2V6cmJJTjkyU0hVSmRPai1sb3cyVjROQzhkZjlHdnVrM05jOWRhN1UteHlpaXV6QjB0eUdqOXVUVUZFSzExUGVnMGNIOHYwZlg0MTl3dDRGdTdkRG1hek9pT0VPZC1UUFlodlVkN0M2V1VmdnlpOHBwSzZxa3RONA?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-16T12:36:39+00:00"
+  },
+  {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "3 High-Yield Energy Stocks That Collect Oil Royalties Without Drilling Wells - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZjltMWkzMktpYk9RYTA5X3IzdkhNb1FJaHFuYW9BQ2M2NTdmNWU2NVFHMDdUUkh6SWtCbVhFaFNzUEhoUGl0QkpsZUY2TzJ4bDFoTURZMFV2YVRCUzI0M2phRGRJZGVSbmtaV1V3eTlsNEpORE84Y3QzaEpYbk9UeXllQk4zaU5vY0Rr?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T12:17:49+00:00"
   },
   {
     "label": "Nasdaq",
@@ -200,6 +248,14 @@
     "published": "2026-12-15T13:52:55+00:00"
   },
   {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Price Prediction: AMD Stock Will Hit $500 on This Date - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2tOb2p2UW5McGVfUWFCOV9rblF2RGVqOHV0QmlwZ21UMk5jcHJoQUpZMFZPemdrWXNVNUgySVdxN2hYaUQtN1p6WlVIdWRDX1NnSDVjcUl5Y0t0TTBkQ0tNSDVCOW96MVlIaS1fWS0wTGUzSDI2ZE5YbmZxRXo2eDA1NWFCVzljTWgzcWVuZlpyc1pGSDJFeUFzdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T13:17:55+00:00"
+  },
+  {
     "label": "MPWR",
     "topic": "MPWR",
     "title": "Monolithic Power Systems, Inc. (MPWR) stock price, news, quote and history - Yahoo Finance UK",
@@ -302,6 +358,14 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnlvX0s1ZjdOb2c5ZS1YOTY4dTVIcHlwNE0tTm0xS09qNkVFNnhOdGVrejNySnh2Q2VvMjJwX1FKLXN3ZzVkS0Rnb2QyRHB1LXJiMmZndWR4TFBsbkptdFUxU3hjcWFWel9hTXV6ZVBHaTZ4N3BJcUQzWGQ5dDA0ZWhaUFZMOUFkcUtfX1RaRUM2NlEtcmc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-14T21:35:44+00:00"
+  },
+  {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "Lam Research Corp. stock underperforms Monday when compared to competitors - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHgxa2MwWWM3RlR4NWUxRWY2MnZNOWRFZjBUWFhDdU5ZUWZ5eFBoN2JCdVM3OVlCcjExektyclZId3plV3ZIcWUwUVBITTZsMktnR3VkZGM4eWpVSW9BajE2NkVCTG9Cak1FX3VhN19tOUhnVDBCc0dJWDZlTGFPazhKS0RRX2o5WHFTU0ZsMWlmOTRmVGt3RnhpaWZxbjY4V1dCNFFQaEhCLW9xei11N24xYjNzNUdRUVFEekdRWkUyMU1PcE5acFlDQkFuUQ?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-14T21:34:00+00:00"
   },
   {
     "label": "MPWR",
@@ -646,21 +710,5 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTW95T2Q5VXBSNmt4SHJwZmJGazFMS2Z1S0V1aU9nTmdMb0ZieE5yMWM0S1B5RjU3N3NVOU9JOFB3ckVNT2g5WkdQNDZtV3VEZXE3UFRZUTlQdWFwQVFDdzBSaXhmelg1eHJVVDVmM1BfTEpXdEZVcHVQTGdId3diVjFaa0xGTnVtRUg0elZIcFhmSmlyOERnOTBUT1Jhdw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-13T02:30:00+00:00"
-  },
-  {
-    "label": "AVGO",
-    "topic": "AVGO",
-    "title": "Broadcom CEO Hock Tan Is Only Counting on 60% of AI Data Centers Coming Online in 2028: Here's Why AI Demand Will Get a 'Haircut' - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQTg2UDNaWlAtWi1BUlQxN0RaTHktN3lzaGtNbDI3UHhhUmN5Ylp4cnU1LXFEX19qaTF4aFl5Wl8za1pXdTVGOVMza05iSllPZGViOHhGcHBRZWd0ZlNPZ3Z3cWlqbi1xTjlkVlJndXhVeG1jMWg0YUFBSzVGRk5UMkt0NTlxTlNHZXloeldLTW40SjA5?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-12T19:30:06+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027. - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOFVad3d0Y0JtazhROUZfZFlYWDMtdU13SnQ5ajAtQldJRkJGNmJJd2loenktaW9RcW9ZVm9jbGhPWE5SRTc3UmV5RndxRWdxR19jVGdsZ29zdTBhTHFsbGNNUHFpdDhCUW41ajRXSGZoc01pNEV2QnJydEEyVUFWRk85dGZYSjFzOW9ZQm11enhjUQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-12T18:59:02+00:00"
   }
 ]
