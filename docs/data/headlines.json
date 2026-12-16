@@ -1,19 +1,19 @@
 [
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx30gF8QVVfeXFMTkJJeW5kS282dU1ZQzFYUVJfdWxjUTNBTE9uVGdfeVFBc0d6Z3Q3VDduMC0xakJSYUp4LU1GNk1aUE1VTVZ1Z1FILUNEWEREelo0Q1FwZXB3cFR6YVZjVVdjVnZyR3ZDX0hlRXVmZGY1T0RNZlhiV1lKXzlZYQ?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-16T05:36:53+00:00"
+  },
+  {
     "label": "Energy",
     "topic": "Energy",
     "title": "Oracle jumps but US stocks close down as energy shares weigh - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
     "source": "Reuters",
     "published": "2026-12-16T00:55:21+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85QmZ5UG5odVdWMHRzb2c4SEJJYXdBRVJoazhpZWtYcmpmLXFHS2pmTm56TExBWW82YzIzZ3lwVHpseFVINktRYXlZWHZ6SjA0LU9ZeXhIdnV6RHZiU2h5dDFUSUYwTEpwYU5uZmo2WmdDSmhjaUx30gF8QVVfeXFMTkJJeW5kS282dU1ZQzFYUVJfdWxjUTNBTE9uVGdfeVFBc0d6Z3Q3VDduMC0xakJSYUp4LU1GNk1aUE1VTVZ1Z1FILUNEWEREelo0Q1FwZXB3cFR6YVZjVVdjVnZyR3ZDX0hlRXVmZGY1T0RNZlhiV1lKXzlZYQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-15T21:50:29+00:00"
   },
   {
     "label": "Energy",
@@ -46,6 +46,14 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObXRPM0gtQjVYLVhUa2ZtTlFYLTc4Mzk2T3Nzb2NsU3RadEZpTW4yQ2tnU1lQTmEzM1QtN29wZzVVN01ybnQ3M2pwX3p1eXNSOXFZd0U4cHpkTEF3SnN4elA0WjBXc3BUNmItQ2FqanpDYnNyTWF4ZmxRMzVKblZWZFRqc183M3ZkUVRnVTc2Z01BUnZFMEszUUFQVFFrdFBGeExTSHBlOEtkNzdJbG9fdm40N0NLT2N6NG5xdXQxempxYzRO?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-15T21:08:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX1V2cG5JWGVucGtJc3c3QWNQaHpKYkh4NFByZFJjZWpub1oyVkQ1Q2xZN0pWYUp5azVhY2tGcGhIb3Zib2FnVHJqdHBmYk1QUkl3ZGkwNjc3WUVyT3NDNlU0cTZKZlZNQldTNXAyUTJ0YllsbHBDVDMwT0Y2R3Q2UFlqNlkwSzRRSHJ1eDRxeHlIVUlVUVlr?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T18:56:36+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -134,14 +142,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLU04YXFOWTBrVGdOVW5uMlZhNFBVLTFXd1NuNElJOWdic1VSYW4wTlZ2a2xpV19wTjB4dFIwQlAydkZYdkt6bVFHYmRMZnJyRGx5Tlc3WHpLbFZmMWRjeU1PS09MQzJONDhyQzQ1N2FRWHlKNGRqUkdIbVFSaTdaQXpjS0FZaEFpZTlKV2VFTDRWVmd2VDdCQWpB?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-15T02:20:00+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T00:41:15+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -270,6 +270,14 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUstT0E1ZWl0aEIyTUFXbWZKRjVReVU5aFhhakxSazFrcDlMVkhveWN6UEowZGpkTHRsNkYxZEZkcjNoOGpBVHhsS0NBY1B4UlFjdUlCQXFuRUtERWJjSlUyYUcxM0lFWTlzdGFPcllXUVlIU1YzZFgtT3M1UWdMaERmTzhacy1DSTdzcVNpN2F5YXFaLTBtNXpR?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-14T11:58:48+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall Street indexes fall 1% as AI concerns persist - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-14T11:11:00+00:00"
   },
   {
     "label": "S&P 500",
@@ -502,13 +510,5 @@
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xZDI0cUNHdlc3ZjJIRE1XaDhfTWxQeThoSjhlWDdSQXQ5QXRVSF90VG9DYVlscktzUFdPRHFjUk5GQUNaS1ZpNlBYbGlqRDg4SDJoVWVuYWU?oc=5",
     "source": "Yahoo Finance UK",
     "published": "2026-12-12T12:52:05+00:00"
-  },
-  {
-    "label": "HAL",
-    "topic": "HAL",
-    "title": "Halliburton Company (HAL) Stock Forecasts - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3IyWC1HcDF6ZVptNHdiLXFIUnNudzE2ZEdNdkQ0WmlIdF9GQjV0TGc4MmNNUWVEMXZXODQ2TzVvSm9ZV0NBcDgyVC10TkJoVHBkVkpsWGh1dGY4NTNVOGx6Yy04SS1wZTgySlNYNWNndVN1bWVsNVNlMThMeklRQklzZXV1blVPLXVrVQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-12T04:20:54+00:00"
   }
 ]
