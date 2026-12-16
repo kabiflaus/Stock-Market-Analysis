@@ -1,5 +1,21 @@
 [
   {
+    "label": "MPWR",
+    "topic": "MPWR",
+    "title": "Monolithic Power Systems Inc. stock outperforms competitors on strong trading day - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnNTVHYwZlNlRWRtblhoU2I4MzROREM5a1RNV29tckNBckR4MGhqeXBBMzBYMHdlT2RjV3QyLWd1OUdkRzZIYXlQeDk0dUdyWVlZZE5TdXh6OU1OREM3MDdWNUFraTJOMnQ2RDdaLVdSSnZfeF92azBYMUFvSG1ZVDUwRHVTVmV3b294OTJ3MVlINWdqbGR3S2V1cTN2MmNScTV5T041Y3hjRjBicGpxRGtTLWZwMlliMWRoYXVvQXhuQVN5T0hwYS1hWHNTWDFUbXVZTDEzWQ?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-16T21:30:00+00:00"
+  },
+  {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "Lam Research Corp. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbnk3SU1mSGVhUnN4WnBMVnJhdHk4OGpxSmd6MjFRb3FWMzVUWHJuSGxIZjlXaDFFamd2U2ktNkZVS25tanZpaS1fRF9SaUJtUHd5S1c0WW1BOHdSNWhxQkFHdVk1aGtRTjBIbXhTRDBmRmhLdHkwSnIycWcxZ05qVHdCOHFoUE92TkFMX2ExNE5YbWljM1ZTaDhpQUVTSFBfMlRmTGNLNEtuNy1BQ21QcEdHQXN3Z2VuczlXclVLVmV4QkM2a2p3aFlpTS14OVVTeEVZUlpBYUNSS2dqT1lJZVpsbENWUVlGaXVMcQ?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-16T21:30:00+00:00"
+  },
+  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds - CNBC",
@@ -32,6 +48,22 @@
     "published": "2026-12-16T19:42:05+00:00"
   },
   {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Are Oils-Energy Stocks Lagging APA (APA) This Year? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ2NGVmhaa2dRVTUwUmlEMDRXV0hlTkZ6NWU1dHpwUVhYSVFkUF9wU3A0OG1rQXNhSl9hcjJMYkVIOHl6MHhrVmkwTkh3YmNITVh0Nk1HVU5USklZUnpkY2VJaWdSQXF3TTYyVC1uT2lKdk9rcGQ1WnJ1ekx2d0VpUTZVQmdfU0ZCQ191VDlib3hSUEdGZUdabjVqYw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T19:40:47+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Why Advanced Micro Devices Stock Is Up Today - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3Y1b2FuYThDenRPUnlBSU52RWNNRktOdTJHWi1GMktWcjhZaUtKNDA4WkhzR0pGYWthZC1vSnlocHJ5OEJNcjVUc1dzZVpVaXZYQ2FJbVk1Q25XaXg3MHllcXlMT2ZkNEMtQ3R5aG45NEdMQnNwcFR3TTZ4bVhseXI5dWZNUk1oYVRmSE9rTUN4cTlUQjhTYzV3d0wyZw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T18:55:01+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings - Yahoo Finance",
@@ -46,6 +78,14 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa3owR2pxdDJ4b3JGdUdNWkN0dWFGTnJSMUNDdzNPbTVXenphLXpzcnl5Z3FxLWxyUEU2X3RRb1VoZk9zTEI1QThJZzVTQlRHMjl2dFdNNF85UDVWLUNIek11QnBoR3RpQkF2OF9EYXE1WkJhOGJsQ2g3c09GXy15cHlHcGJfUVp4Y0tVZ1FWbW1PTGYwWG1HdVZn?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-16T16:40:02+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-16T16:33:51+00:00"
   },
   {
     "label": "Energy",
@@ -70,6 +110,14 @@
     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
     "source": "Reuters",
     "published": "2026-12-16T14:36:17+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Apple announces $8.5 billion deal with Micron for memory - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XbjFZUDFaMC10VUx1YjY2YkFCUnk5WTM4OU1SSktrMGZRSl9rWGdUWmFOdXU0bXdfRkFuRENsTm1sc3poTWdXMzl0VlFNMVZmVkx3SE92OE1VeHh6d0VuTkd1OTZBYzFMQjNyYlVB0gFzQVVfeXFMUGJQYWdSM3V2VzZDQXRDMlhkMUo4dWNJQ2FfTkpZMkwxMUlzZHgyTkpzRVB1eUZyTmU4VUlDai1zZGlTMDNsVjBpb1pjbXNmT1phYVR5RF9FQzhYX1pQNndGYmRVMHpOcElYWDFmOHNwN0xjZw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-16T14:17:40+00:00"
   },
   {
     "label": "AMD",
@@ -126,6 +174,14 @@
     "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOQzRERXE3dGNHSGJzUWxKek04MUgxN25BV2hESjRpNExiTGt1cXpjb2xXd2U0QVZYMEdOMGptM2xzRExxUzc0aHMwNFV6SEpseTB5UEFpb0h6dmtIbVhUWTVhaGprVHl3b2ZCYTFXUzNkMjFIOUV4bFNYWGlJYWpLYkFoTFlWdnhoemFDNldHcEI0ckxZRjBiRS1peGs2NjNVTkRmdjdnMXdoWGJ0UmwxYmUzdDlpa3IzUEI4eWxGWjYtdVZ1bS1VYU1LUDNza0RTUmhwQVNpSnZ3aFlDMExsSkFJM1NRZmtxbXBaZVdjRWdSMkxDQTRvYkxyc2FWYUMwZ1ZTZUVwUE9lV2NOZzVqM2FMV1JGRm5SYkJiMTVMdm84X1FHamNTY1drVE1VWS0wWFhUbEVYMnZUSG42bC0wWFYwQmVjNEhHaHg0Tm5LMWlRNmNTX2stZWJiR25ZUE5MdDdVLXBBSUZaR2dDdTBB?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-16T08:42:00+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTnNkVGpmZUhmNEpBNFluZC1DdUx3MjRHR3doYjdDX1g1dEc5NDR5R3l3alpPek5VbWJBNUZvN3M1MzlsOHd3QWtreVJ5UHBBN0ZNa2k2a1NLV3haWHdtMVBETmtqSFFDQlFOaHEwRFRzOUNHY0d1ZEpsZTI4LWZmVEhZNFJOdDhuaUw0Nl9Ydw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T07:44:00+00:00"
   },
   {
     "label": "Anleihen",
@@ -232,6 +288,14 @@
     "published": "2026-12-15T16:35:01+00:00"
   },
   {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "David Tepper Buys Lam Research as Druckenmiller Exits—One Billionaire Sees a Chip Trap - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVXE0WDRjLXFPV1BxOE1zNmMyeTJaMmJGTXVDVFN5RjAwUDdGc1BLbmhyZnEzdFp5UXJvZ1FxMXpwU0ZaRXZGTk5GRnBNMHNEYldLWTBFdW55ZzZ5NXBRUGVVS2R5WmUxRFJJU1BpZDd3am1leFh6QlZMVmd5MklzaXZfd1dEQzRtZDNXTXNsT2Y2anRZeGVNRTB2QQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T15:45:04+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
@@ -254,6 +318,14 @@
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2tOb2p2UW5McGVfUWFCOV9rblF2RGVqOHV0QmlwZ21UMk5jcHJoQUpZMFZPemdrWXNVNUgySVdxN2hYaUQtN1p6WlVIdWRDX1NnSDVjcUl5Y0t0TTBkQ0tNSDVCOW96MVlIaS1fWS0wTGUzSDI2ZE5YbmZxRXo2eDA1NWFCVzljTWgzcWVuZlpyc1pGSDJFeUFzdw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-15T13:17:55+00:00"
+  },
+  {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS2o4SFdLS0F2ODFVdXJLanY2QXZaVFNhWHpYMXBtNE9XNDBCSHl2NWt1V2t5elpibmtjdVlJZmEzLVBtSUlabUlOaHhnQURybjF0VHZSLXFHelcxWXR6OFdyWWRDSmEtT0JqcGpSa0FaaGNQN1lhRkNQaTBBcHlzV0RScE9hZWVmUmc5OFlUUWc3dTg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-15T13:07:59+00:00"
   },
   {
     "label": "MPWR",
@@ -629,7 +701,7 @@
     "title": "Japan business mood hits 35-year high, cementing case for higher BOJ rates - Reuters",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbFFCbVZOd1dwWS1scUtzNVJYSkh1SFlzOE4tcVJWbzRrbWM3SUo1TmV5SGJqZHRURmlqdThNRE45Tk02T3QyRDhzdjZaMnRTbHVkYlVjczUyTnM0dGtCc1FudnpYTkRZS3VCdjZvSlh6azJrNWZyVWhtZ25BeFpEM2NVcEoyUzIwcGFETjN1UGI0bmVOYmFiVGlMRmw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-14T02:12:39+00:00"
+    "published": "2026-12-14T00:39:00+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
