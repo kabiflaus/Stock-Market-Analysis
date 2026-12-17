@@ -1,5 +1,53 @@
 [
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-17T13:45:48+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Why Did AMD Stock Jump? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMFNmNU9VTndCSTZtMlRNNmZEODI3OWpTX3NUTUNzT0VubnV5MVFFX1JURDJJV2tublNoaElVVDlkczlteE5mYUdQMzc4ejZXZjhmSHFhQVRZZHBMaGgwQld2N0o5Ukk0cFlfRk9iallEbks5dmlZV1VaYTRZUXBJdnROV2Z6cjdILVZtdWp1YV8?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T13:10:32+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "A controversial recession indicator is flashing - Axios",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
+    "source": "Axios",
+    "published": "2026-12-17T12:10:28+00:00"
+  },
+  {
+    "label": "LRCX",
+    "topic": "LRCX",
+    "title": "Lam Research’s 18% One Month Downturn: An Opportunity for 80% Lies Ahead Says This Wall Street Pro - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbElsb2hzaHZwSy1PVVNrQ3NMX25WYkhZc2ZMaGw2ZE9mQjEzZHYycFpjdFdLQk13dXpBM3M4ZVVGWk9UWXZ2OWI2cXA0aDNjSGg2VFoyaUd1TWxLaEtfTXhqZ3JvNGpGSjVMR1pWYXlMdW5hQ1lpVUx6R1N5ajlHTlZ5ZE55ZWYxZWNKc1VkZTFyQk1Z?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T12:07:52+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T12:02:49+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "EZB",
+    "title": "Bank of England holds interest rates at 4%, against expectations - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-17T12:02:31+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
     "title": "Tech bounce lifts stocks ahead of ECB, BoE rate decisions - Yahoo Finance",
@@ -32,14 +80,6 @@
     "published": "2026-12-17T07:44:12+00:00"
   },
   {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T07:38:24+00:00"
-  },
-  {
     "label": "MU",
     "topic": "MU",
     "title": "Micron (MU) Stock Could Trade At A Discount On Cash Flow - Yahoo Finance",
@@ -66,7 +106,7 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "Zölle",
-    "title": "How Trump's tariffs are reshaping the Irish whiskey sales market - BBC",
+    "title": "How Trump's tariffs are reshaping Irish whiskey sales - BBC",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
     "source": "BBC",
     "published": "2026-12-17T00:01:02+00:00"
@@ -541,7 +581,7 @@
     "title": "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1h1Z3Rob2daYzZTLXpMcEpQanhUQjJSVE53cFdvYk5XNmE2QkQ5ZzQyUmU4Q1RwekFObU41SldvLUkzY0ZqZzFpXzhXeDFQRVFLWElnamU4V2lIdmtJR0FvcGtqdWZET3lyb1hJODU0N0NFS2wyQzd4R0YwM3dLZUFsUkVQYW5hX2oxeHNXWWJZbWFMRnpxalI0V2xEUzZLeFFLdHVFWQ?oc=5",
     "source": "Reuters",
-    "published": "2026-12-15T02:31:41+00:00"
+    "published": "2026-12-15T02:29:00+00:00"
   },
   {
     "label": "BMY",
