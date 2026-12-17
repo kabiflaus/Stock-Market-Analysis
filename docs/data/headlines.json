@@ -1,11 +1,27 @@
 [
   {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "Why can’t Congress manage to pass its annual military spending bill – and what happens next? - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeFBIVk45UTdSYXFDT3I4eW5VYks0a3k1VFRDdks4dlJQZGVnUXlDRy00aGxkcC1HZVhqX2ZmbGtaM1FNZ3VWS0pGSzdwaG4tVEY5TDlyNGNuY2ZROUc1bHFZd1NIbUZpM3BhM1Y1QkRvMlVhbjFkbkNORmxZR21ZeEdXNkF6c0JlT3V2M3NmbTRsZw?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-17T18:02:00+00:00"
+  },
+  {
     "label": "NVDA",
     "topic": "NVDA",
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more - CNBC",
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmNlSU9adFNwcUJmOHhINkp3Vlo3YVJsdG8xUmJlODhuNkxrYktibjNVQlhlbi12MVpmeVUwMUY2cGpqZTIzekNjbnRUXzFpc1ktdmliN1NIQkR1MVFsRURFNHFSaGNMWFJQdTZRZU9RRjZSZ0laTHpNTFdrWHluUTRIcFLSAYoBQVVfeXFMT1lYalRZWk8xUkVzZ2RlOGpnWEdEcnd5a1EwNnJIcnVFWDhvbjFZcUNYZ1hsVEVHdWxNOTY1VFJ2NVlZbFdDeTNHV19wZWlqN2M5WjNhZ05Fc2JMbTZZeUdDM1d1dm9IWDJfQV8zWEFFQjlPNnFrbGtmMmc4UE12N3Z0Z2RQZE14ZkFB?oc=5",
     "source": "CNBC",
     "published": "2026-12-17T17:48:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "EZB",
+    "title": "ECB raises rates and opens door to further hike as inflation rises - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T17:36:34+00:00"
   },
   {
     "label": "NVDA",
@@ -82,14 +98,6 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
-    "title": "ECB raises interest rates again under \"cloud of uncertainty\" - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T14:52:02+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "EZB",
     "title": "Tech rally lifts shares as Europe's central banks diverge - Reuters",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
     "source": "Reuters",
@@ -102,6 +110,14 @@
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXpucmJUd0RRSjY2LUFJZ2wwMHVLQklGd0IzekdtOHhibEhQOHRKNVlnVTRIWlBWMTNRbkVFa0paS3p1RTFrcmk2Y19BZmVSZE9ualR1OUNoX0U4LS1uX0VWcGpsVl8xRVlvVm1FaGZNOEUycllWdlBpTTB5X19wT2p5cVc3ZG0tS0JYdjJEVDFfcms?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-17T13:40:03+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T13:36:46+00:00"
   },
   {
     "label": "AMD",
@@ -117,7 +133,7 @@
     "title": "A controversial recession indicator is flashing - Axios",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xM0JRZkV0Yk5yNWFoV1Q0bGtJdjhWcjh0VTEwVnZhN3VGZzFtSXBUcVZHYVNRdjJLbVgzVEM2amZGN2FsdnJOTFpDWUJBRXJyZ3l5UGdBNnEtWW9LTU5nNTJNVi1KRWRLM28xSFhyV0w?oc=5",
     "source": "Axios",
-    "published": "2026-12-17T12:17:10+00:00"
+    "published": "2026-12-17T12:11:35+00:00"
   },
   {
     "label": "LRCX",
@@ -238,6 +254,14 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
     "source": "CNBC",
     "published": "2026-12-17T00:01:00+00:00"
+  },
+  {
+    "label": "NXPI",
+    "topic": "NXPI",
+    "title": "NXP Semiconductors N.V. stock underperforms Wednesday when compared to competitors despite daily gains - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSzJBNi1mNkg3Y3Y4NmdVTXczU3VfN1pXZ2YxMW9maWFTdWRtazRkdDNQX2t3RXhSY050UTlrenRiRk0weXN5cXZ3ZUY2Q2FGcEJPbUtZUG5yOHl5NWNFd2FvemZHMDktaFdfN3cyZWM0Wjl3VmFkaHU1Q3E4bU5pMUZUanFzbkdSUmtLZmhRNXI4bWtkUGhjLXlwSENITTZJWTQwWVJ5WUg1cm8wR3FfNEtBTDNXbG4zTDZCcnktQzU4c1FQVTJ6N1dKWTNERTBVeXcwaWxYMGlTOW16R2ZPazFpMmh6N3JSVmxlTnltd2dZQzh1Wmoxb3BnM2tqN19ERkRQRWU2TnRGYU0?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-16T21:47:00+00:00"
   },
   {
     "label": "MPWR",
@@ -632,14 +656,6 @@
     "published": "2026-12-15T13:07:59+00:00"
   },
   {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems, Inc. (MPWR) stock price, news, quote and history - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56WDFHMGFLaUVkQ2ZOSjdtaFBGWlNkVzB0cklUMkUxM0VaQW92OU5wY0d4cTZhdVZOTnZYZEdNVjMyMWtIakdmd0lYeEowRGdfUkE?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-15T12:49:15+00:00"
-  },
-  {
     "label": "Anleihen",
     "topic": "Anleihen",
     "title": "Gold and bitcoin buckled in 2026 as bond yields rose. Here is how the ‘store of value’ debate is shifting. - MarketWatch",
@@ -654,6 +670,14 @@
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VX3g5UDNyS1QyeDB6REtEeG1BRGs5R1FWVlQzU1REWHFJdDkxeXRidmZfZ2J0c2xfQ1dXblQtZmlHZy1FVmZOLUtoeGVRRUhOUHBLX1VoOUdJX2ZQWVR2SjhmUmotNTIwaUFHMU0wYzFCZEtI0gF6QVVfeXFMT2x1TUE0N3RMclJqWmEzckJpNGt0Vjc4YUx6bnM3NmJwb0h3VHYwVERKd2pyYTFPckdOYW5oQW1HVGdRYnlRM3pjTVZSYjFhclVqdjJWV2NVd0ppUEpsaGtmTEdLRU9mWUduREt5SnVXaFdPeVpBNU5nRGc?oc=5",
     "source": "CNBC",
     "published": "2026-12-15T12:13:43+00:00"
+  },
+  {
+    "label": "MPWR",
+    "topic": "MPWR",
+    "title": "Monolithic Power Systems, Inc. (MPWR) stock price, news, quote and history - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56WDFHMGFLaUVkQ2ZOSjdtaFBGWlNkVzB0cklUMkUxM0VaQW92OU5wY0d4cTZhdVZOTnZYZEdNVjMyMWtIakdmd0lYeEowRGdfUkE?oc=5",
+    "source": "Yahoo Finance UK",
+    "published": "2026-12-15T10:24:04+00:00"
   },
   {
     "label": "AI",
@@ -734,6 +758,14 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-15T01:01:00+00:00"
+  },
+  {
+    "label": "NXPI",
+    "topic": "NXPI",
+    "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDZ6bW11Z0pWTUVlVnhzXzhxQ3o2Tm9zN09VUXNYaGxqaG4wTHJoZWhGaXJtdU5fMEZ2bUFCQVhkN0hYV3E5aTFzWWZlaDNJUWFXMkFQMGx1VnFiNGpablFNQ1RIYkJUTUxybnNFOGp0ZklXdDdJVU9fSnFPQWxTcEpWd3ZScU84UGJVbU1ZaEhkY2FETC1MOFFSTUlWbTdiYVE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-14T23:30:01+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
