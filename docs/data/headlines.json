@@ -8,12 +8,12 @@
     "published": "2026-12-18T11:26:00+00:00"
   },
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalc1MzdpbTRwY2JabjVXSElaaUN0ZzZfd3FaSnMzcFM0WElaZndGUDFLNWxWcExNVXNTdHNHX1Z6dmJBUjlzQ2p5OFBOVEh1QWY5YkRrRVBOTmxGNlBlcmZBdGtBUjVqMDAyYlYzdnlXTDl6Nk9rUGRZdjJMNTVvaFZfb3dxZFlTMHcwa09VMFU2aE04bGhoN29CWS1iZGRGZ0tRdkkzbTZKVExzdWc?oc=5",
+    "label": "NVDA",
+    "topic": "NVDA",
+    "title": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
     "source": "Yahoo Finance",
-    "published": "2026-12-18T11:00:54+00:00"
+    "published": "2026-12-18T10:49:26+00:00"
   },
   {
     "label": "Rüstung",
@@ -22,6 +22,14 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
     "source": "The Guardian",
     "published": "2026-12-18T10:17:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalc1MzdpbTRwY2JabjVXSElaaUN0ZzZfd3FaSnMzcFM0WElaZndGUDFLNWxWcExNVXNTdHNHX1Z6dmJBUjlzQ2p5OFBOVEh1QWY5YkRrRVBOTmxGNlBlcmZBdGtBUjVqMDAyYlYzdnlXTDl6Nk9rUGRZdjJMNTVvaFZfb3dxZFlTMHcwa09VMFU2aE04bGhoN29CWS1iZGRGZ0tRdkkzbTZKVExzdWc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T10:00:37+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -584,6 +592,14 @@
     "published": "2026-12-16T08:42:00+00:00"
   },
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "S&P 500 futures point to bounce back from December selloff as chip shares rally ahead of retail sales data - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNOUZRSmxLZVdkVjZlcE5HOENseXVaUldxVlRjUTMzNWs4S1BtQlZCNEF5aWMwWEhRWTg4Z1RPczg3MlJld25HYVo5cFRzTXpmQnJkdFhpSFdpTWZFdHJPUmo2dDhlenB5OFRQZE9UbGdib2Mza0UtcjM5QlN1eFlFSGYtUUhScF9mZy03ZkxUM2R4ZndVb182c1RWUHpSZU81V0R2dVhPMmJlanR6N3poMGhLVXZYUEJuQkxySEx3dVliWGVzWm42T0xsN09fZVpMTkNESDZ0RDBjSm1NMENBVlRUVldVRHdjb19VTnZyVkU0VEE5bzZGWjVzRzhyVTRNaThPUXY5b1lOZmY4eGswNXZHMlpBb2lHbnAtZk5neUdBWHNSaUctbXhBdXc2SF9RajZ2SVpLMVFnaUJDaEk4NXBOLVZNNUd0RHNXLXh4M05Kd1ozM0IxM0NtOUpGQkJjUlE?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-16T08:42:00+00:00"
+  },
+  {
     "label": "AMD",
     "topic": "AMD",
     "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027 - Yahoo Finance",
@@ -592,8 +608,8 @@
     "published": "2026-12-16T07:44:00+00:00"
   },
   {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Renditen",
+    "label": "Anleihen",
+    "topic": "Anleihen",
     "title": "10-year Treasury yield rises as investors weigh retail sales data, stock market moves - CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HQ1hySlM3c2xEbWhTbU1faTQ4ZVJqdnFZUmNpZWV1M2s5dVFPV0hsTzdqcGxPbFViSmFuWlVtUjA5cVZlbTM2czBLU1U4NV93UXdqZGhfUjV5QzVLTlUyb01yUVltbnJwNWNKWFR4WdIBdEFVX3lxTFAxelNaLUVUNzlXYUs2QVpNTlRCLVRNRHd6QXlWNENrWk10bkJrS2lYem0zWXQ1TGNTOGlQUS0wazUzZ2dlSVBodFJrVjcxZXBpanl3c01JQmdVVXhlVjJvRWJQN0ZLc0JNUjEzbG40NnRXYzhZ?oc=5",
     "source": "CNBC",
