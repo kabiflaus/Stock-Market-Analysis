@@ -1,5 +1,53 @@
 [
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Stock Market Today: Nasdaq, S&P 500 Futures Fall as Micron Shares Sink After Earnings; Major Indexes on Track for Weekly Gains - Investopedia",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQklvWGVoUUllS0tlSU1sWm51dXRGUW9PQVhrQUpabkViV2ZJNnM1MEJKU3RuOG9JaXBYbE13WnJZSFhUZ2p3dFNGUUNCUWRPQ3ZzNUJHRzEwMlZoR0N5MC1IdmVxemtMM243VEpQWmZhcXNLS05vLWVrTGNUM1E4ZFZtdGpaRmNueXR6MDJ5djFmaC1NN2dZQ1l3?oc=5",
+    "source": "Investopedia",
+    "published": "2026-12-18T13:28:45+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T13:26:28+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T13:11:18+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMXpMMVpaRlIxLXJpUDJjTjZNa2JFSXdBYy0zUzJ3U21HT2dCazJhX0V6SktUQUZQUnFUWkFqNGs3eUpnRVVvX0xZX011dkd3WmRWbktYaEVWVllMUzZxR1pOV0laSFAxUGRreC1vd0wtVmo5aEVEYlZVay1rYUpHMDdiZ3lsNV9kV1V4NkYtYzI1Zw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T13:10:48+00:00"
+  },
+  {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-18T12:20:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXFRWFl1U3dtQWJpZWFpNTdGa2ZOTWlqc3NIQnl5TmpNZXJmbnJQenFNOEF2Nk9mWElpc1VrVFUwNlU1elNyLXlad1doQU0tRjl0ZHVVR2o3anZuWWlhMDBCMkZDbjU2X3VzY0ZOZEk2N0xnZTFpdlpObFFiV2p3YWRSaENRM2pQY2FZSEdwXzFkUXFxWlFkTnZJdmZ2eUFnR2pTLU5QVms1TDJoQ2VqSmt3?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T11:53:31+00:00"
+  },
+  {
     "label": "NVDA",
     "topic": "NVDA",
     "title": "Why Nvidia's biggest bear is betting its stock will bounce back - Business Insider",
@@ -8,20 +56,20 @@
     "published": "2026-12-18T11:26:00+00:00"
   },
   {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T10:55:58+00:00"
+  },
+  {
     "label": "NVDA",
     "topic": "NVDA",
     "title": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-18T10:49:26+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "Japan announces record defence spending as it tells citizens to prepare for conflict - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
-    "source": "The Guardian",
-    "published": "2026-12-18T10:17:00+00:00"
   },
   {
     "label": "Nasdaq",
@@ -33,27 +81,11 @@
   },
   {
     "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T09:17:43+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T08:45:03+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T08:15:32+00:00"
+    "topic": "EZB",
+    "title": "ECB rates are still 'very moderate' after hikes, Moulin says - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzRpUGFBS0ViQVloVHZveVM5TlBraDljdHZJOFFSWFJuaEZIQUZWWnFhTGszUDA3SElHR1Z5N1hvV2NNSzhDVE9YcUFxQVlIWko4ajVsWlJlTEl6RXZDUGxFYWRqR29BTWRYZzhldEZxNV82VW9pVFVoLTJ6NE1NRDAzTG43UnFNYXZyOWU1eG5Qd0g0OURjRFd3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T07:17:00+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -64,12 +96,28 @@
     "published": "2026-12-18T04:56:49+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T02:58:41+00:00"
+  },
+  {
     "label": "MPWR",
     "topic": "MPWR",
     "title": "Monolithic Power Systems (MPWR) Rides Data Center Hopes As Investors Ask If It Is Fully Valued - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhzQUxIakJVaHZDajNHVGdxWGV4dnFQeF8zSXdsU1FISEpWb3BfZ1Yzb3IwRzkxaGg0dUt0d3ZMZkQwUTh5YmQxV0tsXzNENlZXR1cyZVpMVG55UTBTTVFwM1BDRXNrbDQ2LVViVGRwZjM5UUVKVXhweEY2dlQwb1V0Q05hY0ZTNzRzUHZIa2ZaM3NCZ284ejdqdVpZbzBjY1E?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-18T01:14:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T00:17:31+00:00"
   },
   {
     "label": "AI",
@@ -86,6 +134,14 @@
     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSDIxdGxhZVBUWlh2WDhmVVJpVndFRG04RjdqenJfbzdIckwwOWpRd0JOWW8xbTkxN2lqVlBVejZUTVVhcFhpRk9sZk5SQkMyMmFMTnRNSS1XUV8teDQ0SFJKOHc0Sld3cXdBX2VVUTZpZkdkNnZsNmx2VS1maFRzeXBROXVhZE03QjF1c0w5WFlOWUgz?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-17T23:17:23+00:00"
+  },
+  {
+    "label": "NVDA",
+    "topic": "NVDA",
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzFEQ0FZT25IQTVJV3VWM0FWanZoenh6ZTV5WHFPaDdLRHdlU0NXWVBEY194djQ0ZWFOcl9rU3owTldOYXRic1l0TWM0YUp0SFd6dVVEN0V0UHlLdjhWZHU0ZjhzSktHZnFCeEkxZHFGTW4zbzRoUmR5c01Bb0t0cW83d9IBiAFBVV95cUxPZ1J5eGoyVmpmN25La2gtd05iRUxVU1NCQnVaM184TGdIOTN6TU1GVExXWGQ1TXFGVW5tMUs3djNER2Y3RVV1MEY0ZEp3RVBSaElsM3dkUTVOMS1NRHFWa1dQYWRjQlQ5Q2xzQWhDWnlSQ0pwR2NnTHh6ZHpYWHBZSHZNOE1RSGlK?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-17T21:15:30+00:00"
   },
   {
     "label": "NVDA",
@@ -142,14 +198,6 @@
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMEN5cXB2SFRVeGtjMTdjeWJSVnUzek80cVN4UkFwWU9CVkNTS1NxNGtmVlQtRDdJLTR6T1dZNVpSUHZWVDBSS2xjNWRrYnd6eS1YVG05LVFGTnFVbDdZUUlMS0NvdE56TnJwMUI4X3JadWZqY3JSelhiWHVBWWJRdlMzWXVnYWlydUs4SmF3a0VKSHdkQTFqV3Nn?oc=5",
     "source": "Investopedia",
     "published": "2026-12-17T17:26:48+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq vaults over 3% as Nvidia leads chip rebound; Lutnick defends export curbs - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T17:25:08+00:00"
   },
   {
     "label": "NVDA",
@@ -1046,29 +1094,5 @@
     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV0M5QzlIblo2MW5FQzI2UjFrMzYxS2owUVRiaVpMang0TjNIb3FXcmFTR2dsTVlENjRuNVYwMXZTcnBvaGE4azRId0s1ZG1oMjBWTW42QUdnRkVUb01URUhCRFllVlBFUGFTUDJOY1FiQXQ3NThVZ0NMRHlrVWs1elNROFZ3RFVz?oc=5",
     "source": "Yahoo Finance UK",
     "published": "2026-12-14T14:06:36+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Stock Market Today: Dow, S&P 500 Futures Tick Higher as Market Looks to Rebound from Losing Week - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWEZ0d196RzNlZG1qX3VkbV90LWNhR21QQWF4ekNraXBjdjRTNzFfaUEwYTJ5NFdScmxIQVNDdWFOQkY1ODFXTUVWTnRabG1jUDFxbXlyYWVaeDE0Y2hObGZIaWdndmkxN09fSHF1c3dubUx6eUtnVHRVbmgtblRYS0plT21wU1NUU01pbWxaRkJnRlE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T13:38:13+00:00"
-  },
-  {
-    "label": "LRCX",
-    "topic": "LRCX",
-    "title": "What Are Lam Research Stock Investors Betting On? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTE9hZnVpdFZFQjJ4dGpnTEhLbHBPLXc0M0lFall4ZlUxOV9NdUhIbTc0R3oteWsxaWR6d0dRRkNrYTZYWVJIZ3NhMlFudEYwVGxKZ1NUVXBYSk01U1R0aFNiRlBubTNqaHduSFpNUVJUSXJuLUJpRldhNmROOGs2a1pyYUdxcWw5Y3dkd2c0Q05xTmhvY1VUemlHWkRBeW5sY25n?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T13:25:08+00:00"
-  },
-  {
-    "label": "BMY",
-    "topic": "BMY",
-    "title": "Is What BMY No Longer Highlights Worrying? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWUstT0E1ZWl0aEIyTUFXbWZKRjVReVU5aFhhakxSazFrcDlMVkhveWN6UEowZGpkTHRsNkYxZEZkcjNoOGpBVHhsS0NBY1B4UlFjdUlCQXFuRUtERWJjSlUyYUcxM0lFWTlzdGFPcllXUVlIU1YzZFgtT3M1UWdMaERmTzhacy1DSTdzcVNpN2F5YXFaLTBtNXpR?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T11:58:48+00:00"
   }
 ]
