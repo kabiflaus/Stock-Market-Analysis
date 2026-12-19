@@ -1,5 +1,37 @@
 [
   {
+    "label": "AXON",
+    "topic": "AXON",
+    "title": "Axon (AXON) Stock May Be 9% Undervalued Despite Oakland Drone Vote - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTE9Ia3l1WjNFU2tYNzRCeTZkOEtfb0JSOU9nY19pZW43LVlXWkwzMUp2RXIzTVh0ZzVWTFBIdFdkRjYxLWZ0dWE4Q2thMlhYZWF1VktKcWdxVGJkSDhyR2RLcnpuSXNlM0VUR3FLZmZ6cS1RU1dpU0I1bUdOMWVaN25ZYXJ1Z0FBblNXUHI2Zw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-19T06:08:00+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-19T00:26:16+00:00"
+  },
+  {
+    "label": "TSLA",
+    "topic": "TSLA",
+    "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLUN4WnBWQ0RNbXEwalNRUkplMmxLdlRIdmFHUEUwNzJVckFRcW14NTJfbzdaM0lrMVNaaWdLMkhrWGtHcXRsT3AzelhHMTNKb1RDUExRdzU3VmFCU0ZScnN0aW1STkxuYVRDNzctXy1JRDhLRlkxY2pjRE16aDlYdEd4SHA1WEZsTVVQNEJIZHgxdEVUUTFJS0tnc01odw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T23:30:08+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY3ZWbXgya0VaV0hkOTRCYVNpMGxmZFdwdno4c1kxM2xxMG5HSHNtbF9QU0ZqTktCa1pwUlZ0MWw1NU1vN2g5alY5VGdONnhNUVBob3hkM1F5aWhZOEowLTNsWGt3QUctdjVtZWJMcFJkVWZXMlNRSG1CYjNRaHVvVEFvdk1hMEdiWlhYWTNwN1FQdGxxa3JpS3g2cmxReFhkTEhHeS1nbENvTDJESnF1M0lybVNsbF80QTFJVENmTTJIRGV2dGZZNTNNVQ?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-18T21:47:00+00:00"
+  },
+  {
     "label": "MU",
     "topic": "MU",
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more - CNBC",
@@ -10,10 +42,10 @@
   {
     "label": "MU",
     "topic": "MU",
-    "title": "Wall St rises as megacaps, financials offset Micron warning impact - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T17:25:09+00:00"
+    "title": "Micron's monster quarter came with a nasty surprise for AI investors - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T17:45:22+00:00"
   },
   {
     "label": "DAX",
@@ -48,6 +80,14 @@
     "published": "2026-12-18T15:10:51+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T15:02:49+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks - Yahoo Finance",
@@ -56,20 +96,20 @@
     "published": "2026-12-18T13:55:18+00:00"
   },
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalc1MzdpbTRwY2JabjVXSElaaUN0ZzZfd3FaSnMzcFM0WElaZndGUDFLNWxWcExNVXNTdHNHX1Z6dmJBUjlzQ2p5OFBOVEh1QWY5YkRrRVBOTmxGNlBlcmZBdGtBUjVqMDAyYlYzdnlXTDl6Nk9rUGRZdjJMNTVvaFZfb3dxZFlTMHcwa09VMFU2aE04bGhoN29CWS1iZGRGZ0tRdkkzbTZKVExzdWc?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T13:54:45+00:00"
+  },
+  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "Stock Market Today: Nasdaq, S&P 500 Futures Fall as Micron Shares Sink After Earnings; Major Indexes on Track for Weekly Gains - Investopedia",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQklvWGVoUUllS0tlSU1sWm51dXRGUW9PQVhrQUpabkViV2ZJNnM1MEJKU3RuOG9JaXBYbE13WnJZSFhUZ2p3dFNGUUNCUWRPQ3ZzNUJHRzEwMlZoR0N5MC1IdmVxemtMM243VEpQWmZhcXNLS05vLWVrTGNUM1E4ZFZtdGpaRmNueXR6MDJ5djFmaC1NN2dZQ1l3?oc=5",
     "source": "Investopedia",
     "published": "2026-12-18T13:28:45+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T13:26:28+00:00"
   },
   {
     "label": "S&P 500",
@@ -94,14 +134,6 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaV9IQy1BVk1FMXNGTGZNcVhoZ09ESmEwQmc0RU9FMnp0dlJha3BNUWc1TmhPLUk0VndiM05UZUdyUEJWUlNCb1NaT3Ewd2JNdThrc1RnOW82T2VQTjMxQ0RpY0dyamNXdEhaN3BONHFvX2lGX2t3WDlnSlFUSlNST1NKWlF1UjBuSHNrRzdOU1Axbm11SGJIR2ExUFo1QkFaeElHRHI2ek42NVVpLW5MamI5S1RXMV82STVNVzZn?oc=5",
     "source": "The Guardian",
     "published": "2026-12-18T12:20:00+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalc1MzdpbTRwY2JabjVXSElaaUN0ZzZfd3FaSnMzcFM0WElaZndGUDFLNWxWcExNVXNTdHNHX1Z6dmJBUjlzQ2p5OFBOVEh1QWY5YkRrRVBOTmxGNlBlcmZBdGtBUjVqMDAyYlYzdnlXTDl6Nk9rUGRZdjJMNTVvaFZfb3dxZFlTMHcwa09VMFU2aE04bGhoN29CWS1iZGRGZ0tRdkkzbTZKVExzdWc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T12:00:14+00:00"
   },
   {
     "label": "Nasdaq",
@@ -144,6 +176,22 @@
     "published": "2026-12-18T10:49:26+00:00"
   },
   {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "Treasury yields are little changed as 10-year hovers under 5% - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-18T10:24:07+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T08:45:03+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
     "title": "ECB rates are still 'very moderate' after hikes, Moulin says - Yahoo Finance",
@@ -152,12 +200,12 @@
     "published": "2026-12-18T07:17:00+00:00"
   },
   {
-    "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T02:58:41+00:00"
+    "label": "TSLA",
+    "topic": "TSLA",
+    "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbk5LLUtvSi11X01KR0hmTU8zQ0w0d240bzhDWTVlSmZ1dnNwVDB5MlB1bGs4VWRWZUQ4RmU1VlVMRjVwNzVSRHgyeWh4Q2lQdnFVYy10a092U1hTVDVyLTlDckVnWWFMa2hDWEZFeVZDUUs4Y0dxR3M5OGR1ZDJzX1JEZW5qcHJ4NmpuZlNxSUphc2pieXl1RVNtSG5uTU1MRlBKMEg2ZE8?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-18T02:20:00+00:00"
   },
   {
     "label": "MPWR",
@@ -224,12 +272,28 @@
     "published": "2026-12-17T21:07:03+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "Bank of Japan raises rates to 31-year high, signals more hikes as yen risks mount - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T21:02:00+00:00"
+  },
+  {
     "label": "ON",
     "topic": "ON",
     "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQem5QNkw4UGpmS0FEZzJoSUhJTmNWZWRaOGt5eHFTTjZoNTk0U2p0ZjNZRElFeFJvLWtXWGpCbF8tREdmdTVoRWNtS0wyRVVQYkdjRW9kT0JhLVZyYVRvWEJOdFpCemtNT183Z1pKOTdaN2xyUDMzREliU1otU0xyNkhxb2w4bmVTTWItelVhYXFndWp4MDByMHJPczBlckZCUFczQ1ZrRHZMU0I1Ymc?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-17T20:30:01+00:00"
+  },
+  {
+    "label": "TSLA",
+    "topic": "TSLA",
+    "title": "Musk: “Tesla Has Superhuman Vision.” A Robotaxi Crash in Round Rock Gives Tesla Bears an Opening - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS0liLXZIdEJuU2R4M1pXT3dZQkxnOXh4V05XOGdHQklnUXpBVGxZcWZsS1laWDY1cWdMXzFZU2N3MjBqTWxLbWpBa1hDMmpJNmcyT3I3V0hRZ0ZBTjNadWNhVktUWVktS0h6Z1FpbGZiYm9PZjdNV2N5OFctTXhnSWJON1V0SWUyVV9zbDBvWlQ4ellwc0E5MXVqSlBTekhyOHpWaQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-17T20:16:06+00:00"
   },
   {
     "label": "AMD",
@@ -328,6 +392,14 @@
     "published": "2026-12-17T14:45:08+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "EZB",
+    "title": "VIEW ECB raises rates for third time this year - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-17T13:42:03+00:00"
+  },
+  {
     "label": "Energy",
     "topic": "Energy",
     "title": "Is GE Vernova Inc. (GEV) Outperforming Other Oils-Energy Stocks This Year? - Yahoo Finance",
@@ -370,7 +442,7 @@
   {
     "label": "Makro & Weltpolitik",
     "topic": "EZB",
-    "title": "Bank of England holds interest rates at 4%, against expectations - CNBC",
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
     "source": "CNBC",
     "published": "2026-12-17T12:02:31+00:00"
@@ -486,6 +558,14 @@
     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSzJBNi1mNkg3Y3Y4NmdVTXczU3VfN1pXZ2YxMW9maWFTdWRtazRkdDNQX2t3RXhSY050UTlrenRiRk0weXN5cXZ3ZUY2Q2FGcEJPbUtZUG5yOHl5NWNFd2FvemZHMDktaFdfN3cyZWM0Wjl3VmFkaHU1Q3E4bU5pMUZUanFzbkdSUmtLZmhRNXI4bWtkUGhjLXlwSENITTZJWTQwWVJ5WUg1cm8wR3FfNEtBTDNXbG4zTDZCcnktQzU4c1FQVTJ6N1dKWTNERTBVeXcwaWxYMGlTOW16R2ZPazFpMmh6N3JSVmxlTnltd2dZQzh1Wmoxb3BnM2tqN19ERkRQRWU2TnRGYU0?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-16T21:47:00+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
+    "source": "AP News",
+    "published": "2026-12-16T21:44:00+00:00"
   },
   {
     "label": "MPWR",
@@ -672,6 +752,14 @@
     "published": "2026-12-16T14:17:40+00:00"
   },
   {
+    "label": "AXON",
+    "topic": "AXON",
+    "title": "Axon Enterprise (AXON) Pulled Back Despite Strong Results - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTBqaFBtMm4xV0VlUU1rVlJDdzZMWnNCQXZ1ZFQyX1k2YVltdG5zeHBOSDlUc0FBbkVBVUhOZkRiT3A4UUNLY2RjRlJHdlJTX3hXRVZJTlZlMGZlUk9Bd0dKMEh4WTgySlpPM1AwUDFmaFc2MFdDalR1T2RhTUh2WFNSdXU3VmlpRlFIWkpQVUJ4WHQ3c2ZsbVJsYzRzdw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-16T14:08:37+00:00"
+  },
+  {
     "label": "AMD",
     "topic": "AMD",
     "title": "A 65-Year-Old Who Bought 1,000 AMD Shares at $139 Just Watched Trump’s Dinner With Xi Send It Up 7%. Here’s How Much His Gain Has Grown - Yahoo Finance",
@@ -752,8 +840,8 @@
     "published": "2026-12-16T07:34:44+00:00"
   },
   {
-    "label": "Makro & Weltpolitik",
-    "topic": "US-Renditen",
+    "label": "Anleihen",
+    "topic": "Anleihen",
     "title": "Treasury curve flattens, but economic message remains unclear - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
     "source": "Reuters",
@@ -942,197 +1030,5 @@
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
     "source": "Reuters",
     "published": "2026-12-15T11:20:00+00:00"
-  },
-  {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems, Inc. (MPWR) stock price, news, quote and history - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56WDFHMGFLaUVkQ2ZOSjdtaFBGWlNkVzB0cklUMkUxM0VaQW92OU5wY0d4cTZhdVZOTnZYZEdNVjMyMWtIakdmd0lYeEowRGdfUkE?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-15T10:24:04+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "European shares retreat as AI doubts linger, dollar firms - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T09:51:03+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Alibaba Stock and Tencent Shares as China AI Clouds Face Nvidia Chip Limits - Yahoo Finance Singapore",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUVYxUXpMWTBTQW5pSy1faTd3S2RKajhHSzZKeWpGM3I4YWhvamduamF1bHctalJUVzlyRkRacFcxSnVhdmdtWE94b1FkNUg1aTRBT0swVHZtZnVTM29zOVNCYlJTem5zWWVVTFVkNm5zb1A0c2hFLTZJSHFwc09qZE01ZjluSVctaXZz?oc=5",
-    "source": "Yahoo Finance Singapore",
-    "published": "2026-12-15T09:09:57+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "EXCLUSIVE: Japan to delay replacing Aegis destroyers as budget pressures bite, sources say - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMTNPdlZ5cF9GWVo0RmpsRloyM090dG94eWJRZ0RBR1MwenExOUxBRzFvWUZLenJaRWJLVVdjUjFwRWJwN3FTVU0xMnRtV1U0TlB3WnFldFBVWXlVSGpNNURpeWlrdTBSejNLT2NfRW82Um41a3oxdUtiRWtCeVZhcDlIV2ZtelZ4UVo2M0J4RUs4RWx4bEhQX0dfUmhJMHlNRnpSaEpRaVNpckxOT1JxdWRhdF8zelVKUG1aX3BqczlDMjI2WXB6NWNTT1RSRWtE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T07:46:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Zölle",
-    "title": "India-US agree to trade deal, targeting $500 bln trade by 2030 - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T07:41:33+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlRvQ1pETTNvbm5BLTJtX0EzUWNfMURMZGllcGNRZVF5d25VSksyRVd0QnZpT3pMTUFLeEhURXc1WUtDX0w3ZUpYZ3djMGhPb3RNMHJwLXJlanFwNUR2c0F6SC1RRllpTFd6dXRrUDlaYTdWZ3ctc05wMjNlbEhzQXcwQdIBiAFBVV95cUxPV090Z2R5NjJmVjZoYkxtMDV2MTI3UVM4WnEzSy1GSmtDTTYyZlJhemphOFlEaFc3TThkeFVUSXJna3JtM19vZTdLbGNTdFdvQnFBNXY2OGtzSXZmUlk2WFlpZ0hWZEdoa0hLM2Nxa3hPV2pDTGlUem0zeUZvaEJ0RDZEeW1NMDlm?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-15T07:26:04+00:00"
-  },
-  {
-    "label": "TMUS",
-    "topic": "TMUS",
-    "title": "T Mobile (TMUS) Stock Looks About Right At This Price - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOTFPUWV0Y0pVbGl2MWtpcTNHZ2ctQ3VNWG9qaXN4MmVNTEZ0dmdZM2hoWHVXSTNCMnM5WjZsb1J6ZFp4TmY0YTF6S2lqMHNjbGJZUzEwSjlKbUdJOEVIYWw0eXYyRnNKSjJwWmlaM3JpaFhKWFlvQ0x4cjNWWEJKY1dPcFVrZExId0FMbHpld0UtRmFK?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T05:10:00+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight As Oracle Results Lift Sentiment Ahead Of PPI Data — ORCL, NFLX, NVAX, USAR Stocks In Focus - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNzJaal9JaVpINVpGem5JUmI5a21rdlVLZjVibnBnRVZuRENBVXByVFQ0alNSQlJvSUE2ZXlYTk5iQWVMa2lBSFlKaE9tQ21PVVlIelp1U1B4MnNGMUlzeWU1TkR4dmFqbVV5WDdiaHpER2dOdHdOaXNEcTMwUG96NkgtemlsS2NCR2ZLUDMxdGI2dWc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T02:52:00+00:00"
-  },
-  {
-    "label": "HEI",
-    "topic": "HEI",
-    "title": "HEICO CORP CL A (HEI.A) Stock Price and Data - Business Insider",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wQmRjWXdqYVVfcExKQi1oekdwNDFQNHpPNFBlb3YyaldfNGJXQkdnZE53S1JWYmZMbE05N3RkM2pDOEJVWk5lZTNiQ1dMTEhNd19lTC1NTHBJU2dZaEtZVE5Nb3I4UlZpZkE?oc=5",
-    "source": "Business Insider",
-    "published": "2026-12-15T02:35:09+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Bank of Japan set to hike rates to 31-year high, signal more to come - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1h1Z3Rob2daYzZTLXpMcEpQanhUQjJSVE53cFdvYk5XNmE2QkQ5ZzQyUmU4Q1RwekFObU41SldvLUkzY0ZqZzFpXzhXeDFQRVFLWElnamU4V2lIdmtJR0FvcGtqdWZET3lyb1hJODU0N0NFS2wyQzd4R0YwM3dLZUFsUkVQYW5hX2oxeHNXWWJZbWFMRnpxalI0V2xEUzZLeFFLdHVFWQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-15T02:29:00+00:00"
-  },
-  {
-    "label": "BMY",
-    "topic": "BMY",
-    "title": "How Much Dividend Income Could $10,000 in Bristol Myers Squibb (BMY) Stock Generate by 2031? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPLU04YXFOWTBrVGdOVW5uMlZhNFBVLTFXd1NuNElJOWdic1VSYW4wTlZ2a2xpV19wTjB4dFIwQlAydkZYdkt6bVFHYmRMZnJyRGx5Tlc3WHpLbFZmMWRjeU1PS09MQzJONDhyQzQ1N2FRWHlKNGRqUkdIbVFSaTdaQXpjS0FZaEFpZTlKV2VFTDRWVmd2VDdCQWpB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T02:20:00+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "AMD vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy for 2027? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZWxVa3U2TUt4S2dqRW9VV2ZRSU53RFhHWGtDTjhXZkxUV3JpbVRKZk1aVGN3QmJrWXl1QnYyZ1hrQ1lsaUNsTEdFaEFXUnQwSlA5V2JYdGRqbEhSMHhzdmJfd3RUQXg5TXltdmdCN0pvWkRNWmUxaWVqSURpWVdLTEQyRXdzWVREQ2FkTTZQek5OcHNCRy1oMTJlUTZlSlJyQVNPeHN3?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-15T01:01:00+00:00"
-  },
-  {
-    "label": "NXPI",
-    "topic": "NXPI",
-    "title": "Prediction: NXP Semiconductors Will Be One of the S&P 500's Best Stocks of 2027. Here's Why It's a Buy Before the End of the Year. - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNDZ6bW11Z0pWTUVlVnhzXzhxQ3o2Tm9zN09VUXNYaGxqaG4wTHJoZWhGaXJtdU5fMEZ2bUFCQVhkN0hYV3E5aTFzWWZlaDNJUWFXMkFQMGx1VnFiNGpablFNQ1RIYkJUTUxybnNFOGp0ZklXdDdJVU9fSnFPQWxTcEpWd3ZScU84UGJVbU1ZaEhkY2FETC1MOFFSTUlWbTdiYVE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T23:30:01+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Zölle",
-    "title": "'I'm not involved': Trump denies conflict of interest in Vietnam trade deal after Trump Tower in Hanoi gets green light - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQ21iR2dTN2p6YWdhVnltN09PYkQ2a2p2aWlKamp0WGwtYkpkV08xZjM1MXlDRV92Tk1SUGRCQXd1d3dObWFnYlNjZWtHd2pQVEhqek5RTlZEUXB0Wm1iYW9jWnJlWEp4Y2V3OGZKTHJ2WVU3OVRwV0tvNWlmVW8tNVN4emVhSGNzWWJKWlZTaXlxZVc2X3V4VFV1RDRCSWFoSWpYekgwTlNHeTRjOGRheWxNYmYtRjE3UFpzOG1xZXpFVlF4TkctV21Bc0VtOUh3a1Z6T3hCWmNaUmU0NlZiRUdmdDVrYW11d1Zjcnk0ajNRNk5vRGZybk9sM3M4S0s1X1E?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T23:21:07+00:00"
-  },
-  {
-    "label": "HEI",
-    "topic": "HEI",
-    "title": "Dear Heico Stock Fans, Mark Your Calendars for December 15 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTnlvX0s1ZjdOb2c5ZS1YOTY4dTVIcHlwNE0tTm0xS09qNkVFNnhOdGVrejNySnh2Q2VvMjJwX1FKLXN3ZzVkS0Rnb2QyRHB1LXJiMmZndWR4TFBsbkptdFUxU3hjcWFWel9hTXV6ZVBHaTZ4N3BJcUQzWGQ5dDA0ZWhaUFZMOUFkcUtfX1RaRUM2NlEtcmc?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T21:35:44+00:00"
-  },
-  {
-    "label": "LRCX",
-    "topic": "LRCX",
-    "title": "Lam Research Corp. stock underperforms Monday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWHgxa2MwWWM3RlR4NWUxRWY2MnZNOWRFZjBUWFhDdU5ZUWZ5eFBoN2JCdVM3OVlCcjExektyclZId3plV3ZIcWUwUVBITTZsMktnR3VkZGM4eWpVSW9BajE2NkVCTG9Cak1FX3VhN19tOUhnVDBCc0dJWDZlTGFPazhKS0RRX2o5WHFTU0ZsMWlmOTRmVGt3RnhpaWZxbjY4V1dCNFFQaEhCLW9xei11N24xYjNzNUdRUVFEekdRWkUyMU1PcE5acFlDQkFuUQ?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-14T21:34:00+00:00"
-  },
-  {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems Inc. stock underperforms Monday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRUJrcGhkOEdNXzB4U3d3RGZFWlJkNWxmdnY0bVJ5Y0NSOGRhNk4xbks1c29tZkc3LXdhakh4RWZZY28xM0ZXMXVmSFdOSE8xMUM4d1NwQ29ra2ZvQ29KMzRiNEQxSFZyLS1vcVRSSmRsZU5RSENmS1NWbWR6cTVjNS04NmRfWFNwRG1ZRjdCS05FYjRwQ0phTjhrZ0NqTS1IXzZLZFVIOVdOaHBza2VnTGxiRXNKT2VuN0l4MTMtU09SbC1UUXBnYWV5SlRKemVwZnlCRXEyclpGVThm?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-14T21:30:00+00:00"
-  },
-  {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems Inc. stock underperforms Monday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbVBUYW9LRTJNREkzMkx0ZU5uVFpqMEVGN1g4Yjg3YnNqcmJKdzV0YTI3UXBnZTNGZjhJTmtfc0IwVHFnaWJMdi1OalYtYWNXUXk2OFg4eUFPZUpTWU11dmpScDBMaWpHWmUwNFZmMjY5RUpUTjlOVGp1akJWSjMyLUZMUG5zdl9JX1E3Vkp6cmk2a0pxaDJFMHJSNk53Rjhwb2E2ZXNDcW54Tm9KbkFhQ0tLeklzTTM1eGZEOWhWd0pVMG56OFpUR3dJcmYwMmdTTnlCcUtUTWxGd29OVnRtZEl6eG9jYk4yTnU0cQ?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-14T21:30:00+00:00"
-  },
-  {
-    "label": "BMY",
-    "topic": "BMY",
-    "title": "The ‘stunning’ failure of a stroke-prevention drug is rippling across several biopharma stocks - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORTNEekxTbFZSLXBhSDVHU2xxcl9KdktHcUN0S1hQdFZQU3hmMHlia3pOYlRsaXhudkxsOUJjUEJLSkJWN2FoaXZxaE5hWVRmOWt4Y2pWQXVNQ25uaFR1d1hRdzFzZnp3VWVuLXd1MzlOeDVKT2N3ZzZqSEhhWGZvVkxIbDRiczlmcEI4YnJJdTBMbGthNnRFcmYxOU9PTUJxVFdjY2ZxVHpHR0g2cWx0NFo2SVRxc2V3UFRUNThGcFFnaDRiUWhHXzRWME1ZbDdG?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-14T21:13:00+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Wall Street falls with chip stocks; AI concerns linger - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTjdmaWFtYWwzUkxzXzY2bHZTZGI0YW9PWlo5am80eC1yQ0taN1R6ZTJucnd1OWZZWDhwU0hHLVI2cWJ1aVlwT2lHc2R6R2pfX3BHdS1pN2NreFlsaXppMU54NzNEQ2tiWXk0bF9QR2JpTjJMSW9ka1RPTWRVenl2YjUxbFk1V000dzJ2d2EzNXpuTHNw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T21:00:34+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "EZB",
-    "title": "Dollar edges higher as traders await spate of key central bank decisions - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM1ZuUGYwSEtEc3d3RUtreXp1YmpsSEZWYzUxT0p2azQ2Sm5PVWdZR3pPUmlOR3ZZMVJORGF4N3BfZXBQTWVrRmo3Zk1xeEVYQTF1WTlzTTA5WXFSYzdpLU9xUnJLTXVSUWlaUF9ObHZwVlZndm9LTDlXTmFrTlVuS1o0X3dscGZ1OEk5c1NPRHVuT29qN1ZFT1dUNkx2VkVaT1ZEOTd4SGdEdlE?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-14T20:37:05+00:00"
-  },
-  {
-    "label": "BA",
-    "topic": "BA",
-    "title": "Cathie Wood Kept Buying Archer Aviation as It Fell. Today the Stock Is Sliding 7% After Archer Registered Shares for Potential Boeing Resale - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQktHbXRlV2pyQzh2WXZSdDhuQnRuTzlwS2l0RHZEQnlLa19oekVjdFMwTkJLVUMwbHZacWFKSmVCNlQ5RzhnM3lseU1zNUlsYkVtbnMxVDdUTGEySF9oOTZFZVN6bTdlRDloQV84NTBOSENxYVRnSDkwZmVFaFhONXBWcWlTbmdlOVdWaWRiZEx2ZGlrQ0x4ZXgzOA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-14T19:03:05+00:00"
-  },
-  {
-    "label": "MPWR",
-    "topic": "MPWR",
-    "title": "Monolithic Power Systems, Inc. (MPWR) latest stock news and headlines - Yahoo Finance UK",
-    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sU2RuazdSdzlWc1Z3Z1liMUJQRGp3NGR2NVBZRWxzZEJyLWtvU01VWmlhZENmWHlUdWFEM3JrRm9CNVJuQ2MxNEtQbDh0dDBDRFdqTkNlXzQ?oc=5",
-    "source": "Yahoo Finance UK",
-    "published": "2026-12-14T18:53:42+00:00"
-  },
-  {
-    "label": "BA",
-    "topic": "BA",
-    "title": "Boeing to cut more than 800 workers in Washington state - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWdSMldKZXVxak5HczRUdm1tYUx2c19Xd3lrTDY4c1JHZlByTkxnLW9FWEtmMlAzR2ZEcnZCcm5vUG1ia0VSSUNwTWhzQkp5NE5oNkdGbWMyM0Zuc2FORUNvOFFOSnhnZEoyS3hzdTRlLVVxVGdRU2RUbTZTNGM3d2FvajlDVTRqUUZRczM5MUFDdjZGWFNB0gGcAUFVX3lxTE1XaU8yMWttb19OS0JiMHY3dU5OUWNIUkp1SldVekdsODFqY1Fxei1rdUpvZ1BlZ19JSlN1SXpmelN4VnB2MV9Mb05LSWxxOEJNRDktR1VqOTdtbXpOa2tibjhxOUY2U0FfUmZlcG8wWFE0eDlEMk5nSFI1eGpqSjdIQ09iZ0tZMGYxbDRrdVZwbjRGOUVmT0pfbUZfQQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-14T18:51:14+00:00"
   }
 ]
