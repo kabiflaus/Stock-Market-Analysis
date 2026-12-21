@@ -1,5 +1,21 @@
 [
   {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-21T14:45:43+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T13:07:56+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Nasdaq 100 futures hit five-week high as megacaps fuel year-end rally hopes - Yahoo Finance",
@@ -24,14 +40,6 @@
     "published": "2026-12-21T11:40:16+00:00"
   },
   {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-21T11:15:42+00:00"
-  },
-  {
     "label": "AI",
     "topic": "AI",
     "title": "AI trade in focus as Senate passes bill to tighten chip export controls - CNBC",
@@ -50,7 +58,7 @@
   {
     "label": "Anleihen",
     "topic": "Anleihen",
-    "title": "Treasury yields hold steady as holiday-shortened week begins - CNBC",
+    "title": "Treasury yields rise as holiday-shortened week begins - CNBC",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWEg5dC1LdEEyNFlQN1hYZzVMMk0teDJQdkIwbXkxOC1TRTNSZjhvX2NtamRIb01yaTJjY3k0NXE0RHBSRzdqc1BvYWZUTnJ0ODBvYU5DQUFXbjh6VmtObDZBcUYzRVdZdVJ5c2FjQ0hCUGFTOERpX3ZMOXJnUVZJTNIBhgFBVV95cUxPelJVVHpwaDUzV1lBODlveUJNNGhmT1RLUzhXMHN5RDRZeHJPdmVIZG5DdEw2T2hWSnV0VUhPbFliYkRVNHE0UVZ1NmdRNTZVQm9vZ1AzSTdfLVU2Q2xPWUdZYXJkVkZpU3JsYTJSWFZHRGlpTGNOUWxFVl81MndzWE5PcHh3dw?oc=5",
     "source": "CNBC",
     "published": "2026-12-21T07:40:59+00:00"
@@ -182,6 +190,14 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
     "source": "CNBC",
     "published": "2026-12-18T21:39:00+00:00"
+  },
+  {
+    "label": "KLAC",
+    "topic": "KLAC",
+    "title": "KLA Corp. stock rises Friday, still underperforms market - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObTRjOHJJVzRzemNkR2dLdl9lOVVsMDRUZXlCaWZBUFN2bWc3bkhEYzNhd3NKZUhzS3dRc2N2dmV2RnFkdm94UV9QcTdoQll4Njl0Mk81cW1XeWdXMzFfR0luamJhVHhBLWI4WjNGLXpPT3hOelVKWmZySUJ5VmpIQUJkeVZjX1Mtb1U5dkgyWkthWUtacFBrS3FpdTRZblhTX3hMbzFlTzRseENxLWNrT1RhdG9Nek9MMHMzMGhYN1BwQ1hqYnczMWNRNk8?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-18T21:34:00+00:00"
   },
   {
     "label": "AXON",
@@ -360,8 +376,8 @@
     "published": "2026-12-18T10:25:14+00:00"
   },
   {
-    "label": "Anleihen",
-    "topic": "Anleihen",
+    "label": "Makro & Weltpolitik",
+    "topic": "US-Renditen",
     "title": "Treasury yields extend 3-day rise as 10-year hovers just under 5% - CNBC",
     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xeG1YR3FfWTJncmYtX3o4TGItamdQdWlHZmRSNFQzR0RwbWtWRVZ2Z3FsVnFnVXhwOEVpY3VEN2lFYWNIa19SUGh3TmdHNk5aRVpnV0JrZVpmbXNlZ0tPMUl0czFfTGJPVUdsX295NNIBdEFVX3lxTE9IZFNqYTJYQWFGalFiVlhKd1RvekpSZmRQZ1IxRHlBbWJITUJTNFNZcVpCRTNaZUJHLVBmTmpMQW1teFVMeGlscE9FeE1RYU9BcHJtYnFZNVU2aThyVUlRaFczZlBpZnVNUWFIanozTGx1bEZn?oc=5",
     "source": "CNBC",
@@ -382,6 +398,14 @@
     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWJnNno3RS1BcDFyT1BGRnByclMtYkpidVF0ODIyU2VtSjBmSV82Y2pORkIzakhJbzRrZWNWRzZDTXBMS095c2xNZ0l3OWs0VTk3YjU1RG1fUUlGYUFsTi02N083R29qX2dJU085azlxUkhhYUE2ckVlSWxvbGZjQ2hVMkU?oc=5",
     "source": "Financial Times",
     "published": "2026-12-18T09:03:51+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "BOJ",
+    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-18T08:45:03+00:00"
   },
   {
     "label": "Makro & Weltpolitik",
@@ -432,14 +456,6 @@
     "published": "2026-12-18T03:12:00+00:00"
   },
   {
-    "label": "Makro & Weltpolitik",
-    "topic": "BOJ",
-    "title": "Japan's central bank hikes interest rates to highest level since 1995 - as it happened - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOWNQRHJyWVh3ak9WU0xpTU9tdTVJY1RsMkVReUpwZkZ1d3JCMU5MY2Y5OFRGTFZiUGNlMzVlNlJJeG5pWlZIT2ZaOXFEbGhQTE03Um5NVHhxbE9zd0NuQjc0VWxETXctU0pYanFrR3pDTnVtbWMxV2s5Q19ibmFsb2g5ZGx0bjVpYmlyR09wLVJPQ05BLUtqTU9PWHNJcGRJTUhhLVhXYVk5aHdHZm1FSFZR?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-18T02:58:41+00:00"
-  },
-  {
     "label": "TSLA",
     "topic": "TSLA",
     "title": "Prediction: 2027 Will Be Tesla Robotaxi's Breakout Year -- Here's Why - Yahoo Finance",
@@ -486,6 +502,14 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSzdLMXIwTEVwRkMwNFdGVjcwNGR0MUEyQzJZT1JSS1hlX29mWXkwbkd4ekZyd0g1UEd2LW9WRHRvYXlxa2w4Zko3aC02UExSMEFRZjZ3M2RpaTNZRlF3N0R2aW5PbG0ybWFSYXpNV2FhMVc3SkpGcUtMcVQ5dFJXc2F1OWx5WDFmZDJ5cS15MXBsVTN6cEd2WjVHTTYwOEs0emQ5WG8teFFNdUs0Q04yNTlIUVVqYi1DRXI2MEM5cll3NGtrRS1yQWw2RQ?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-17T21:30:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-17T21:27:00+00:00"
   },
   {
     "label": "NVDA",
@@ -582,77 +606,5 @@
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBQQ2pHWEhxallpbF9aU0wtZUNPSVpBcFJYR2pwckt6ckRyMlpYYVdGRUVWelpUbTFzVW1sNWRiSk9mVUp0MXZKa2pSNnNiY05sMkx5eXlMTFpiS3dNaFhYYlFoOElBNjNKLWFLelF6RGlsVTA?oc=5",
     "source": "Axios",
     "published": "2026-12-17T16:59:00+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-17T16:58:33+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "Why AMD and Broadcom are among Wells Fargo’s top chip stocks for next year — but Micron isn’t - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjFyRWl5OG5LOEt3RVBrM3JQOVc4eE5UeXRXVmp1LUV0NmVid0R5clZZT3pOaWlUZVBLNTVQRTNzYXF2RlQtTnBHSnhZRXFQUUVmMnkwcGZoTkJUbTNjM05JUEl6RDhJTHlvOGR3ZDJWcE8xLUhmRFZ0ZDVxWVBKUEc5S1dubnhoZjBmSXhKR081MXlHWU1pdkZENWowd1lQNVZMZ0tCUncwaFNSNVIxWFpnNmJBMWI1OHgza05Ob0lycUZUaG03MjdsRnA?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-17T16:28:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-17T16:04:38+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T15:41:47+00:00"
-  },
-  {
-    "label": "Konsum",
-    "topic": "Konsum",
-    "title": "November Sales Cloud Consumer Strength: 4 Retail Stocks to Buy - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLVc3LUg5aFBXak94ZEVHai1fNjZjLUFGWmR0YUY3RS1OR2p3Y0tKMndKX0d1N25JdXJ3a3Z1YlpCbTRvdXFraVp3VU84TENFeVd5WTBwd1NRelpaY2xvRGNvODdZYkc2cElRcjg3Q2dmSHVDOUtiQS04Zm9QajJneDZfVTBUdzRDbC1HUS1USTh0WjVCem5jZFg5MDhucjR4Y0ZLNkZB?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-17T15:02:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "EZB",
-    "title": "Tech rally lifts shares as Europe's central banks diverge - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T14:45:08+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "EZB",
-    "title": "VIEW ECB raises rates for third time this year - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXdHQnlIRFlHUzRUdmpkeWpSWUpBaW5LX21ZTzZ6NDk0amVKMXdBVXAteE1rMWk3STBsaXFFYVN4QU9MemZmdGhzaTVoRldNT2Y0aGZ0QVgwMXVfNWlIRVpoOE10aDRaOHIwLVdIRHQ4bUtYNmtvaWZ2NTQybVZybUhCTWVaalRLeHBJN1VQVzBaXzlYdFQzNw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-17T13:42:03+00:00"
-  },
-  {
-    "label": "Energy",
-    "topic": "Energy",
-    "title": "Is GE Vernova Inc. (GEV) Outperforming Other Oils-Energy Stocks This Year? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYXpucmJUd0RRSjY2LUFJZ2wwMHVLQklGd0IzekdtOHhibEhQOHRKNVlnVTRIWlBWMTNRbkVFa0paS3p1RTFrcmk2Y19BZmVSZE9ualR1OUNoX0U4LS1uX0VWcGpsVl8xRVlvVm1FaGZNOEUycllWdlBpTTB5X19wT2p5cVc3ZG0tS0JYdjJEVDFfcms?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-17T13:40:03+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-17T13:36:46+00:00"
   }
 ]
