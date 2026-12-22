@@ -1,27 +1,67 @@
 [
   {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Stock Market Today: Nasdaq, S&P 500 Tumble After 4 Days of Big Gains as Chip Stocks Drop on Legislation to Curb Exports - Investopedia",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFURTNVSkx6MzBmTGktNl9wZ2FRc0VGbldBa0hab29aQUlWajRkdl9FVnpFM3hMakMwYXE2Q1hvaFY1cG5nMTNUZlRmM2hVRDIySkJ5NkRtQmhSaVlrck1RdHpMVWNaNzZGNHNXY3g2OEdtYjdMWWV6eTNfNlJVOGdXZ1M5SHc5cU8yUEs3d3ZxM0ZYbGlIaGFB?oc=5",
+    "source": "Investopedia",
+    "published": "2026-12-22T19:22:21+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates - CNBC",
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
     "source": "CNBC",
-    "published": "2026-12-22T14:36:39+00:00"
+    "published": "2026-12-22T18:27:12+00:00"
   },
   {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "Stock Market Today: Nasdaq, S&P 500 Futures Slide as Chip Stocks Plunge After Congress Approves Bills to Curb Exports - Investopedia",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFURTNVSkx6MzBmTGktNl9wZ2FRc0VGbldBa0hab29aQUlWajRkdl9FVnpFM3hMakMwYXE2Q1hvaFY1cG5nMTNUZlRmM2hVRDIySkJ5NkRtQmhSaVlrck1RdHpMVWNaNzZGNHNXY3g2OEdtYjdMWWV6eTNfNlJVOGdXZ1M5SHc5cU8yUEs3d3ZxM0ZYbGlIaGFB?oc=5",
-    "source": "Investopedia",
-    "published": "2026-12-22T13:37:04+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "S&P 500, Nasdaq futures dip as chip export-control bill rekindles AI jitters - Reuters",
+    "label": "AI",
+    "topic": "AI",
+    "title": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
     "source": "Reuters",
-    "published": "2026-12-22T12:31:33+00:00"
+    "published": "2026-12-22T18:22:52+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T17:38:49+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQak9zYmVYN0JFWmRkQUItNnp5LU9xamNBTFRuMWNYVm1QVTV2dGN2ZkJ1ZFEtVURKQXViV1hxbzRSNE53YTlwN01QMTNCbFZzb1hHbDVKWXVJLXhRT3hkTkMyRU5MLTR2eU8tM2tta2NYZEVDQ1pVUm9tX1NYQlJRMHEzZ3p1bEZRUTJxclN3N3BuWXBMZTRWS1d3?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T16:20:30+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkNRb09aMVNiZlBVdUo5eGpOdUxyZGNsMG81M2QxTFNoVXhPbUM2bUozMEdmemk0ZktMMDhaMTRqdnFEenYxR0hjTlE5YUlQaUdpMkhGY3gzaEZPeVcwdWZBQmdWU08xVXA5dVU3V09mY2tPRTVXLXNZS2t4QUxac1Axd29wTkVIcW5nWlhnc3FZR2c?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T14:24:35+00:00"
+  },
+  {
+    "label": "AMAT",
+    "topic": "AMAT",
+    "title": "‘We Need More Info,’ Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXhQeGxEaXhLR0dUZHhteWoxMHJ4eWNvOUpMckwtZHMzdGhQQ0l6LVRUTVFzd3J2bmEzVmQtcnRVUThFRkVsTzNZTGNoWEdRTVhnR0pqcG9hNWlYWHRuTkhyM2s0N29pRDdGVGE3QVROOTdwaUUxWklTM3Y0R2xZc0kxZm9RaFVadDd6SFgtcjhYWDhnRjh0cQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T14:12:52+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlozQjQ1MF9nSFNqUktxeUlZMTRvNnRMdVRqRS1qeWNQeGl6bzQzME9zRUQxMjJjd3hVbTZael9xNE5Xd240ZXJaV2JNTlV3SjcxQUlKU3lId1Y1Wmt5RXUyNTZYbzhxRVlUYW9QcWRfbGJtcVFsRDRHX3ZlcG5oMDRETy1ZZ2hOR1RjR0U1Qng?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T14:10:40+00:00"
   },
   {
     "label": "Nasdaq",
@@ -382,77 +422,5 @@
     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hRm1CeTd5VEFsZkd3dXVlUTBaN3ZDR19yZHgtTkMwU0dGRmtvVmZlTkU2SGk2OG9CSlh3MUZYNEpGUzl2LUwyZkxHX0hnb0tWSHdod3FxeXZ2c1YxVzVyZ0NFWERENWpk?oc=5",
     "source": "Business Insider",
     "published": "2026-12-18T21:15:01+00:00"
-  },
-  {
-    "label": "ARM",
-    "topic": "ARM",
-    "title": "Arm Holdings Stocks Slip 2.29% as the AI Chip Rally Cools - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMWRSMWlNcVlVY1QtZUZzQWJpb21vVHFRbHR5Ni1ZOHpsa19jcW5NUGxDTjl4Vm9qUWZPSFRQZEJ3VzQwaFd4NW5XNUduQ3d1eG15OWZvTFVZWkhpVFNvZVRscVl4aFA1QVh3U1VQSENWcWNJcTgzR1lGR0FmSnR6NDVEd1NOM21kWjZOZTkxZGcwTWh6?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T18:11:49+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNGt1Vm9HVnlTeVRhellqQUdOenQ2SGx3bW9La210T3dZQkRwYUZMNS1xaTc2OGt6Zl9FWFJKN0ZqYlUtU0tnYml1ZXVzUmJtNnVTMUtWMk5hOVF4YmY4cUR2WkRVWm9RcW45OWRGOWNnSF92TnU1TVVaRTBCMzRkVDFOaXPSAYoBQVVfeXFMTjU3SGQ0TzRCaVI2M0pHTGRnSG02M2xJZW4wMUhlSGptbThMVFgyY2tKQ1cyeDRWc3lEUV81QVdMOEFQTWRvb05Fa2tCSXdWaHd3X2d4eHhvT082SkZRVUozVF81V2FuVkpNdFlQdi1SM2xzaFlZNFRXcl9mZGVFWjkwRTVsZmp3d2pn?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T17:50:00+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Micron's monster quarter came with a nasty surprise for AI investors - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZXFXS0Y2MENPYkNYUmZta2dHSUZYMTZOYndIX2NjVkQwbWM3dzNMRWU4LWY3U0VrVjdGNlJzZTI0UmFMS3RkM1VkRXlrTDlDdHZNNTMyRnhwZGcxMVRHNHptWHFGUVljVy1wSzlqR3dJbWdDZUpMbGQ0ZHd1bkZkeUcyOTUxTVdfNmF0Y2JyV3FETEN6dFU0TENnYzJkUVVCSWNSNGxmVkIybmV1eXBsODJFVTBPaWJHcWREQkNnZmpTRTU4aDdaWmhiWQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T17:45:22+00:00"
-  },
-  {
-    "label": "DAX",
-    "topic": "DAX",
-    "title": "17:36 Dax arbeitet sich nach oben - n-tv.de",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUU1YSW9WOEdSTlQyNzdSd3l2alVmYnVpNkZnVTdoZkNTbWtDMWNQU1hqcm5jQ1VKZVhjMmRObWlnTnRQWjRRSFVzeXM2OEJVY1lhclJMdmR0Yk1pZGYwZDczWVBEZkxoT3VTaGxaMEowekNkaFFoNGNSOUNyQUoxRjF0MEI2RE82TDY5MEMtdlZVVnBDcGFJZzRLdzJTekJ1MV9UUUFB?oc=5",
-    "source": "n-tv.de",
-    "published": "2026-12-18T16:39:54+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "SanDisk slides as Micron flags weakness in NAND flash market - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVFnZHJVbkFXQ0FnMmtycFdqR0tYMmRPWEQzRHlabFl1Qk4zb1ZOWTBCbDdFNHRjWDN3QXF6WUowTUdDdENxTTBzNDJGWVV6WjVVbGVUT01OOS1qQ1oxMlBDQnhVOXFMUVNhajVROXByQzVXNXpRSTdzZVVONXBqOWFULVlNcjRUMXNPLVVPY2NJczBJaE1zWXFjQUloVENGdkln?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T16:02:00+00:00"
-  },
-  {
-    "label": "TMUS",
-    "topic": "TMUS",
-    "title": "Is The Market Underpricing T-Mobile Stock? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZFM2ejRkN21tTF9oQ1N3OTVMT2s2Vk9tVFFzbHRHekIwOW5TeHhTbUZwV3lSWERQWjdTdG1CelhmM3FleTUzTERBTEJldWxpMlRBdkNpS3V0NUUzVVZPY0sta0ExYXl5cS1KTmN4dFFKVllWUlo1U0RNUDRqN19ZaFhRTWN3UW9fc2hwbS14UkNWaWJmbjVNZlZ4WlFZa0hZ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T15:56:50+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZW1qaWdxLWFDa2gyQ3FDZXpWeFVvMVFjUlJBY04wc1lVZEozSGJxYmJWd1BXeFF2SFh0d1p2Q0g4S1I0QzZVcjRaVWhNclVqLU5mWVQ0NVRZVWFCSVhMYUZBR19VRlNsX1pyeE9QekE4UHo5dWI2ZjBITjktS1d3MVJqaUdLUnlVZFdoTi12UTRxWWdqOS1pS1VTVmVEOXg5UXVXSTRqcTN4TUxFSTdTV3pyRUNEeURDUFpfNnZGTTF5VWdR?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-18T15:51:00+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWcyY1VGSWdjckdSRV8tX2cyYUR1UEZFaVRnMVBBbnBtbF9DLVNnd052RW1LdFV6WkpWSkJEeWZyMlRYX3lUUzF5MjZvVDFjSWwwVjZxQVZ4OFFzVThGRHYtekdFc2ROQkV1LVJvMjduWDF3RXZDbnN4VjhldDdNTnlTX1BteEpUMC1WblNQdlBOcHE0ZEdmMVRkTQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-18T15:43:15+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’? - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdmRJaW9UUG41RjV1eGVILVQ4UlU2Y1F4ZmNYQVNTbE94dzNsZnJsbGI1d2sxREt3QklGeGJzRDExZlhBOWdlUlhKZlY5eE9mc3ZMa3U2dm5RaWFnXzlZMGtpd0xYOHRFQXRBcXppUExSZWhzVDlCSzRQVWZ6SW1VaTVlek1kcmvSAYwBQVVfeXFMUDBpeFB3bExJMGk0bm1PNkpTZERzQ0lxRHJLdnRjMFlUeFRzczBRNlFhUjRXQ001WVFKUEtnTGt3R0p4ejJCT2VJMkF5N01EYVJ3TjRMYmwwZUNCdm9jazZGWkczcW42TTNKR0FQcm0wN1NJeDByNGRNQnBIeGZaY1NSOGh5a3NsQUU1MVg?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-18T15:02:49+00:00"
   }
 ]
