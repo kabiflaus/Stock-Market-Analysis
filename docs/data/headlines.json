@@ -1,19 +1,27 @@
 [
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-23T12:06:17+00:00"
-  },
-  {
     "label": "Makro & Weltpolitik",
     "topic": "Öl & Iran",
-    "title": "Oil prices fall after Trump says no immediate plan on Iran - Reuters",
+    "title": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-23T09:29:31+00:00"
+    "published": "2026-12-23T14:36:35+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq falls after hot inflation number, weaker chip stocks put year-end rally on hold: Live updates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-23T14:32:28+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBTZmRkWnkydXhJSGlzVzMydEpueU9KZ0E5NUtVcnNvb3FpLTdkbG1yRU8xVE5QNXRKSzhoZThCY2hicUFvNGZnaTBERmV6LUx1Ty1MUmhZVkJPYWRTOGRtRUJCMGF3N19hSnZleGU4UdIBdEFVX3lxTE5KZ2xXSVhfaXhNV05UOWtUSE5lVGJUVzhiZVFkLVBqYXMxeDZwNmlScjZaZ2dFNVNmUDh4Z0tlYU1fM0EzTFFuY3dGX1ZFTW5LR3hDWGdlSlN6bFdDWXJUWEhaZy1TU1k4TmlZNGJrRHNYRFdz?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-23T10:06:04+00:00"
   },
   {
     "label": "AI",
@@ -38,6 +46,14 @@
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTBnak1aVWpwUUx6ZmdtOF96NHRqRF8ta21pbjV3RUljYmcxR19OVm41X3JFc3pJaVgtMmhNR1FHQUFTaTVYeGs5SHJtclhJWkZnMUQ4SjRwVzI2cFlkdTZER25QV0VjbkItMm1lYnBQS01TZ2luS0c5RlVvb0xzSmhxYU5xTzZEODNSTjV5YjdCbmJoekxqZw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-23T02:06:00+00:00"
+  },
+  {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbkRmOWlXUU1KdXFpVDg1clFNcDlKSHZnRFJhVHFBd1VMNTFPRkFyS2lVX0FhU0hMRWlpc1BrWDZBZzhILXRhRnVFR0M2YkJZaDdiSlNnbGVhb2RZWEREa3gtakZlMlJLT2tRVWNjVEJhT1BuYUllMGN2SG5VaWdMNmpaZEFWZXEtVTgzNVl3cTM2TGhxSlE?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T00:50:00+00:00"
   },
   {
     "label": "KLAC",
@@ -80,6 +96,14 @@
     "published": "2026-12-22T23:24:41+00:00"
   },
   {
+    "label": "ON",
+    "topic": "ON",
+    "title": "Fairlead's Katie Stockton shares the technical read on semiconductor charts - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYWxwbWx0UmlRa2tZRG1XWV9FWXZGLWN2YnVlMTdJdHprZnlvbkdJZkI4UmtZV3hjd2tHSHJWRFhieDMyU051cHh5c3NKLUg0MFE3Rjg0RUNHVDZLY3lrYTdtMjN5ZzM5ejA2UWFQV1V2dDVOU2dqM3RlYWg4RC1ocVRET1Mwc1VvOGtXcFhKaTlVdFRlcVpMODdzV3JneGxnOTVkY0draV8tRjFuSDNPSmdUaWh6Vm1T?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-22T22:13:21+00:00"
+  },
+  {
     "label": "MPWR",
     "topic": "MPWR",
     "title": "Monolithic Power Systems, Inc. (MPWR) Latest Stock News & Headlines - Yahoo Finance",
@@ -88,12 +112,36 @@
     "published": "2026-12-22T22:02:11+00:00"
   },
   {
+    "label": "ON",
+    "topic": "ON",
+    "title": "ON Semiconductor Corp. (ON) Dips More Than Broader Market: What You Should Know - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcDF6NWJoVXNsNC01MnBJY1l4S2g4Nldmb2VjNlFEU09FNnl4cF9Kak5WU2JsNmZoRzBOTVpvWjNISWpjRTE1YVBJVGxPWE5tdzY4TG9YajM1VlRWd1RoYzR6TUhNdUNpSXE3Z1hKd0d1OWk0S3RUZ0RQQlhiN1NlMHl2LUY1OUp2LWNETjRQeVFtUExXLXNBV1hjZVFyTDhxTjFz?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T22:00:04+00:00"
+  },
+  {
     "label": "MPWR",
     "topic": "MPWR",
     "title": "Monolithic Power Systems Inc. stock underperforms Tuesday when compared to competitors - MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTnI1Wld6RFE0V09xUTd1cmtrYTRRMG5XYW9MSFdIWnB1VUtORDdiYjBFQkNYUmljM0laLTdhOGUzYzdWUVlXSl9JMWFoY3o5RU1IYmROQWNWRzZRWXMwZDU1QWZ5eFItT290bDFINTNxR2otMjIxOWFyY05IS05hOWMzcXdFa3l4bjBmOVk3ZXpCVTBDLXVobzAzTkx6WVhhY1Flcm51VlJ2ZEJTQUw1WF9tWWlESnBrOWtrdUVYY19RbFVrSnpZRWZsaVBsTXE5c0M2LV91eFJZV1QtM2c?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-22T21:30:00+00:00"
+  },
+  {
+    "label": "ON",
+    "topic": "ON",
+    "title": "ON Semiconductor Corp. stock outperforms competitors despite losses on the day - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcXV4dW8zTG5NS3JUZlZSQ3dCUGVwc3hSVlF3VFd6WWpwdjBUQjRiZmFMZExrU2VaRzRBSDNGNzhIVmJmZm5MckhCVTU1eEtZRTdmYWpiTWpHM2ZjN25zX29vTGFUYmR6YThyVEtYcHdWUEVIOGJRX09ISkR1VTNOVXA5c0hKNEVzNUppc1RRVGU1SHR3aWtiRFhUUV91cVVtd0ZDZGVMOUhodkRoN2pCNG9CbXZ3RFpib1VrWkZlRHpUaDc5aXJQM3Y0aDJQbERfTDlZ?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-22T21:30:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-22T21:21:00+00:00"
   },
   {
     "label": "S&P 500",
@@ -126,6 +174,14 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-22T17:38:49+00:00"
+  },
+  {
+    "label": "DAX",
+    "topic": "DAX",
+    "title": "DAX Turbo L 25094.97929 open end (UCB) | Kurs, Chart, Analysen | DE000HA0XHZ4 - n-tv.de",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUNzZV9BWHJPd181MUFpMlZ3TDFFd1RiRTYxbUZuWmQzVGxnSkQzcDBmR0dtbXVNOU9Da1Jua3lBanAxWTRFTGNuX0dxU3d3SDBZQ3U4cGxLaGNqekZvZGFUMWxrZVNpVVNJSm1PN0VERWNzOTJJdzl3SEJVRzUtUF8zUEZ3OVBuMWJQSkZFcw?oc=5",
+    "source": "n-tv.de",
+    "published": "2026-12-22T16:50:00+00:00"
   },
   {
     "label": "AMD",
@@ -176,12 +232,36 @@
     "published": "2026-12-22T14:10:40+00:00"
   },
   {
+    "label": "ON",
+    "topic": "ON",
+    "title": "ON Semiconductor Could Be Positioned for a Bigger Recovery Than Investors Expect - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3lWRm1fUnVYcHhPcERXOE9sdHRaeWJBV2doUGJNODZxR0U2UEdxN25BU3ZFVHdXSWRXTERETjBDOGNSbEo1dEw1VWZJYW8wbVBVR1ZCNlBncWpXdTY5ZUdwZ1owbkw1NG1WU3ZwN3V4SnkzUkVCdTNFUEN6V2lkOVlOZkxneVpRMkh3QXU3dklvSFJhR3V0ckVFalotc2RxTkV4SzhmZ09uWTZHRDBMUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T14:04:31+00:00"
+  },
+  {
+    "label": "AMD",
+    "topic": "AMD",
+    "title": "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZ5N21vcmRHaE5vcWFFa05Kb0h2aTJNQnAzS3B4NWtyWGFPRW1fQUszVTBYVC1QTnA5cTdaOWdPN05vVHgydWZSOVJxMXE2OGhRaUI3MVk3S2M4di03MTRPZGV2OF90SlM5Y196SkRiNE5kRDF4Yy1oUDZxc1h6ckR2OWNuTHNNb2NqTTM4VFYya3d4cUsw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T13:39:05+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Nasdaq futures fall as investors assess the tech rally’s staying power - CNBC",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDhLbzNXeWZFNGhSQm9oTzhWVFZndUszZWszM2JKSkxzSDM0WjB1UkVXNWkwT2JiVlhfX0hlLXhSa2FnQ01fRDVTZUNld2FWMDBfNXc1VUJJdFNhdmUtR2Rac1I0LTZRdEV1dloyM1Z4X0FReEpsZGdfVmlOVi1XVFlWZ3JsU3FZOHJrWnkxQTRLWEhmMmpUZENkTHhyYW5XVjlJUlNOX1l0MXp4SVB5elJn?oc=5",
     "source": "CNBC",
     "published": "2026-12-22T12:03:56+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq futures hit session lows as Nvidia slides - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNVZQYzZQdS1JLWt4MDN4djBJQkxtaWtUR2Jmclp0d3NES0YxeEZfaEMtRTJEM19BYllyVWltenk3THd3Z2w0aWdDWF9xZ2dfcEVZR01ldEhNOS1URDQyU2JqbUdiSkNCeG9NQkRrTlBWMm9fY0lRSWlVTDU2bEhYWU9XOEN1YTNRa3BETGxueXFFcHhiUVA1Sk5fZ2I0R040MU0yX2p5T0NFMFZrWWpvTHdBSEVRX25qN0RIcmZxSWlYQVVwcF9vNjhSaU42aS1pM3p0aHdreHVGSy1LWnJMN2tLdTYxZmVxOFN0YmZDdlg2LVVVNDd3VUxpcDJqRkpCb01pSTgycElNWElzNkZkZ3dqQ21pdzExQ0pOcW81WTJoalk?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-22T12:02:00+00:00"
   },
   {
     "label": "Nasdaq",
@@ -246,6 +326,14 @@
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMWRRUzBKMVhUNmVXQ3VjLVJZSk9HRHpUaUQwZ3VOMlZwU3NNT0dhZ01iRUpIelNvLW82UzNhVmxLTjNIRzF0S3B4MEFvSWRySUNIa3BjNXVTT21NS0diUVFKRXJ0NW1DWWRXSmI0RjA1TElVckNMOHR5QzQ3TUFYVmRtTS1QMTlGZWRCTnJuOUhYLUFsWTVUVTZTYlVwNEhPaTlSd1YxREgyVkpmY25qRnE0d1BjR3BkcGJRY1R2eDlHZw?oc=5",
     "source": "MarketWatch",
     "published": "2026-12-21T21:30:00+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "He Wants Nothing to Do With AI, So at 64 He Moves His $1 Million 401(k) Into Treasurys Paying Near 5%. The AI Boom He’s Fleeing Is What Keeps That 5% Alive in 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFZsenR1RXV2Nk56dnB4bHo2ZTJnYmd0QWZRMExzYVlENnlHYjlUN05CZVFDT2gza3M3MEpwTHJvZ0t6WVoxUXAxdFp6SUg5bDNRTDJYN20zelp4T01vNkF6c1hRWF9weVlpMG1OUlpvdzNoRzVMZEdHaFJGdGpyT3ZNbk9nNDZPQWxzOURJZjFOU2dtc3JhRTNn?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-21T21:04:49+00:00"
   },
   {
     "label": "AMAT",
@@ -430,13 +518,5 @@
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHBDMEh6bG4tQmpzajJRZ2hNYkw3cEpiMUNtZWxvdTFLMUFyUFNqa1dZeWpuaGp0ZkdGM0hpczNlTG1XUWQwNUpVZVFGOHV5bS1SaW43aGZYLWJyU3ZiRDA4aklDTXFQYXlGVExQLTR6RXRqN3VaME1NRENBd1hUaGtoWXJlZ3BRZGl0VHYxVQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-19T19:21:15+00:00"
-  },
-  {
-    "label": "MU",
-    "topic": "MU",
-    "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQQnZxV0FvOXZoWVdvVGpseFhPUnIwbTEtYVhDdzBic2djWlhuODg2clktT2d1WmpiUFpWOF9QWGMweTkxQzhQSUc2ZW95clNyRG9qQzJUcEhXUVg4SGM2MUE1TFlPVkpET3Jxc1l1Y2lhNHkyN2IzSlBFeDRqSERxSVNzLUthX0J2RjZoeUFBRG8tMmUyOVhjVHB5M2QxRXllZXhtQXM5Q3lTRUFQTXNZZU05SG9OaFRyM19xN05jMWNZY1lONU9iR3ZBZlhDN2FqTjlfM2NFRzMwYnNqOG5LY283cUU4LVNUS0lvbA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-19T14:00:00+00:00"
   }
 ]
