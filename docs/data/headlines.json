@@ -1,11 +1,27 @@
 [
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-23T19:00:27+00:00"
+  },
+  {
     "label": "Makro & Weltpolitik",
     "topic": "Öl & Iran",
-    "title": "Oil prices fall after Trump rules out immediate military action against Iran - Reuters",
+    "title": "Oil price falls after Trump says no immediate plans for strikes on Iran - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-23T18:20:00+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran - Reuters",
     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
     "source": "Reuters",
-    "published": "2026-12-23T14:36:35+00:00"
+    "published": "2026-12-23T17:28:21+00:00"
   },
   {
     "label": "Nasdaq",
@@ -14,6 +30,30 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR2c0TkJFekU3SVY0Y2NWUzZWZVkxUTZCT3V3Q2dNUjNrVEViV1pjMzRQaDk0eXlKTmVoM0dpeUE0ZDU3REdmcVphbFMyYVRzMy05WGFwUUVDQ2xzUklxdGJsMTJrWXRlY1RUVTc5dDlJREJTLXFN0gF8QVVfeXFMUDY3ZEk1eWFGT2pNaFFidDdzS1hObE9XWENYWUlMeEpNSmtxeUVaeU42cnNITUhMOElwaUdfOVAwNWxlNWV3OUFhQlBCZFUtYmdPNXNYd3BXTTJKZFltcWZHQ3lsMWo5SEZieEtfZllZLTdORTA2dElrYXFlTw?oc=5",
     "source": "CNBC",
     "published": "2026-12-23T14:32:28+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORlVyQ21LRmtGRnlFakdDUlhmdU9weGtQZUVsdjBaM016RGl1ME9YdEoxSHpjWFQ0c0dmU2RjdU15STF4OE90X2plc3dObzlkU0c3RWlkTjdyVEN3ZmV0Q2gzb19mQmpsRzdIdkJmY2Y1UVdTZ0JVdG0xenp0dWxWMURXcHplXzVIM3JCVW42LUtvRlhjTTFxZDdrYTZNUE10SHNlZ1htMA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T11:33:12+00:00"
+  },
+  {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekNjeUFsSG9qd1phMHhKX0dOaW1XX1VIVVM1XzFMMm1yR2JQV3doSlcyWHIxeU1Vd0tPeHVRYXctYlZGclRLYklyN2FLR1otWU9IRmE4YnM0Qjd0Nzc0WkRYUk9rQ01NTHc5RWRXc096WHBJbnNMaXBBekM0TFZyTHdHc0RzTTdMTXpMTUdDNXMtUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T11:10:41+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Zölle",
+    "title": "‘Small Businesses Are Paying for Trump’s Tariffs’: Top Economist Sounds Alarm as Weak Sales Concerns Hit Five-Year High - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3RjdTBnTGt5ck5DM0RhQjV4UlF0LXhncm1ZRll1eTNSa29vM3FnQUpoVUNCS253eFozbktId3Y4TzRJU0dkc1FwdmJfV1B1NDR4WUhlYUp5OGdMS0NaTHMyblRNSjFkZWNWcVZhWmpPVUtEaGFueE1LdHlmV3dERERIQ2h6T2RRMmFqa1ROX3lSLUtmNDN1R1JKejkwVG1GOUNVUA?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T10:45:07+00:00"
   },
   {
     "label": "Anleihen",
@@ -32,6 +72,14 @@
     "published": "2026-12-23T06:00:01+00:00"
   },
   {
+    "label": "Rüstung",
+    "topic": "Rüstung",
+    "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup - The Guardian",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWhkYlJZWVRfcHk3cjFMZDBKaWFEaUM0SEV0QU8zYU50OC0yQXZseHRMekdOYXc5OE5ONzQwQ3ZGcFdwb1FFUWFjVmxFM0hvYklFMW9oTWZlcmFXY2JFa2RyVE9Fb0tEanNoWUozNEZILWJRMUxvU0NhTzB6X1FKSlRnOVMtbmJpUjdadXQwTENYZ0YyMHc?oc=5",
+    "source": "The Guardian",
+    "published": "2026-12-23T05:15:00+00:00"
+  },
+  {
     "label": "Nasdaq",
     "topic": "Nasdaq",
     "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus - Yahoo Finance",
@@ -48,12 +96,28 @@
     "published": "2026-12-23T02:06:00+00:00"
   },
   {
+    "label": "AMAT",
+    "topic": "AMAT",
+    "title": "What Could New Export Rules Mean For Applied Materials (AMAT)? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaWpZd1BONGFCMTVrSTBfSHlKaE00NW1tS2F5RVF5TEowaGRQMlZ1WnRKemczTnFVaWdyM1BldG9Ed09KQjZZbXdjZEdodVpyaFZWcnZ4Sy14Qjk3RVNoSmVuYmN3T2d1TTJzTmNTSjBYRDlWVmNpbFU0OFk1c0dyWmpXeGhYNlZQVUI0bmxUS2VZVXdqaGxZ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T01:09:00+00:00"
+  },
+  {
     "label": "Energy",
     "topic": "Energy",
     "title": "Devon Energy (DVN) Is Doubling Its Buybacks. Can Oil Prices Cooperate? - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbkRmOWlXUU1KdXFpVDg1clFNcDlKSHZnRFJhVHFBd1VMNTFPRkFyS2lVX0FhU0hMRWlpc1BrWDZBZzhILXRhRnVFR0M2YkJZaDdiSlNnbGVhb2RZWEREa3gtakZlMlJLT2tRVWNjVEJhT1BuYUllMGN2SG5VaWdMNmpaZEFWZXEtVTgzNVl3cTM2TGhxSlE?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-23T00:50:00+00:00"
+  },
+  {
+    "label": "MRVL",
+    "topic": "MRVL",
+    "title": "Marvell (MRVL) Could Soar in 2027 as AI Giants Ramp Up Spending on Custom Chips - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnJmekcxQ1pDT2pyZEpnQXB3cjFiSl9Yd1VEUVJMRUEyRWxmQ2pBZlgwNk9tWE1uRnJHMS1uUU9DaEpzTzlQaFRGSGJhb1JFOXdZMVMwV3ZDc2tBUzRHNy1SMWQ0RGZucG93ay1vZ3hQd0hSd2xHT0F3eDhsekh3Tm5uTlZhYmJLTnFFUlpSRF9ia0c2V0Rn?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-23T00:44:00+00:00"
   },
   {
     "label": "KLAC",
@@ -136,17 +200,9 @@
     "published": "2026-12-22T21:30:00+00:00"
   },
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05TTNZMEhxUm44N0dSWHZDd2dpb1FlSmpnMUhwb3VESHdDNGpzTTFOdWxna3dOaWJSdWNpSWRyYUtEV29NNWtYUFNoZGZtN3B3OFZmbFRZS2dMVWVDbUI0dkh4TEVYV1p6OWVBS0dVSkxKdnF2OWVz0gF8QVVfeXFMTWNIZGk3NnU4blRySTdmMzBTUTJ5VzNNNlZEbVUybmtUMzJ0SHJ6cHJmWndBWGxGN21sS1VVTGVyZEdMTFJWcmZCU2IzODk3Zkx6Q0V4N2I3T25ZazVsYzBzamxJZF9xQkRsbzhrQmw5d0E5cGxVU0FjSXVaSw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-22T21:21:00+00:00"
-  },
-  {
     "label": "S&P 500",
     "topic": "S&P 500",
-    "title": "Stock Market Today: Nasdaq, S&P 500 Slide to Snap 4-Day Winning Streaks as Chip Stocks Drop on Legislation to Curb Exports - Investopedia",
+    "title": "Markets News, Dec. 22, 2026: Nasdaq, S&P 500 Slide to Snap 4-Day Winning Streaks as Chip Stocks Drop on Legislation to Curb Exports - Investopedia",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFURTNVSkx6MzBmTGktNl9wZ2FRc0VGbldBa0hab29aQUlWajRkdl9FVnpFM3hMakMwYXE2Q1hvaFY1cG5nMTNUZlRmM2hVRDIySkJ5NkRtQmhSaVlrck1RdHpMVWNaNzZGNHNXY3g2OEdtYjdMWWV6eTNfNlJVOGdXZ1M5SHc5cU8yUEs3d3ZxM0ZYbGlIaGFB?oc=5",
     "source": "Investopedia",
     "published": "2026-12-22T21:20:29+00:00"
@@ -246,6 +302,14 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZ5N21vcmRHaE5vcWFFa05Kb0h2aTJNQnAzS3B4NWtyWGFPRW1fQUszVTBYVC1QTnA5cTdaOWdPN05vVHgydWZSOVJxMXE2OGhRaUI3MVk3S2M4di03MTRPZGV2OF90SlM5Y196SkRiNE5kRDF4Yy1oUDZxc1h6ckR2OWNuTHNNb2NqTTM4VFYya3d4cUsw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-22T13:39:05+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "US Stock Market Today: S&P 500 Futures Slip On China Chip Export Crackdown - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDFyM0JTVkxsVldNclp4TUNORDdadjN2aFVqZDhYeGNGSzZhUW8waC0tM3Q3dmxhenVMdTZQTkk0cTRsN29jTjZ5d3o2dERpYldyaFUwdkphWUp5RE1mYnV3emZkQndGZG54cHVpRkFVTmNCcXctRmZISzJPd3BMb3hhZVJwX1ZTMFNRWWU0OVQ1Zw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-22T13:10:45+00:00"
   },
   {
     "label": "Nasdaq",
