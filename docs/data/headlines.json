@@ -88,6 +88,14 @@
     "published": "2026-12-24T16:23:00+00:00"
   },
   {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+    "source": "Reuters",
+    "published": "2026-12-24T16:20:32+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027 - Yahoo Finance",
@@ -190,14 +198,6 @@
     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
     "source": "CNBC",
     "published": "2026-12-24T04:29:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil steady as Iran fears ease; crude set for 40% annual gain - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-24T01:49:00+00:00"
   },
   {
     "label": "NVDA",
@@ -590,37 +590,5 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3lWRm1fUnVYcHhPcERXOE9sdHRaeWJBV2doUGJNODZxR0U2UEdxN25BU3ZFVHdXSWRXTERETjBDOGNSbEo1dEw1VWZJYW8wbVBVR1ZCNlBncWpXdTY5ZUdwZ1owbkw1NG1WU3ZwN3V4SnkzUkVCdTNFUEN6V2lkOVlOZkxneVpRMkh3QXU3dklvSFJhR3V0ckVFalotc2RxTkV4SzhmZ09uWTZHRDBMUQ?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-22T14:04:31+00:00"
-  },
-  {
-    "label": "AMD",
-    "topic": "AMD",
-    "title": "Broadcom vs. AMD: Cathie Wood Bought One and Sold Half the Other - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaTZ5N21vcmRHaE5vcWFFa05Kb0h2aTJNQnAzS3B4NWtyWGFPRW1fQUszVTBYVC1QTnA5cTdaOWdPN05vVHgydWZSOVJxMXE2OGhRaUI3MVk3S2M4di03MTRPZGV2OF90SlM5Y196SkRiNE5kRDF4Yy1oUDZxc1h6ckR2OWNuTHNNb2NqTTM4VFYya3d4cUsw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-22T13:39:05+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "US Stock Market Today: S&P 500 Futures Slip On China Chip Export Crackdown - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcDFyM0JTVkxsVldNclp4TUNORDdadjN2aFVqZDhYeGNGSzZhUW8waC0tM3Q3dmxhenVMdTZQTkk0cTRsN29jTjZ5d3o2dERpYldyaFUwdkphWUp5RE1mYnV3emZkQndGZG54cHVpRkFVTmNCcXctRmZISzJPd3BMb3hhZVJwX1ZTMFNRWWU0OVQ1Zw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-22T13:10:45+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq futures fall as investors assess the tech rally’s staying power - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWDhLbzNXeWZFNGhSQm9oTzhWVFZndUszZWszM2JKSkxzSDM0WjB1UkVXNWkwT2JiVlhfX0hlLXhSa2FnQ01fRDVTZUNld2FWMDBfNXc1VUJJdFNhdmUtR2Rac1I0LTZRdEV1dloyM1Z4X0FReEpsZGdfVmlOVi1XVFlWZ3JsU3FZOHJrWnkxQTRLWEhmMmpUZENkTHhyYW5XVjlJUlNOX1l0MXp4SVB5elJn?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-22T12:03:56+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Nasdaq futures hit session lows as Nvidia slides - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQNVZQYzZQdS1JLWt4MDN4djBJQkxtaWtUR2Jmclp0d3NES0YxeEZfaEMtRTJEM19BYllyVWltenk3THd3Z2w0aWdDWF9xZ2dfcEVZR01ldEhNOS1URDQyU2JqbUdiSkNCeG9NQkRrTlBWMm9fY0lRSWlVTDU2bEhYWU9XOEN1YTNRa3BETGxueXFFcHhiUVA1Sk5fZ2I0R040MU0yX2p5T0NFMFZrWWpvTHdBSEVRX25qN0RIcmZxSWlYQVVwcF9vNjhSaU42aS1pM3p0aHdreHVGSy1LWnJMN2tLdTYxZmVxOFN0YmZDdlg2LVVVNDd3VUxpcDJqRkpCb01pSTgycElNWElzNkZkZ3dqQ21pdzExQ0pOcW81WTJoalk?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-22T12:02:00+00:00"
   }
 ]
