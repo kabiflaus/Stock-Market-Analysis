@@ -1,5 +1,77 @@
 [
   {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock Market Today: Dow, S&P 500 and Nasdaq open lower as tech stocks hit by fears of chip-export curbs and as Cuba strikes weigh — live updates - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTy1vbFd1NWg2Ny13RnB2cWRfc0Y1UVVpWmVmN296ckRKRzhwR1o1aWFHSGVNRTJNaGwxdmdXYzRSdjNZMk01VWZKNHd4R0VTaWpleW5tZ0FoaFVEYWxuN3ZuWnp6VUFkcWtVWHdlTlA2eDlxclloRDQweF81UHZpU19Rd2RTcVNhNkFleWZfZHdIcFEyQUpwcGRiRmJwa25IY2xiNzhWM04xeDNGTzg4WnBGcUd2cmNGSXo5Zl9rcWFOVkhzcGNYVk9KalRlcXBX?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-28T14:31:00+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Micron Just Landed Apple—Why 2027 Earnings Power Still Re-Rates It - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcDVaZVpUWnJCSmlEQi11QmpQTE1KYmpucnBKRllRUEpIMWZsb0w4Q200ek1MSDVpRkxsVHFiMGZkX2dFMERPcGJlRWFsZmhQOUVaRjJzaWk4YVVMZ3lyN292eWFmRmhselpzNTBsN0tPSW0weng1bWI5RmtDZWxQejhaWWItTTJjektxSHJ5czVPZlNmZXdudg?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-28T14:17:33+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "US Stock Market Today: S&P 500 Futures Slip As Higher Yields Temper Risk Appetite - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm02UHBDMmwyTTJTQVR3dWU5WkZYMXVCOTBVUFgxNHZVX2JxU3RRTTdjd083ZTA1UmhRb1hWUXhoWl9xRmtCNVJHaHkzNkU0MGdZVHQtdjNkMmVzQTFEdzVTQ1FmNG9ETnc5SFJ6ZXhYZGp1N1NxdWdRVUN6eDdxQnBSNzBmemg0ZktDcS1keVRjUQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-28T13:07:32+00:00"
+  },
+  {
+    "label": "Anleihen",
+    "topic": "Anleihen",
+    "title": "Treasury yields are slightly lower as traders return from holidays - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jallXYVpHMVA4SGdXZm5wcFp3c19GLURwTjZtcTJiX0JzeUJjbGJxTFNIdTB5blFoOXB4RlEyZklhNjlrVm5UaFNOREVlSU5tMWhIQVlMTUhqYm9TNWpHZ2Q0SGdSNWZ1U3lRSnRWRmJicFXSAXhBVV95cUxQT2NDSFByYWpBa1liOElhSTBIbkNjcjlXQ2lTX0xnbFZ4ZkFzR21WZU1yZHdTUWNYblo2c1h2VkpTYUR4VG16VUczZXlETkNjcDRvaU4zQlhOeW8wMTJ5dV95V09OeV9ETHBsdE4zNUdubzNaenR5cmM?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-28T09:26:12+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Öl & Iran",
+    "title": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JTjdLSE1rMlNfV29rUTh0bmZ3WklMTmFsVmVaeGtoM2c0QjdmTDYwbVJNdFVkd1JlWmhOWm9KaU1CRXVxaTVmcFBGOW9OYm1kazRKdFBVNWtFdm81cFhjZ0JXQ1NhTWZRalR2UmlUNDN6S2ltZmtOb9IBfkFVX3lxTE9iUGlSbl9fLVFCeEdnSUNyY01uX3RzdV9lekEzY25WTnkxWVNxRUl3bFFaZXl3Rm1TMHNvaGpKbWxQVERPR1F6OUdpVjNGam1nUGwtbkYtQjFFT0xZTENJckx2cER6a3BWejBhV0J4Znl0WHRRWmhrYkdzbXVodw?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-28T05:55:31+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "Fed",
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QRUViWUEzVTJnVnZJbFVTOVJ3RFVYRkJENEFWNDcwMjBUT3VMN1h0NUl1QWo5MExEcDg1T1VWenVQcndoMk5kNjdhVEtfUFZLN0ZBWG10Y1RVWFRWd2tINzlZbVRJVDFoZV9MYmtzblZHcmlvV1BB0gF8QVVfeXFMTTZjQWJxVmN5X0U3cXduNFJRbE5QQ2F6X1BXcVdEVWR4YVlsQzlVUld3dENJY2EzN2xQSVpwU0cwUzdyYlo2Wjhpc2VrVHBVZ2pjYUw4TWlXM3JONV9yQkVJaHVkNEhRNl9uVmFzQ3RFc0I3NXdhS3RyTU9YYg?oc=5",
+    "source": "CNBC",
+    "published": "2026-12-28T02:28:00+00:00"
+  },
+  {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "SKHY Stock In Focus: South Korean Giant Starts Mass Production Of New Memory Chip Ahead Of Schedule - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc19yVE5tOWRwRDhBZS1MNUdfMTJ2WU5QS3p4cTExSDJYeFRYMC1UX2xzV3c0cEozNzA2ZlhDNUd2TnUxVURKQ21OakNBbWhBaHBySTBZUFRVbFd5bEhHY2JDYjRnX3hiaEJGb0tmSVFPSm55Nm1uRzR3MUFqcW12VmJYd1pTcEJNRXJISWt2NmREOFB4?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-28T02:05:00+00:00"
+  },
+  {
+    "label": "000660.KS",
+    "topic": "000660.KS",
+    "title": "SK hynix Just Strengthened Its Lead in AI Memory. Is the Stock a Buy? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWEzaEc1cUZhNE1RaDU1V2w0VFRMVS1UU2ZEazRxakh1ZGx2TnI2U1c5RVhlMm9aMGFUZm9sa1FRYml6Q2VZZy05QTFpeTBHOENPaE53am9MUmoyd0xtbklNZlRPOUZPbDJtN0k4MzJJLThkbF92UWZZZy1zeF9YVUltVGNDRFpFeDdTbW9zbldpSXNEOHBFQVFEcWI?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-27T19:00:00+00:00"
+  },
+  {
+    "label": "MU",
+    "topic": "MU",
+    "title": "Where Will Micron Stock Be in 5 Years? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVhvYm83X3Y5R2xHam1nblRNM0xWdjVlX2ZaaUdydjRYbER3RFFOSjdwOXlGTGVrNFVDODAxQ3BkT2VMT2xRN19XRFJkS09PN01BRWF1U2V1d2hFem1VbjZtcFd4WGphY3plLWZUSmRnNnZOdzNoTjNaSWlZWlRYWXZXaVgyWF9kb3dfRUZySTVmTEFUb3c?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-27T18:23:02+00:00"
+  },
+  {
     "label": "Rüstung",
     "topic": "Rüstung",
     "title": "Iran prioritises military spending as war squeezes finances - Reuters",
@@ -104,6 +176,14 @@
     "published": "2026-12-24T17:14:00+00:00"
   },
   {
+    "label": "Energy",
+    "topic": "Energy",
+    "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQclVJTzNCMVRNWTVsaWlkT3MtSzQ3eEtMUTZXeENxU2NQQzEzeG9jSzl0eDNEWW12eVdKeEsyTXlMY2ppdkVmMGo3LV9nS2xrZUtEYmVWbl82aE1qZ2tXaGwwTUZHYVpFUUthM1JUTmQ4bmJXNDkyMUVfbTNvSV9fYmRaM1lxQXNnU1ZWOXlyZmNRR294QUFjRw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-24T17:08:32+00:00"
+  },
+  {
     "label": "AI",
     "topic": "AI",
     "title": "Michael Burry is betting on this top chip stock as he sees Nvidia’s reign fading - Business Insider",
@@ -126,149 +206,5 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVFmamJFUFJYcmxFanFldDQ5MjQ1elpueThBakxwSVh1UmpyRDJ4OHRlSlc2NEwxLW5QZHB4Qm5RZ2ljTXVBTFZWdmV6WV9aUzJjZFNzZno2X2I0TlhJT2VMYnlfSWhEeGpRQlJuRE1xTHgyS0ZaRU1HdUtHeE40NTNjeDNQelZUa2l1b1l3MGJzdndHTkE?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-24T16:20:02+00:00"
-  },
-  {
-    "label": "Energy",
-    "topic": "Energy",
-    "title": "4 Integrated Energy Stocks Backed by Favorable Industry Trends - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSE5URkhvTmFpYW8yQUdGT1VObTlUTGtMVWtxNm5PbFQydkVxb3BnT2NrSnZyWlBITDBWWDNQdXdkMU9RX3RQRVh4NWxsTmFDV3NUQUNCV3BfbTc5bHpMZFU5X0NpczNMLTlLWnl3OUdoSmw2aVdWZzR6cXFsYjhaU1ZhMlR6bDNWUjVVSUpjWHc1UTFt?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T13:26:00+00:00"
-  },
-  {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as investors eye Santa Claus rally - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORHVWTVdWOGQzUGpVeVNRUS1TdERKa0VBcEFWM2NLY05hUXB3NUhtQWs0WTZnbktzZk92YlB4bldzZUMwZzM3Ny10V2N0alZWV0dCYlVrQmtmWThVSFlrQ19BUm1WS2VpOXlrRFVRZFBmY2hyaHBtaHNXT0ZDcXRNTGg4SlJVbFRoa0psU01WY1Ftb0hqRVhCdEJqNnNHZGVGR0FRbnBZZ1RTOU9DdFRnbmp1NEZWLTA1SmZocWVrMEZxa1JVT1ZQbA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T13:07:21+00:00"
-  },
-  {
-    "label": "Health",
-    "topic": "Health",
-    "title": "5 Big Pharma Stocks Poised to Sustain Their Momentum in 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSlVsMUlvRDJ0dDYtTi10WGhZZ25IcW94MkdHMlVLWTQyMUVXN05sOHFTbHgtV0VTaDVUQ1hBVndmWV9CQTc4a19aZmczN3M1ai1MMloyQUFDa2RybUFCQi1YZTBhZHJPY3NySXplanQ3RTF6Y0ZXUE1uUEdqQjdoWDNZeFcwMW50VDlLMVZrUm8?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T13:05:00+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Benchmark Treasury yields rise to 2-week high - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQWldUcXg1ODBuUkNneXFQVmdvdDY1bkxDUVNUQUJ6dHczZ09QWmRHWEozSWZ2TzR2T3dTNGpNQWZwSEFUT2s1b3RycFVwRG1hTUxNem4wUGtzZEZ2dHdqeHR5ckJsYTZ3YUdtRkJQdHJCUDR0UkJBbDFkbk9CZkZybW1WYmt0VjB4ejV2YXMtSWdFcjQyRzVkWHItWmtkQTBNdGR6c2Z4Q3VfZWlPVHI5SmhtdUJWaDVIQWxLUzBaWGUtMWRqREVzWWI0UTczNllVU0JuZ1JkbWdWdFlHb1ZaUk1GRHZzVTIwR0tfcGhHZllYcTdkVW0xNnc2NVFpd2FTV19nZmtKV1BKX2Z4MmI3TTgzU0s5UGVHeUJB?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-24T12:34:00+00:00"
-  },
-  {
-    "label": "Rüstung",
-    "topic": "Rüstung",
-    "title": "3 Aerospace-Defense Stocks Capitalizing on Growing Defense Spending - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVh2b1hRY0UxVmVqT2F5TUU1Vm9yam1SMUF6dTBYTTJuNVl6emdhRE1NZ2ltY1pnVWdlcmZ5UDQ2Vkl5SDkwa0RIdjFrdng1OTFWd1Vtcm5JTGFud3NVY083ZURua3ByVWthc1FoMFNiVXdrV1BDQVp2REhTM3BvWnduUFB3amlmRXlIVTEwREZQVm9PYS1jbnphbUxjWXg3cmZURkV1Zw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T11:59:00+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "2 AI Chip Stocks That Could Help Make You a Fortune in 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNb213a0J2TkdOVlExNjNCMEJNQWNQWnhOdVpfZFpmT2dQbmFscTQ3ZzYtRkxqVUJvT1pUMEhSbHJibk8zeU9DaHcxM3NKbm80SGx5UzdHdFlmZHR0MERRaDY1QW8yVVJSWE1SczRmMUlRRjR3V0JxcGlQMEVsS21HX2R5eDBBY3lKV2ZyNUpxOA?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T11:20:02+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
-    "title": "Could a $10,000 Investment in Nvidia Set You Up for Life? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUWVTWnp6dEVJSk9OZm05Rk5hNGFhNjlaajVWTE5yM0hKNEVCb1ozek90MURZTldKaVdsX2lFMFRQSERHazhmVUhoWHB2UUo3bEVjN3VYZjBNY0c5YlVsVVBsREM0N2xJNVI1OXBoQ3lQSWZUSm1uek8zS1l5ekhOZU5ScFo0ZlN6Vi04cjRPRVE3X3YyOGdfTVJ5TQ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T10:26:01+00:00"
-  },
-  {
-    "label": "S&P 500",
-    "topic": "S&P 500",
-    "title": "S&P 500 to extend rally ahead of Christmas - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPeHBhNFcyVnZrR1N3SkhjTjRYWUluMGV4ZzhKWFViUTctaGJ3c19RWE5xMmJ0a1A3UnkzdzlrMVVWM0dSTF9VWGswSUF6NGFDaGs1Q3dHT2lrNVlRYnFVSHZ0SVhFR2F5M3VUcU10RFAwblpzN2JNeUNxZkpwS0VzS01zU0pjOVRYSnZUUDlRQ0VSYURVZ1R6VmhQclFMbnZxUi11NzZxNFBod0l5QUx4TWhtcTdLa09Ec2V0UTg2MnF6S2M3VVoyZmhYZWNRdjNYWldrZXEtaVJoR2NFNmkxTmlHNmlSSkE1Y3NncmtIeEV4dE8yVGhSaW0ySGxxVlJiRkNmdXFrenU1QXpjaXJsYjFxUG1SSW8?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-24T08:47:00+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-24T08:28:23+00:00"
-  },
-  {
-    "label": "Anleihen",
-    "topic": "Anleihen",
-    "title": "Should You Buy Bonds in 2027? Here Are 3 Reasons to Think About It. - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXpYR1l4VXMwaDBVcDk4MzVDTnIxZlZ2VEdaaTNVWUR5clFtM2p3TkV1SXhrelpYZ1pGNi1ObVJqRUtFUTVhbTYyM3k5djF0aXJyQmZlZXhvdWhvbUJXUElQenFlNFBFbjVEZDNCclVFYVVaaVJNSHZEalpxZC1iS2o2TTd5ZkJOeFpMNUtjcUh4VkE2?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-24T08:20:02+00:00"
-  },
-  {
-    "label": "KOSPI",
-    "topic": "KOSPI",
-    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OVFdfUGhDWUpXUEljTWM1cmdCeWZuREk2a3dtdzU0UEpya1Z1bTJrNzg5M21TZ0pMZzZBUWg0ajR0aTQyeHp0dWxMSXN3d1J6YVBmU25nQjdmNlNaTEF5YWk5SmtfZm1kV1hnM3hR0gFzQVVfeXFMTUQ5cW9KeDhfdWhnVmhhQTZIcTFTQnFYWUlQTjRVdWhRemxtcWVLX3hWblJ3X0ZyOV9lYzZrVVJVOWkyd0licEowR3AtOVlTa0VQeDE5MGtocmQ2V3RCejRNY21ici1Fc2cyMW85b19IOVlRYw?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-24T05:17:54+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Öl & Iran",
-    "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QNnF2blFxaXlkRkxQdlhfb0NTNlR2SXZGc3k1ZFpNUnVvaW9iUTUtN2tvOVdRN0VDajNhakFkanliY1dDakdRdDc3R05oV293dVpoYkZZRnFMdE85ZUFHUmdzdWpUQ0U2LUQxMDJKWXBFX3gzNFNpZNIBfkFVX3lxTE5KY0dpOXlyQ29TRG90WW9KTlhSSE8xZWFnTlpLZkw1RmZrVXRIZld2V3M5SUFtM1FodlgyemdBdGpGT2g3d09CeDdRWFV4dDlqLVVQdHRnQWV0RVZqVWFubWV0eEUtaHhwTTlTMjVNZ3gxV3pObEN2b1lvVjFjQQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-24T04:29:00+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-24T04:29:00+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
-    "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-23T22:09:46+00:00"
-  },
-  {
-    "label": "Makro & Weltpolitik",
-    "topic": "Fed",
-    "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-    "source": "Reuters",
-    "published": "2026-12-23T22:00:38+00:00"
-  },
-  {
-    "label": "AXON",
-    "topic": "AXON",
-    "title": "Axon Enterprise Inc. stock underperforms Wednesday when compared to competitors - MarketWatch",
-    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV1I4UnVzU2kyZmZCZmtJMnMxRmxpQ3ZwdE9Ednd4bW56d1JXbkRrWGczbnJrV2lleWw2Z2JqN09HemhESXdVU1dJWnNnRlVfdlhHMHpUWlV3bWxNVUVQZVRRei1jZVVWckJWSlVfZExLcjRyQ05pZWh6SFM0SXVxYVJqZmhRbThrdWJzQW1ZR2ZVNTJ0VUx4am5xREZOM3FVR0xnVjk4dnVRekNlYVRiOVBlZWVScmZnQjA0SmhhRGhGSEpKaVBXQkE4cXZ6Szl5UHlTRA?oc=5",
-    "source": "MarketWatch",
-    "published": "2026-12-23T21:56:00+00:00"
-  },
-  {
-    "label": "AXON",
-    "topic": "AXON",
-    "title": "Why AXON Stock (AXON) Remains One of My Top Stock Picks for 2027 - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUGhqRHZpYi1iempjLU9LREZvVVllcmhYdTdPRnV3d2lZVkw0WHdnS3YzYTFxSmtDVWcwOXhKRC03a29aSGs3TkVNSy05S1YzYWt4WnlWVndfb25MM0NqSTRjWmpFSnRIZ1hzLXZuWW02cXpkdlBoaFZyWnV2X2VfcGNIMkZFS2pyc1FISEc1UVlCSS1vYVpj?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-23T20:15:00+00:00"
-  },
-  {
-    "label": "NVDA",
-    "topic": "NVDA",
-    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’ - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ1NFbDdjbDZTeGduaXAzVjJXYnl2WnloUHFacnpfaGZqMUJJY19mMGhvckZPVHVYcWotX04xeWgyOE5wN3BpYnIzaHp3ZHRqVXRKZjdBeU05eThlN0lScW91MTc4NG1jSzZncUVrSm9QLXRtTTZuODV1aG1nRE9xU1R3eW5STjJzTWM5UGxZNHNhZVVqNnYyNWt4NGxlUnY1RTVqbNIBqgFBVV95cUxQMTkwaEhBNmtOMk9VenV3Ymw0djhnRWdwLWFjdUptT0Z2Y2czLXA4TmlsTVZOV3pqNGtObVRDQUJFOEVJNWpVV3MzOFpENTZNSUUwNXBacVlXdGRSODhvZEtQaS1TVTllMnp1Y1p6TlVhaVFlM3FuT1U2RzdvT1ZrbGpvMVR2X29Rb0loQXdZMVRNQy1Fakowd0FvWFpRblVSSXJWOWNZci1WQQ?oc=5",
-    "source": "CNBC",
-    "published": "2026-12-23T18:50:01+00:00"
   }
 ]
