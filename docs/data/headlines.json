@@ -1,5 +1,21 @@
 [
   {
+    "label": "ARM",
+    "topic": "ARM",
+    "title": "Arm Holdings vs. Ingram Micro: Which Tech Stock Offers Greater Upside? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV01wNjliRFV5dzNTTmhYWC14RXpRS2kzQm1jNDhnbW53RmJKMzE5WXhSb2V6WW4tbHhheXRUdjJXakhrZF8wNW51MUtzTEJ5YUNiT2dxY1hLV1ZKYWNWTDhzeURSYXZKMmpDZjhxdHJacXdYSkNYS19MTGNXUl9GMzhScWpOUlZDVGNpMkxWM2IxQmpXaDJCYQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T17:39:00+00:00"
+  },
+  {
+    "label": "ARM",
+    "topic": "ARM",
+    "title": "Arm (ARM) Stock Looks Fully Priced On Its AGI CPU Push - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWk2WXZ1eVNtdVZPaEhpWUNScXI1QzJsWTRpNFN6NE1ndVdsYkpmVzVTS1Iwek5LOVZiTHJVQno4TVRsdmM4eFFFMjlxRTc0VUhuRkYxSDE1dTRQOE94Y2NNVWNPaWRLNG4yWEFmblVNeGMwNHhwVWs3T2RBZ3g4VFVCREEyUUhoekhDdWZ5T1V2UHRn?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T17:07:10+00:00"
+  },
+  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws - Yahoo Finance",
@@ -48,6 +64,14 @@
     "published": "2026-12-29T10:47:03+00:00"
   },
   {
+    "label": "AI",
+    "topic": "AI",
+    "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0hoUmtIeWxqZXBhcldBdHpnYXIzLUU2R29OeUt0NXlZWnJVeVR0OXlIZ2RXQ3BRb3k1ZWFoWU5mcHBpUmtfQzlWYWhxNVU1cWxkeWpjejRYMWxxUEdvTm9YWXhfczlpa24zZjFIVl9QM1dFNE9iZ0p4UHRocGoya1Q4TGVya0VjTEQtQ0FaWFNma2EyWGdxSw?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T09:50:02+00:00"
+  },
+  {
     "label": "Anleihen",
     "topic": "Anleihen",
     "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes - CNBC",
@@ -62,6 +86,14 @@
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZnhVaW1GeTdxSmRSNFZZWjdWdmoyVEc4T2RnbVctMldaT3FnUWFVbF95ck1FT29ET1VRb21KSXJfc194M2Y4dWhGR3hPczREbnRaZXdIZDB5R3Y3UVMtRWtwTUVLR3JnSmdRZFRCOG1SdlJxWi02aUl4RElwZ1hhd3VRbmZJOFZmOUlWVHlCeGU?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-29T02:59:00+00:00"
+  },
+  {
+    "label": "Health",
+    "topic": "Health",
+    "title": "Recursion Pharmaceuticals (RXRX) Stock Still Looks Pricey After Early AI Drug Results - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVmhDbW5rdDVnM19JZVM5Rm9aUmZPQTZTaEhoRHUzQ2tVRkRQcjVNMWpvM0lsbVdWNmEwQnBXbkJzUi05Nk9jdjhoS1o5MjhOQWNFSG9UaEhNOURtOWhaNC1jSjM4LXM2Yko1UlFKeTlXblc3S2taeTBNS045aDhzc2d6S0p1a1RzU1RubTdBT3I5eVRHTEhMV1RVYUdjS0lQY0dlcUJKRGRfazQ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T01:05:00+00:00"
   },
   {
     "label": "ASML",
@@ -208,8 +240,8 @@
     "published": "2026-12-28T09:26:12+00:00"
   },
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
+    "label": "S&P 500",
+    "topic": "S&P 500",
     "title": "Nasdaq futures drop sharply, S&P 500 futures lower after Trump announces Cuba strike - MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOOVd3S3hnWUFLSE9ReTVKa1ZDTENLWW9qc3RfZGJXTnlBODNFaVoxdGx4cHZyMG8ydWw4VTA0MTB2MURKT21GU2pfd3ppT09tT1F6OG5OMW5VLVRCUU96MTlSd0o1ajRWYmZjTnR6RG54RzdEYTZsYkVpVjlaVXN4Vk9sT2FUN0dnU21nOUVxbzZubzd3SDBFT0xSb2wwR0kwX1lEMTdULWhuaXBONlpUZVl1emhGdVo0VUxjdDBWNGI5ajBHb3Myc3hvQllaMVpJQkVEQkhlYkFmUkJBVmg4Sl9qS21ZUU5QQ3otdnBqT3FpMU56TzR0d3luRGU3WEFBRXdpWXJwanhTcVpoQjhZTjVvTDVrTVRrV0h5V29Cc0RXMG83S0ZueXJidjlLM3huRVFBQUhGTGhTeXZCUGpyNjVOcHF0SmJjT0hsc19wM1o5bTNhbUx0WHYxUlVTM0ktc3hF?oc=5",
     "source": "MarketWatch",
@@ -318,13 +350,5 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVzlOTm04MzlSMFduR2liSGtBUXRYUkw4bTJGLXZEZWZRQzNmbFNKQ3FTM2t0eHJOSkNqeW9EalB2Vy1DSXRQdnVheW84WjhSZndQVl8wdTgxWEt4Y0FrLWhMem5tOHZhVGNvNDR1NlNvWkJTZUkxYnFmSVNiY2RnbFd2M0laMGlSMXEwd1V1TW5UQ1BQV19ObWlmM0tTRk91R2c?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-25T23:09:24+00:00"
-  },
-  {
-    "label": "AI",
-    "topic": "AI",
-    "title": "3 AI Chip Stocks to Watch After the $250 Billion Nvidia Demand Report - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVJIdXNUSW03a1N3cURQLXQxZTVPc2VldXdkVW96TjRqc0llVjQzUTRoUkJtWEsxek96Q2RFQTFCRVJTU21fNlJtSTZXMHloc1VRWGxVcjE4bUhrNDBzNjRWd004YlJFWFRGVC1uTTlCWldIZTMwR0ZOYkI2anJwUjBHSkR0N3UxUTdoblhEdw?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-25T20:09:45+00:00"
   }
 ]
