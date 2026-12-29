@@ -1,13 +1,5 @@
 [
   {
-    "label": "Nasdaq",
-    "topic": "Nasdaq",
-    "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5",
-    "source": "Yahoo Finance",
-    "published": "2026-12-29T13:26:54+00:00"
-  },
-  {
     "label": "S&P 500",
     "topic": "S&P 500",
     "title": "US Stock Market Today: S&P 500 Futures Edge Lower As Higher Rates Tighten Screws - Yahoo Finance",
@@ -22,6 +14,22 @@
     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14X050a0ZkQWtzQWtvTGQxaVdpRE9JcEFtYkZ3dk81Y2xVc3h5Z3Mxb3MyWEpYTWtsekF4YW5RX3NKMlJuMWY0TmF6NWk2N0lwMFlHWnIxa3ljelZvYkdUTk9WTzZXdUJtVl9RR29lVl94S1U0anZz0gF8QVVfeXFMTmRkQ1VKcG5vYkZ6Q2h4aVZuY01tdllNalBfa2FyWE1YNXVod1pSOGgtN29VWm5kYzVNYzA4NjlLXzVUX01ZeWh6ZERZeXJDWjY2c093UGF1S3BzVmdMa3ViMERfODRrR05OSkVoRGIzX2FqOWk3dXdYMFJ6eg?oc=5",
     "source": "CNBC",
     "published": "2026-12-29T12:47:09+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUF3SG5HWlZKNnQyZTNzRUIwemhSZEtJdHN3SHdCSDR5djA3WEZwM1lKVVNHQzFDQzlCdTBRNTJ6OFdXRE5ySmhrV3draGY1YTFBcVVpQVpzT3RJZFF1U2ZWSndRNnJTM1FOSFNVcVBSUjgxMk1McXBoUUFyUmt3MmJqM0lSWGxEa1U3YVVKNFoxZ28xZFBTWENSWmR3UmthNklCbFFfc3ZPSXRzOVJZ?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T12:46:32+00:00"
+  },
+  {
+    "label": "Makro & Weltpolitik",
+    "topic": "US-Renditen",
+    "title": "How weak U.S. Treasury auctions are leading global bond markets lower - MarketWatch",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcGRYSnZQU1BoOGVMTmpsWE5tMXFOb1NrTkpSeW93WDJwb19YSjE0WUFua0hsZXdtenZPd0JIS2ctVXliTGhfMldkSGVjRDNBUVdNUTBuWWwyYnJ6VlFGZXgxWGt1LWwwLXBzaC1mckxkNDdGVGNhdmZ3VkVTMUVXVEtUd3ROVUJfcDNmRGQzZ0o0MDlYMHBvMi1FekJVY1hRZVB4LXhLcXBWaV92Q3gxbA?oc=5",
+    "source": "MarketWatch",
+    "published": "2026-12-29T12:36:00+00:00"
   },
   {
     "label": "AI",
@@ -42,10 +50,18 @@
   {
     "label": "Anleihen",
     "topic": "Anleihen",
-    "title": "Treasury yields rise as investors await Fed Minutes - CNBC",
+    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes - CNBC",
     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hYnhlVmdsRzBiYzN1NHpnd3VFRmdscm1wUXBaeFdiVEJQeEhpQlRKN0RkMk5mNkQ0a3RMdEFHcm9GNnhvRXZLd2FFMUxvQ1MyREdDRzlUQzBQdWV6UDM2ZmtOWkZMZDltUkZ4Nk1JMDYxb0HSAXhBVV95cUxNMC03ZG1SeWk2Nkk5ZFlaRHluRnJ4WDVtQzJVX21YMTZVNWR6clFGWVdPSktyQnduYWdnanBzdk5BWkluTTdSWUJ3cUxNMS1TdEppbGdnbVZYTmhsR3JDWU1XNTNXSXpDLXo2WnVadlRWdmE0WW9SY1o?oc=5",
     "source": "CNBC",
     "published": "2026-12-29T09:23:15+00:00"
+  },
+  {
+    "label": "S&P 500",
+    "topic": "S&P 500",
+    "title": "Dow, S&P 500 Futures Slip, Nasdaq Futures Gain Overnight Amid Cuba Attacks — DIA, IONQ, USAR, AZN In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZnhVaW1GeTdxSmRSNFZZWjdWdmoyVEc4T2RnbVctMldaT3FnUWFVbF95ck1FT29ET1VRb21KSXJfc194M2Y4dWhGR3hPczREbnRaZXdIZDB5R3Y3UVMtRWtwTUVLR3JnSmdRZFRCOG1SdlJxWi02aUl4RElwZ1hhd3VRbmZJOFZmOUlWVHlCeGU?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T02:59:00+00:00"
   },
   {
     "label": "ASML",
@@ -54,6 +70,14 @@
     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT05MVmpKMWtMVGNDcG92bUg0Y3V2SDV5SlZ5bHNSWVRpbXpuVFB4cS04bHA5NG9oRHZhWTkzVUJGenVOeFBLM1FJRUYxX3d6X3laSE9NUThHMXV1OEVhb2VHV1JQSnI3a2JoclBxVEN6WE81bW9oX3ZHX3hlSngzYkp0T3NCeUpnZ0x3QUdqdWtCVmFaSktPYjcyX3VHZw?oc=5",
     "source": "Yahoo Finance",
     "published": "2026-12-29T00:55:00+00:00"
+  },
+  {
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
+    "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage — BE, NVDA, ASML, AAPL, IONQ In Focus - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdzFOcm1mRUJpdmcya1dRSER0NjNuN1pkLVk5QUl4RTlnamRTelNsSkpwbF9TaDZLbDI0VXhTTnpfNXVLZnhHd3U4ckpXRDR1bTg3UFl5Mkp3VnlKTHRPd3Q4TnN2VGFJSmUwOHFHdTdwRDVZYlh4TXdObG1mTklMQTI0QkZhNUVXVTNFSVExSGpvOW5i?oc=5",
+    "source": "Yahoo Finance",
+    "published": "2026-12-29T00:19:00+00:00"
   },
   {
     "label": "AI",
@@ -184,8 +208,8 @@
     "published": "2026-12-28T09:26:12+00:00"
   },
   {
-    "label": "S&P 500",
-    "topic": "S&P 500",
+    "label": "Nasdaq",
+    "topic": "Nasdaq",
     "title": "Nasdaq futures drop sharply, S&P 500 futures lower after Trump announces Cuba strike - MarketWatch",
     "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOOVd3S3hnWUFLSE9ReTVKa1ZDTENLWW9qc3RfZGJXTnlBODNFaVoxdGx4cHZyMG8ydWw4VTA0MTB2MURKT21GU2pfd3ppT09tT1F6OG5OMW5VLVRCUU96MTlSd0o1ajRWYmZjTnR6RG54RzdEYTZsYkVpVjlaVXN4Vk9sT2FUN0dnU21nOUVxbzZubzd3SDBFT0xSb2wwR0kwX1lEMTdULWhuaXBONlpUZVl1emhGdVo0VUxjdDBWNGI5ajBHb3Myc3hvQllaMVpJQkVEQkhlYkFmUkJBVmg4Sl9qS21ZUU5QQ3otdnBqT3FpMU56TzR0d3luRGU3WEFBRXdpWXJwanhTcVpoQjhZTjVvTDVrTVRrV0h5V29Cc0RXMG83S0ZueXJidjlLM3huRVFBQUhGTGhTeXZCUGpyNjVOcHF0SmJjT0hsc19wM1o5bTNhbUx0WHYxUlVTM0ktc3hF?oc=5",
     "source": "MarketWatch",
